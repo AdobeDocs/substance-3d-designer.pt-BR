@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Requisitos do sistema
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: aeb517a0def4b5bc2de723633f8932dfc03f052c
+source-git-commit: 0250b1ff7cba48ff8d2909e01ccc4618aa4708a3
 workflow-type: tm+mt
-source-wordcount: '821'
+source-wordcount: '873'
 ht-degree: 0%
 ---
 
@@ -24,8 +24,8 @@ Veja abaixo uma lista de hardware e sistemas suportados pelo aplicativo:
 
 ### Windows
 
-|             | Mínimo | Recomendado | Ideal |
-|:------------|:---------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------|
+|  | Mínimo | Recomendado | Ideal |
+| --- | --- | --- | --- |
 | **SO** | Windows 11 64 bits versão 23H2 | Windows 11 64 bits versão 24H1 | Windows 11 64 bits versão 24H2 |
 | **CPU** | Intel Core i5<br>AMD Ryzen 5 | Intel Core i7<br>AMD Ryzen 7 | Intel Core i9<br>AMD Ryzen 9 |
 | **GPU** | NVIDIA GeForce RTX 2060 Super<br>NVIDIA Quadro RTX 4000<br>AMD Radeon RX 5700 XT<br>AMD Radeon Pro W5700 | NVIDIA GeForce RTX 3080<br>NVIDIA Quadro RTX A4000<br>AMD Radeon RX 6800 XT<br>AMD Radeon Pro W7700 | NVIDIA GeForce RTX 4090<br>NVIDIA Quadro RTX 5000 Ada Generation<br>AMD Radeon RX 7900 XTX<br>AMD Radeon Pro W7800 |
@@ -35,19 +35,23 @@ Veja abaixo uma lista de hardware e sistemas suportados pelo aplicativo:
 
 ### macOS
 
-|             | Mínimo | Recomendado | Ideal |
-|:------------|:----------------------------------|:----------------------------------|:----------------------------------|
-| **SO** | macOS 14 Sonoma | macOS 26 Tahoe | macOS 26 Tahoe |
+|  | Mínimo | Recomendado | Ideal |
+| --- | --- | --- | --- |
+| **SO** | macOS 15 Sequoia | macOS 27 Golden Gate | macOS 27 Golden Gate |
 | **CPU** | Apple M1 | Apple M2 Pro | Apple M4 Pro |
 | **GPU** | Apple M1 | Apple M2 Pro | Apple M4 Pro |
 | **RAM** | 16 GB | 32 GB | 64 GB |
 | **Armazenamento** | SSD com 30 GB de espaço disponível | SSD com 50 GB de espaço disponível | SSD com 70 GB de espaço disponível |
 
+>[!WARNING]
+>
+> Para pipelines criados com a [Plataforma de Referência VFX](https://vfxplatform.com/) em mente, o Substance 3D Designer ainda pode ser instalado no macOS 14 Sonoma. No entanto, o Designer não é mais testado em versões do sistema operacional abaixo dos requisitos mínimos de sistema, portanto, a estabilidade não é garantida. É recomendável atualizar para uma versão mais recente do sistema operacional.
+
 ### Linux
 
 | Corporativo | Vapor |
-|:------------------|:-------------|
-| RHEL 8</br>RHEL 9 | Ubuntu 22.04 |
+| --- | --- |
+| RHEL 8<br>RHEL 9 | Ubuntu 22.04 |
 
 ## Recomendações gerais
 
@@ -69,7 +73,7 @@ Veja abaixo uma lista da GPU compatível com o aplicativo:
 >[!TIP]
 >
 > **TDR (somente Windows)**
-> 
+>
 > Para obter a melhor estabilidade geral ao realizar cálculos pesados na GPU, por exemplo, renderizar gráficos complexos, renderizar na exibição 3D, exportar uma cena da exibição 3D etc., é altamente recomendável verificar se os valores de **Detecção e recuperação de tempo limite (TDR)** correspondem às recomendações nesta [página](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) da nossa documentação.
 
 ## Configurações sem suporte
@@ -103,7 +107,7 @@ Veja abaixo uma lista das versões mínimas de driver de GPU necessárias para q
 Para baixar novos drivers, consulte: [A GPU tem drivers desatualizados](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers).
 
 | SO | NVIDIA | AMD | Intel |
-|:------------|:-----------------------------|:-----------------------------------------|:------------|
+| --- | --- | --- | --- |
 | **Windows** | GeForce 451.48 Quadro 451.48 | Radeon 19.7.1 Radeon Pro/FirePro 18.Q4 | 15.33 |
 | **Linux** | 535.129.03 | Radeon 23.20 Pro 23.Q3 | Sem suporte |
 
