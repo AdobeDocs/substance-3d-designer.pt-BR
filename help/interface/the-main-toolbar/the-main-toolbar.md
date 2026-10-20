@@ -171,4 +171,4 @@ Esta página descreve a barra de ferramentas principal e o menu do [Substance 3D
 
 <b>Sobre o Substance 3D Designer...:</b> Exibe informações sobre o aplicativo e seus componentes, como o número da versão.
 
-\*: Essas opções estão disponíveis somente na versão do Designer instalada por meio da [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud), que requer uma [assinatura do Substance 3D](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).
+\*: Essas opções estão disponíveis somente na versão do Designer instalada por meio da [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud), que requer uma [assinatura do Substance 3D](https://www.adobe.com/br/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).
