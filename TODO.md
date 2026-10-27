@@ -1,8 +1,8 @@
 ---
-source-git-commit: 21ee545724852c876444dcf3ed4a82af8d1e3715
+source-git-commit: d52b7765f51d2f7702d9a6d1b590e24db76c7d9d
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 5%
+source-wordcount: '243'
+ht-degree: 4%
 ---
 # A FAZER
 
@@ -13,6 +13,7 @@ ht-degree: 5%
 
 ## Adições
 
+* Atalhos: adicionar atalhos de touch pad para o macOS
 * Pontos de entrada para a documentação da API Python no AdobeDocs
 * Exemplos na página “Pop-up de documentação”
 * Glossário:
@@ -20,7 +21,7 @@ ht-degree: 5%
   * Metalidade / Metálico
   * HDR
   * Especular
-  * mapa de heights
+  * Mapa de altura
   * Opacidade
   * Frustum
   * Espaço tangente
@@ -36,6 +37,9 @@ ht-degree: 5%
 * DESIGNER-11866: funções de mapeamento de tom
 * DESIGNER-10655: adicione exemplos + referências a projetos de amostra para Processador de pixels e FX-Maps
 
+## Alterações
+
+* Página &#39;Atalhos de teclado&#39; de atualização e conclusão do [WIP]
 
 ## Correções
 
