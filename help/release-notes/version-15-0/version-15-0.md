@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/release-notes/version-15-0.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-15-0.html"
 breadcrumb-title: ""
 description: Consulte as notas de versão do Substance 3D Designer versão 15.0 para saber mais sobre o novo renderizador 3D e o suporte nativo ao USD.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versão 15.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1894'
 ht-degree: 0%
@@ -53,16 +53,16 @@ Além disso, a tecla de atalho para girar a iluminação do ambiente foi alterad
 
 ## Edição de ativo em contexto
 
-Ao trabalhar em seus materiais, talvez você queira [visualizá-los no contexto de uma cena 3D específica](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md). Foi por isso que adicionamos a possibilidade de importar e renderizar uma cena completa, com todas as suas texturas, câmeras e luzes. E cereja em cima, se esta cena faz referência a sombreadores MaterialX, eles serão renderizados corretamente com o rasterizador!
+Ao trabalhar em seus materiais, talvez você queira [visualizá-los no contexto de uma cena 3D específica](../../working-with-3d-scenes/working-with-3d-scenes.md). Foi por isso que adicionamos a possibilidade de importar e renderizar uma cena completa, com todas as suas texturas, câmeras e luzes. E cereja em cima, se esta cena faz referência a sombreadores MaterialX, eles serão renderizados corretamente com o rasterizador!
 
 ![Cena do USD carregada e renderizada no Designer](version-15-0.resources/feature_2.png)
 
-Depois de importado, você pode trabalhar em sua cena selecionando uma malha (com um SHIFT + clique ou graças ao navegador de cena) e [substituindo qualquer um de seus materiais](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md). Você pode então:
+Depois de importado, você pode trabalhar em sua cena selecionando uma malha (com um SHIFT + clique ou graças ao navegador de cena) e [substituindo qualquer um de seus materiais](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md). Você pode então:
 
 * Crie ou carregue um gráfico e aplique-o a um material de cena.
-* Faça ajustes em um material existente [extraindo suas texturas](../../learning-tutorials/3d-view/working-with-3d-scenes/extracting-materials/extracting-materials.md) em um novo gráfico.
+* Faça ajustes em um material existente [extraindo suas texturas](../../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md) em um novo gráfico.
 
-Por fim, depois que a cena 3d for editada, você poderá [exportá-la](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md) como um novo arquivo ou como uma nova camada do arquivo original, evitando a perda de dados (somente para o formato USD).
+Por fim, depois que a cena 3d for editada, você poderá [exportá-la](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) como um novo arquivo ou como uma nova camada do arquivo original, evitando a perda de dados (somente para o formato USD).
 
 Por último, mas não menos importante, mais formatos 3d agora são suportados para importação e exportação: USD (+ usda, usdc, usdz), STL, PLY e GLTF, além de formatos já disponíveis FBX e OBJ.
 

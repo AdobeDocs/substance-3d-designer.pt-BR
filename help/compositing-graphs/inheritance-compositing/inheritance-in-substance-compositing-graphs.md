@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
 breadcrumb-title: ""
 description: Saiba como a herança funciona em gráficos de composição de Substance para criar variações e hierarquias de gráficos reutilizáveis.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Herança em gráficos do Substance
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1681'
 ht-degree: 0%
@@ -128,11 +128,11 @@ O pai de um gráfico é o *contexto* em que ele existe:
 >[!WARNING]
 >
 > A paternidade é *aplicada como está* quando um pacote é publicado em arquivos de ativos da Substance 3D (SBSAR). Isso significa que definir qualquer parâmetro para o método de herança *Absoluto* *bloqueará* esse parâmetro para seu valor atual no ativo publicado.\
-> Embora isso seja desejável para nós [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) ou [fins de otimização](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md), por exemplo, *recomendamos enfaticamente* o uso de métodos de herança *Relativo a...* ao trabalhar em gráficos de Substance, a menos que haja uma *finalidade clara e deliberada* ao fazer o contrário.
+> Embora isso seja desejável para nós [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) ou [fins de otimização](../../best-practices/performance-optimization/performance-optimization-guidelines.md), por exemplo, *recomendamos enfaticamente* o uso de métodos de herança *Relativo a...* ao trabalhar em gráficos de Substance, a menos que haja uma *finalidade clara e deliberada* ao fazer o contrário.
 
 ### EDIÇÃO DO CONTEXTO INTERNO
 
-Ao usar a [edição no contexto](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) em um nó de instância de gráfico, o pai do gráfico é o *nó de instância*. Nesse caso, a configuração <b>Tamanho Pai</b> na barra de ferramentas da exibição de gráfico [&#x200B; está *desabilitada*, pois o gráfico herda os parâmetros base do nó da instância.](../../interface/the-graph-view/the-graph-view.md)
+Ao usar a [edição no contexto](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) em um nó de instância de gráfico, o pai do gráfico é o *nó de instância*. Nesse caso, a configuração <b>Tamanho Pai</b> na barra de ferramentas da exibição de gráfico [ está *desabilitada*, pois o gráfico herda os parâmetros base do nó da instância.](../../interface/the-graph-view/the-graph-view.md)
 
 Esta característica é o *ponto* da edição do contexto e deve ser *fatorada* ao definir o método de herança e avaliar os valores atuais dos parâmetros Base de qualquer nó.
 

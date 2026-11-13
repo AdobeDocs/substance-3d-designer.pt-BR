@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
 description: Use o nó Desfoque direcional para aplicar efeitos de desfoque em uma direção específica para criar efeitos de desfoque de movimento e listras.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Desfoque direcional
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -83,7 +83,7 @@ As imagens abaixo mostram o desfoque direcional e o [desfoque anisotrópico](../
 
 |  |  |
 | --- | --- |
-| <b>Entrada</b> *Tons de Cinza/Cor* [PRIMÁRIO](../../../../learning-tutorials/essentials/glossary/glossary.md#primary-input) | A imagem a ser processada. |
+| <b>Entrada</b> *Tons de Cinza/Cor* [PRIMÁRIO](../../../../glossary/glossary.md) | A imagem a ser processada. |
 
 
 ## Exemplos

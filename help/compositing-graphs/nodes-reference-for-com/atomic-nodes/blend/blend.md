@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend.html"
 breadcrumb-title: ""
 description: Use o nó Combinar para mesclar duas texturas usando vários modos de mesclagem para criar efeitos compostos.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Misturar
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -45,7 +45,7 @@ Combina duas imagens usando um modo de mesclagem especificado e uma máscara opc
 </tr>
 </table>
 
-Sua funcionalidade é semelhante a ter duas camadas acima uma da outra no [Substance 3D Painter](https://www.adobe.com/br/products/substance3d-painter.html) ou no [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html), que se mesclam pelo modo de mesclagem definido na camada superior.
+Sua funcionalidade é semelhante a ter duas camadas acima uma da outra no [Substance 3D Painter](https://www.adobe.com/products/substance3d-painter.html) ou no [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html), que se mesclam pelo modo de mesclagem definido na camada superior.
 
 >[!TIP]
 >
@@ -58,9 +58,9 @@ Sua funcionalidade é semelhante a ter duas camadas acima uma da outra no [Subst
 |  |  |
 | --- | --- |
 | <b>Opacidade</b> *Precisão decimal* | Opacidade da mesclagem da camada de primeiro plano no plano de fundo. Ele funciona independentemente da entrada de Opacidade e atua como um multiplicador adicional para ele. |
-| <b>Modo de mesclagem</b> *Inteiro* [Estático](../../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter) | Define a operação de mesclagem a ser usada.   Consulte a [página dedicada sobre modos de mesclagem](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
-| <b>Mesclagem de alfa</b> *Inteiro* [Estático](../../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter) | Determina o comportamento de mesclagem quando as entradas de cor têm canais Alfa:<ul data-preserve-html="true"> <li data-preserve-html="true">Usar alfa de origem</li> <li data-preserve-html="true">Ignorar alfa</li> <li data-preserve-html="true">Mesclagem alfa direta</li> <li data-preserve-html="true">Mesclagem alfa pré-multiplicada</li> </ul> |
-| <b>Área de corte</b> *Precisão decimal 4* [Estática](../../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter) | Permitir a configuração de uma região de corte personalizada que se comporte como uma máscara de Opacidade adicional. Qualquer área cortada mostra apenas o plano de fundo. |
+| <b>Modo de mesclagem</b> *Inteiro* [Estático](../../../../glossary/glossary.md) | Define a operação de mesclagem a ser usada.   Consulte a [página dedicada sobre modos de mesclagem](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
+| <b>Mesclagem de alfa</b> *Inteiro* [Estático](../../../../glossary/glossary.md) | Determina o comportamento de mesclagem quando as entradas de cor têm canais Alfa:<ul data-preserve-html="true"> <li data-preserve-html="true">Usar alfa de origem</li> <li data-preserve-html="true">Ignorar alfa</li> <li data-preserve-html="true">Mesclagem alfa direta</li> <li data-preserve-html="true">Mesclagem alfa pré-multiplicada</li> </ul> |
+| <b>Área de corte</b> *Precisão decimal 4* [Estática](../../../../glossary/glossary.md) | Permitir a configuração de uma região de corte personalizada que se comporte como uma máscara de Opacidade adicional. Qualquer área cortada mostra apenas o plano de fundo. |
 
 ## Conectores de entrada
 

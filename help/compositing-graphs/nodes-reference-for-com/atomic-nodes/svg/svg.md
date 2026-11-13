@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
 breadcrumb-title: ""
 description: Use o nó SVG para importar e renderizar gráficos vetoriais SVG como texturas para criar elementos gráficos escalonáveis.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -57,12 +57,12 @@ Você pode criar o nó do zero ou soltar um arquivo de SVG na visualização Gr�
 > Este nó é dependente de um recurso externo, portanto, há alguns pontos que devem ser lembrados ao trabalhar com eles:
 > 
 > * Os nós de SVG podem retornar cor ou tons de cinza, mas o padrão é a cor, mesmo que o recurso seja um vetor de tons de cinza. Isso pode afetar o desempenho e a complexidade do gráfico, portanto, sempre mude para o [modo de cores](#parameters) &#39;Tons de cinza&#39; se necessário.
-> * A exclusão de um nó SVG não exclui o [recurso SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) no [pacote](../../../../learning-tutorials/essentials/glossary/glossary.md#package). Isso precisa ser feito manualmente no [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md).
-> * As formas de SVG são [tesseladas](../../../../learning-tutorials/essentials/glossary/glossary.md#tessellation) em geometria/polígonos e *rasterizadas* para serem usadas em gráficos de Substance como bitmaps. A tecnologia usada para essas operações não suporta várias propriedades vetoriais, como contornos. Saiba mais sobre essas limitações [aqui](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
+> * A exclusão de um nó SVG não exclui o [recurso SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) no [pacote](../../../../glossary/glossary.md). Isso precisa ser feito manualmente no [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md).
+> * As formas de SVG são [tesseladas](../../../../glossary/glossary.md) em geometria/polígonos e *rasterizadas* para serem usadas em gráficos de Substance como bitmaps. A tecnologia usada para essas operações não suporta várias propriedades vetoriais, como contornos. Saiba mais sobre essas limitações [aqui](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
 
 >[!WARNING]
 >
-> As formas de SVG são [tesseladas](../../../../learning-tutorials/essentials/glossary/glossary.md#tessellation) em geometria/polígonos e *rasterizadas* para serem usadas em gráficos de Substance como bitmaps.
+> As formas de SVG são [tesseladas](../../../../glossary/glossary.md) em geometria/polígonos e *rasterizadas* para serem usadas em gráficos de Substance como bitmaps.
 > 
 > A tecnologia usada para essas operações não suporta várias propriedades vetoriais, como contornos.
 > 

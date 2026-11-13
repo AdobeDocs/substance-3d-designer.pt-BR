@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
 breadcrumb-title: ""
 description: Acesse gráficos de funções de Substance pré-fabricadas como nós de instância para acelerar o fluxo de trabalho e aprimorar os recursos.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Biblioteca de nós de função
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -30,7 +30,7 @@ Estes nós permitem criar Funções SDF que podem ser usadas para gerar formas 3
 
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](function-nodes-sdf-functions/working-with-sdf-functions.md)
 
 <table>
 <tr style="border: 0;">
@@ -463,15 +463,15 @@ Aleatório global
 
 Distribuição normal
 
-Uniforme aleatório &lbrack;-1, 1&lbrack;
+Uniforme aleatório [-1, 1[
 
-Uniforme aleatório &lbrack;a, b&lbrack;
+Uniforme aleatório [a, b[
 
-Flutuação uniforme aleatória2 &lbrack;a, b&lbrack;
+Flutuação uniforme aleatória2 [a, b[
 
-Flutuação uniforme aleatória3 &lbrack;a, b&lbrack;
+Flutuação uniforme aleatória3 [a, b[
 
-Flutuação uniforme aleatória4 &lbrack;a, b&lbrack;
+Flutuação uniforme aleatória4 [a, b[
 
 </td>
 </tr>

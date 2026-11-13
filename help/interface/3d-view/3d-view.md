@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/3d-view.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view.html"
 breadcrumb-title: ""
 description: Use a visualização 3D no Substance 3D Designer para visualizar materiais em objetos 3D e testar condições de iluminação.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Visualização 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '3549'
 ht-degree: 1%
@@ -157,13 +157,13 @@ Você pode exibir qualquer saída de gráfico individual expandindo o recurso de
 O Designer oferece uma dúzia de malhas predefinidas. Essas malhas têm coordenadas UV uniformes e utilizáveis e servem a maioria dos cenários para texturas de azulejos. Também é possível importar e visualizar suas próprias malhas 3D.\
 Escolha qualquer uma das malhas padrão no menu suspenso <b>Cena</b> na barra superior.
 
-Para cenas 3D personalizadas, vá para a seção [Trabalhando com cenas 3D](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md).
+Para cenas 3D personalizadas, vá para a seção [Trabalhando com cenas 3D](../../working-with-3d-scenes/working-with-3d-scenes.md).
 
 ![Alterando propriedades do material](3d-view.resources/3d-materials.gif "Alterando propriedades do material")
 
 ## Alterar propriedades do sombreador
 
-Há alguns [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#shader) diferentes disponíveis por padrão no Designer, e cada sombreador tem opções além de apenas canais de textura. Eles podem ser configurados individualmente.
+Há alguns [sombreadores](../../glossary/glossary.md) diferentes disponíveis por padrão no Designer, e cada sombreador tem opções além de apenas canais de textura. Eles podem ser configurados individualmente.
 
 Lembre-se de que os sombreadores são diferentes nos [renderizadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) do Designer e somente configurações marcadas com um rótulo &#39;Comum&#39; serão mantidas ao alternar os renderizadores.
 
@@ -187,7 +187,7 @@ Os sombreadores podem ser redefinidos usando as ações “Redefinir material”
 
 ## Exportar cena
 
-Saiba como exportar cenas 3D em [esta página](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Saiba como exportar cenas 3D em [esta página](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 ### Exportar malha em mosaico (somente renderizador OpenGL)
 
@@ -220,7 +220,7 @@ Para exportar a malha de Visualização 3D, vá para <b>Cena > Exportar malha em
 >
 > **TDR (somente Windows)**
 > 
-> Este recurso requer que o <b>Timeout Detection and Recovery (TDR)</b> corresponda aos valores recomendados em [esta página](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) da nossa documentação, conforme estabelecido nos [Requisitos técnicos](../../getting-started/system-requirements/system-requirements.md) da Designer.
+> Este recurso requer que o <b>Timeout Detection and Recovery (TDR)</b> corresponda aos valores recomendados em [esta página](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) da nossa documentação, conforme estabelecido nos [Requisitos técnicos](../../getting-started/system-requirements/system-requirements.md) da Designer.
 
 ## Barra de menus
 
@@ -269,18 +269,18 @@ O menu <b>Cena</b> lida com a geometria (Recurso 3D) exibida e com os estados de
 
 <b>Criar recurso 3D da cena atual...:</b> cria um novo [recurso de cena 3D](../../resources/3d-scene-resource/3d-scene-resource.md) em um pacote fora da cena atual.
 
-<b>Carregar arquivo de estado...: </b>Carrega um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Não substitui a malha 3D, carrega apenas configurações para renderizador 3D, câmera e luzes.
+<b>Carregar arquivo de estado...: </b>Carrega um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Não substitui a malha 3D, carrega apenas configurações para renderizador 3D, câmera e luzes.
 
-<b>Arquivo de estado de carregamento com malha...:</b> Carrega um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Carrega as configurações de renderizador 3D, câmera, luzes, juntamente com sua cena 3D de referência. .
+<b>Arquivo de estado de carregamento com malha...:</b> Carrega um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Carrega as configurações de renderizador 3D, câmera, luzes, juntamente com sua cena 3D de referência. .
 
-<b>Salvar arquivo de estado...: </b>Salve o estado atual da exibição 3D em um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
+<b>Salvar arquivo de estado...: </b>Salve o estado atual da exibição 3D em um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
 
-<b>Salvar o estado atual como padrão: </b>Definir o estado atual da exibição 3D como um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) a ser usado por padrão ao criar novas Exibições 3D. Este arquivo é carregado sempre que a exibição 3D é redefinida ou inicializada e pode ser definido nas [Configurações do projeto](../../interface/preferences-window/project-settings/project-settings.md).
+<b>Salvar o estado atual como padrão: </b>Definir o estado atual da exibição 3D como um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) a ser usado por padrão ao criar novas Exibições 3D. Este arquivo é carregado sempre que a exibição 3D é redefinida ou inicializada e pode ser definido nas [Configurações do projeto](../../interface/preferences-window/project-settings/project-settings.md).
 
-<b>Exportar cena:</b> *(Somente renderizadores Rasterizador/GPU Pathtracer)* Exporta a cena atual como uma [cena achatada](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), em que apenas a cena resultante é gravada e todas as referências à cena original são perdidas. O conteúdo da cena exportada depende dos recursos compatíveis com o formato de exportação selecionado.\
+<b>Exportar cena:</b> *(Somente renderizadores Rasterizador/GPU Pathtracer)* Exporta a cena atual como uma [cena achatada](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), em que apenas a cena resultante é gravada e todas as referências à cena original são perdidas. O conteúdo da cena exportada depende dos recursos compatíveis com o formato de exportação selecionado.\
 Formatos disponíveis: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>Exportar cena com camadas:</b> *(Somente renderizadores rasterizadores/GPU Pathtracer)*Exporta a cena atual como uma [cena em camadas](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), onde todas as edições na cena original são salvas em arquivos separados em um fluxo de trabalho não destrutivo. Isso só está disponível para formatos de arquivo USD.\
+<b>Exportar cena com camadas:</b> *(Somente renderizadores rasterizadores/GPU Pathtracer)*Exporta a cena atual como uma [cena em camadas](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), onde todas as edições na cena original são salvas em arquivos separados em um fluxo de trabalho não destrutivo. Isso só está disponível para formatos de arquivo USD.\
 Os formatos disponíveis são: USDC, USD, USDA.
 
 <b>Exportar geometria em mosaico:</b> *(Somente renderizador OpenGL)* Exporta a cena atual com mosaico como geometria bruta. Consulte a seção Exportar cena.
@@ -300,19 +300,19 @@ O menu “Materiais” apresenta uma lista de todos os materiais atribuídos a u
 
 <b>Editar</b> - Edite as configurações do material atual na janela Propriedades.
 
-<b>Lista de sombreadores</b> - Todos os [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#shader) disponíveis para o [renderizador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) atual.
+<b>Lista de sombreadores</b> - Todos os [sombreadores](../../glossary/glossary.md) disponíveis para o [renderizador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) atual.
 
 <b>Carregar definição...: </b>(somente renderizador OpenGL) permite carregar seu próprio sombreador personalizado de [GLSLFX.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) O sombreador é adicionado à lista acima.
 
-<b>Redefinir parâmetros comuns:</b> redefine todos os parâmetros que são comuns entre sombreadores. Por exemplo, ao alternar entre os renderizadores Rasterizer/GPU Pathtracer e OpenGL, vários valores de parâmetro no [Adobe Standard Material](https://experienceleague.adobe.com/pt-br/docs/substance-3d/general-knowledge/asm/adobe-standard-material) são transportados.
+<b>Redefinir parâmetros comuns:</b> redefine todos os parâmetros que são comuns entre sombreadores. Por exemplo, ao alternar entre os renderizadores Rasterizer/GPU Pathtracer e OpenGL, vários valores de parâmetro no [Adobe Standard Material](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material) são transportados.
 
 <b>Renomear:</b> altere o rótulo deste material.
 
 <b>Redefinir material:</b> redefine todos os parâmetros de sombreador para seus valores padrão. Se as texturas estiverem conectadas a qualquer um dos classificadores do sombreador, elas serão desconectadas.
 
-<b>Redefinir o material para o estado da cena: </b>*(apenas renderizadores Rasterizador/GPU Pathtracer)* Redefine todas as propriedades de [materiais substituídos](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) para os valores originais da cena, incluindo texturas originais, se houver.
+<b>Redefinir o material para o estado da cena: </b>*(apenas renderizadores Rasterizador/GPU Pathtracer)* Redefine todas as propriedades de [materiais substituídos](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) para os valores originais da cena, incluindo texturas originais, se houver.
 
-<b>Adicionar: </b>Adiciona um novo material à lista. Ele não é usado por padrão e pode estar [conectado a um material de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) usando o [navegador de cena](../../interface/3d-view/scene-browser/scene-browser.md).
+<b>Adicionar: </b>Adiciona um novo material à lista. Ele não é usado por padrão e pode estar [conectado a um material de cena](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) usando o [navegador de cena](../../interface/3d-view/scene-browser/scene-browser.md).
 
 +++
 

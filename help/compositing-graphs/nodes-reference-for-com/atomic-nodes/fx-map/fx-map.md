@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
 breadcrumb-title: ""
 description: Use o nó FX-Map para aplicar gráficos de função a texturas a fim de criar efeitos e padrões processuais.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 1%
@@ -65,7 +65,7 @@ Lembre-se de que, diferentemente de outros nós, a maior parte do comportamento 
 | <b>Fundo</b> *Precisão decimal/Precisão decimal 4* | Define a cor inicial do plano de fundo na qual serão compostos os resultados. |
 | <b>Região de renderização</b> *Precisão decimal 4* | Permite definir o intervalo de pixels inicial para cada lado do FX-Map, resultando em um efeito de amplificação. |
 | <b>Região de divisão</b> *Precisão decimal 4* | Permite que você desloque a distância de divisão em blocos gráficos do FX-Map. |
-| <b>Selecionar para fora</b> *Booleano* | Executa uma otimização por [remoção](../../../../learning-tutorials/essentials/glossary/glossary.md#culling) de padrões que estão fora do intervalo normal. |
+| <b>Selecionar para fora</b> *Booleano* | Executa uma otimização por [remoção](../../../../glossary/glossary.md) de padrões que estão fora do intervalo normal. |
 | <b>Aspereza</b> *Precisão decimal* | Funciona como um multiplicador de profundidade e opacidade. Isso aplica uma tendência ao processo de mesclagem do FX-map. |
 | <b>Opacidade global</b> *Precisão decimal* | Define a opacidade global da saída do FX-map. |
 

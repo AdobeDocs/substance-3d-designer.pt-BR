@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/technical-issues/parameters-not-working-as-expected.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/parameters-not-working-as-expected.html"
 breadcrumb-title: ""
 description: Solucione problemas com parâmetros do gráfico de Substance que não funcionam como esperado e encontre soluções.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Os parâmetros não estão funcionando como esperado
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '295'
 ht-degree: 6%
@@ -28,7 +28,7 @@ Alguns parâmetros expostos para um gráfico *não estão listados* ao usar o [m
 
 ![(tick)](parameters-not-working-as-expected.resources/check.svg) <b>Etapas recomendadas</b>
 
-Os parâmetros ausentes são provavelmente [parâmetros estáticos](../../learning-tutorials/essentials/glossary/glossary.md#static-parameter), que *não podem ser editados dinamicamente* depois que o gráfico foi *preparado* - isto é, processado para executar seu algoritmo de forma rápida e eficiente. A cozinha ocorre no Designer sempre que o gráfico é *editado* ou *publicado*. Os parâmetros afetados por essas limitações estão listados na seção [Limitações](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) da página [Expondo um parâmetro](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) desta documentação.
+Os parâmetros ausentes são provavelmente [parâmetros estáticos](../../glossary/glossary.md), que *não podem ser editados dinamicamente* depois que o gráfico foi *preparado* - isto é, processado para executar seu algoritmo de forma rápida e eficiente. A cozinha ocorre no Designer sempre que o gráfico é *editado* ou *publicado*. Os parâmetros afetados por essas limitações estão listados na seção [Limitações](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) da página [Expondo um parâmetro](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) desta documentação.
 
 Portanto, os parâmetros estáticos são visíveis e editáveis no Designer, mas estão *ocultos* em um ativo publicado do Substance 3D. Você pode usar o [Modo de visualização](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) para ver essas limitações em vigor antes de publicar em um ativo do Substance 3D.
 

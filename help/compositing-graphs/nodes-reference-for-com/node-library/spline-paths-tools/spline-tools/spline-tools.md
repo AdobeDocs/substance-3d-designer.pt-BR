@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/spline-tools.html"
 breadcrumb-title: ""
 description: Acesse todos os nós da ferramenta spline para criar, manipular e renderizar splines nos gráficos de Substance.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Ferramenta de linha flexível
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '181'
 ht-degree: 1%
@@ -26,7 +26,7 @@ Confira este tutorial para começar:
 
 >[!TIP]
 >
-> Recomendamos aprender sobre [como trabalhar com Caminho e Ferramentas de linha flexível](../../../../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) para aproveitar ao máximo o conjunto de ferramentas.
+> Recomendamos aprender sobre [como trabalhar com Caminho e Ferramentas de linha flexível](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) para aproveitar ao máximo o conjunto de ferramentas.
 
 ## Lista de nós
 

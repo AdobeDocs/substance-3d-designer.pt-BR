@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/3d-view/scene-browser.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/scene-browser.html"
 breadcrumb-title: ""
 description: Use o Navegador de cena para navegar e gerenciar elementos, materiais e objetos da cena 3D na viewport.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Navegador de cena
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '789'
 ht-degree: 1%
@@ -20,7 +20,7 @@ ht-degree: 1%
 
 O navegador de cenas da visualização 3D lista todos os elementos na cena e sua hierarquia.
 
-Ela oferece controles para selecionar objetos, alternar sua visibilidade e selecionar qual material deve [substituir um material de cena](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md).
+Ela oferece controles para selecionar objetos, alternar sua visibilidade e selecionar qual material deve [substituir um material de cena](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md).
 
 Como o Designer usa o [USD](https://openusd.org/release/index.html) para descrever e gerenciar suas cenas, sua terminologia e conceitos são encontrados nessa árvore de cenas.
 
@@ -38,7 +38,7 @@ O navegador de cenas exibe uma lista de objetos organizados em uma árvore hier�
 
 Os objetos têm parentesco com outros objetos, até a raiz da cena. Um objeto pai tem um botão de seta que é usado para expandir ou recolher a lista de seus filhos.
 
-Alguns objetos têm propriedades que podem ser exibidas e editadas no encaixe [Propriedades](../../../interface/properties/properties.md) quando selecionadas: ambiente, câmera, luzes, `Mesh` objetos e [substituições de material](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md).
+Alguns objetos têm propriedades que podem ser exibidas e editadas no encaixe [Propriedades](../../../interface/properties/properties.md) quando selecionadas: ambiente, câmera, luzes, `Mesh` objetos e [substituições de material](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md).
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -67,7 +67,7 @@ O Designer adiciona alguns objetos a qualquer cena carregada. Os objetos adicion
 
 Ao usar a ação “Editar...” nos menus Luzes, Câmera e Ambiente, esses são os objetos que estão sendo editados, independentemente de haver outras luzes, câmeras ou ambientes na cena.
 
-Esses objetos são incluídos na cena quando [exportados](../../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Esses objetos são incluídos na cena quando [exportados](../../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -136,9 +136,9 @@ O navegador de cena também permite conectar qualquer material substituído a ou
 
 Os materiais listados pelo Designer são os objetos de material na árvore de cena usada em pelo menos uma malha.
 
-Ao [substituir](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) qualquer um desses materiais, uma cópia é criada pelo Designer, com um sufixo numérico.
+Ao [substituir](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) qualquer um desses materiais, uma cópia é criada pelo Designer, com um sufixo numérico.
 
-Um material substituído oferece um item adicional em seu menu contextual: o submenu &#39;[Material conectado](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)&#39; lista todos os outros materiais disponíveis que podem ser usados para substituir esse material.
+Um material substituído oferece um item adicional em seu menu contextual: o submenu &#39;[Material conectado](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)&#39; lista todos os outros materiais disponíveis que podem ser usados para substituir esse material.
 
 </td>
 <td style="border: 0;" valign="top">

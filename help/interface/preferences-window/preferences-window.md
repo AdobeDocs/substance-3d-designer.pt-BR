@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: Acesse a janela Preferências no Substance 3D Designer para personalizar as configurações e o comportamento do aplicativo.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Preferências
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1973'
 ht-degree: 1%
@@ -76,7 +76,7 @@ Você pode definir o tamanho máximo de cache alocado para miniaturas e imagens 
 | <b>Orçamento de memória</b>  *Padrão: Automático* | Essa alocação é calculada automaticamente para aproximadamente 75% do total do pool de memória do sistema. Para definir esse valor manualmente, selecione a opção &#39;*Personalizado*&#39; e defina um valor no campo de entrada adjacente. |
 
 Observe que a gravação no disco é *ordens de magnitude mais lenta* do que a gravação na memória do sistema. Portanto, o tempo de renderização do gráfico *aumentará exponencialmente*, pois os dados excedentes precisam ser gravados na Pasta Temporária.\
-Para evitar que isso aconteça, recomendamos dar uma olhada nas sugestões para diminuir o impacto de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
+Para evitar que isso aconteça, recomendamos dar uma olhada nas sugestões para diminuir o impacto de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
 
 #### Agendador de tarefas
 
@@ -125,7 +125,7 @@ Observe também que os salvamentos automáticos devem ser abertos *depois de mov
 
 >[!NOTE]
 >
-> Recomendamos dar uma olhada nas sugestões para diminuir a área de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
+> Recomendamos dar uma olhada nas sugestões para diminuir a área de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
 
 ## Projetos
 
@@ -189,7 +189,7 @@ Consulte a página [Configurações de projetos](../../interface/preferences-win
 
 |  |  |
 | --- | --- |
-| <b>Rastreamento de raios do GPU</b>  *Padrão: Verificado* | Se marcado, o Rastreamento de raios será executado na GPU para [baker compatíveis](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing).   As seguintes infraestruturas de Rastreamento de raios do GPU serão o padrão, dependendo da arquitetura da GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e mais recentes</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Observação:** mais informações sobre baker alimentados por GPU estão disponíveis na seção [Rastreamento de raios do GPU](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing) da documentação do [Substance Bakers](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/home).  **Dica:** você pode usar os *argumentos de linha de comando* a seguir ao iniciar o aplicativo para *forçar* o uso de uma infraestrutura de Rastreamento de raios do GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forçar o uso do Optix na Turing da Nvidia ou GPUs mais novas</li> <li data-preserve-html="true"><code>—force-dxr</code> : forçar o uso do DXR nas GPUs Nvidia Pascal</li> </ul> |
+| <b>Rastreamento de raios do GPU</b>  *Padrão: Verificado* | Se marcado, o Rastreamento de raios será executado na GPU para [baker compatíveis](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing).   As seguintes infraestruturas de Rastreamento de raios do GPU serão o padrão, dependendo da arquitetura da GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e mais recentes</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Observação:** mais informações sobre baker alimentados por GPU estão disponíveis na seção [Rastreamento de raios do GPU](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) da documentação do [Substance Bakers](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home).  **Dica:** você pode usar os *argumentos de linha de comando* a seguir ao iniciar o aplicativo para *forçar* o uso de uma infraestrutura de Rastreamento de raios do GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forçar o uso do Optix na Turing da Nvidia ou GPUs mais novas</li> <li data-preserve-html="true"><code>—force-dxr</code> : forçar o uso do DXR nas GPUs Nvidia Pascal</li> </ul> |
 
 ## Biblioteca
 

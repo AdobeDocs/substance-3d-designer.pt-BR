@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
 breadcrumb-title: ""
 description: Use o nó Transformação 2D para aplicar transformações 2D às texturas, incluindo conversão, rotação e dimensionamento.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Transformação 2D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 5%
@@ -54,7 +54,7 @@ No entanto, ela não pode ser uma correspondência perfeita para determinados ap
 >
 > Desabilitando divisão em blocos gráficos
 > 
-> Defina o [método de herança](../../../../learning-tutorials/essentials/glossary/glossary.md#inheritance) do &#39;Modo de divisão em blocos gráficos&#39; [parâmetro base](../../../../learning-tutorials/essentials/glossary/glossary.md#base-parameter) como &#39;Absoluto&#39;, que permite definir o valor do parâmetro como &#39;Sem divisão em blocos gráficos&#39;:
+> Defina o [método de herança](../../../../glossary/glossary.md) do &#39;Modo de divisão em blocos gráficos&#39; [parâmetro base](../../../../glossary/glossary.md) como &#39;Absoluto&#39;, que permite definir o valor do parâmetro como &#39;Sem divisão em blocos gráficos&#39;:
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 
@@ -69,8 +69,8 @@ No entanto, ela não pode ser uma correspondência perfeita para determinados ap
 | --- | --- |
 | <b>Matriz de transformação</b> *Precisão decimal 4* | Abra a matriz de transformação subjacente para edição direta. Permite alterar a rotação e o dimensionamento. Também pode ser ajustado pelo gizmo no Visualização 2D.   Aviso: eles não se correlacionam diretamente com a exibição e são ajustes relativos que podem ser aplicados em etapas. |
 | <b>Deslocamento</b> *Precisão decimal 2* | Define o deslocamento 2D da imagem. Permite que você altere a posição ou o deslocamento Também pode ser ajustado através do cursor no Visualização 2D.   Relaciona-se diretamente à saída Visualização 2D. |
-| <b>Modo de mapa de mipmap</b> *Inteiro* | Permite alternar para um nível [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#mipmap) manual, que reduz artefatos em uma imagem usando a filtragem de textura. |
-| <b>Nível do mipmap</b> *Inteiro* | Define o nível [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#mipmap) a ser usado.     *Disponível quando o &#39;Modo de mapa de mipmap&#39; estiver definido como &#39;Manual&#39;* |
+| <b>Modo de mapa de mipmap</b> *Inteiro* | Permite alternar para um nível [mipmap](../../../../glossary/glossary.md) manual, que reduz artefatos em uma imagem usando a filtragem de textura. |
+| <b>Nível do mipmap</b> *Inteiro* | Define o nível [mipmap](../../../../glossary/glossary.md) a ser usado.     *Disponível quando o &#39;Modo de mapa de mipmap&#39; estiver definido como &#39;Manual&#39;* |
 | <b>Cor fosca</b> *Precisão decimal 4* | A cor usada como plano de fundo quando a divisão em blocos gráficos da transformação está desativada. Ou seja, define a cor usada quando a entrada transformada não cobre uma área da saída.   Pode ser tornado transparente ao trabalhar com cores RGBA. |
 | <b>Filtragem</b> *Inteiro* | Define o método de redução da resolução usado. Não funciona muito bem com a redução de Nível do mipmap. |
 
