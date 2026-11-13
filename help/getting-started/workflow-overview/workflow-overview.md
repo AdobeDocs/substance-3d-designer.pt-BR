@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/getting-started/workflow-overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/workflow-overview.html"
 breadcrumb-title: ""
 description: Conheça o fluxo de trabalho essencial para criar materiais processuais no Substance 3D Designer do início ao fim.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Visão geral do fluxo de trabalho
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 21ee545724852c876444dcf3ed4a82af8d1e3715
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%
@@ -46,7 +46,7 @@ Para obter mais informações sobre instâncias de gráfico, há uma [seção de
 Qualquer nó em sua cadeia de operações terá alguma forma de controles: botões, controles deslizantes, configurações para você ajustar que influenciam o resultado final.\
 Se você criar um subgrafo ou quiser exportar seu arquivo de Substance para outro aplicativo, poderá criar seu próprio “painel de controle” para seus gráficos, permitindo que outros usuários os ajustem e modifiquem com um painel de controle totalmente exclusivo.
 
-Saiba mais sobre o conceito geral de parâmetros personalizados [aqui](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md) ou vá mais para a profundidade e [comece a expor parâmetros](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
+Saiba mais sobre o conceito geral de parâmetros personalizados [aqui](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) ou vá mais para a profundidade e [comece a expor parâmetros](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
 
 ## Tipos de gráfico
 
@@ -81,7 +81,7 @@ Abaixo você pode encontrar alguns exemplos típicos de casos de uso comuns.
 
 ![Forma simples no gráfico de Substance](workflow-overview.resources/simpleshape.png "Forma simples no gráfico de Substance"){width="512px" zoomable="yes"}
 
-Uma forma de máscara simples para um decalque é criada gerando[um pedaço de texto](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md) e uma [forma de disco](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape/shape.md), [extraindo a borda](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/edge-detect/edge-detect.md) do disco e finalmente [mesclando-os](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) antes de defini-los como saída final [9&rbrace;.](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)
+Uma forma de máscara simples para um decalque é criada gerando[um pedaço de texto](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md) e uma [forma de disco](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape/shape.md), [extraindo a borda](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/edge-detect/edge-detect.md) do disco e finalmente [mesclando-os](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) antes de defini-los como saída final [9}.](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)
 
 O Texto com o número, ou o thickness da aresta, pode ser exposto externamente para tornar este um gráfico mais dinâmico.
 

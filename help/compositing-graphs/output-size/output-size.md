@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/output-size.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/output-size.html"
+breadcrumb-title: ""
 description: Defina as configurações de tamanho de saída para gráficos de composição de Substance para controlar a resolução e a qualidade da textura.
 helpx_creative_field: ""
 helpx_description: Designer > Substance graphs > Output size
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Tamanho da saída
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 46563ec789547cc1add76655dbad02f5099927a6
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
-
 ---
-
 
 # Tamanho da saída
 
@@ -38,7 +36,7 @@ ht-degree: 5%
 
 O parâmetro Tamanho de saída determina a resolução da saída de *textura* por um gráfico ou nó.
 
-Uma textura que é um objeto na computação gráfica vinculado por algumas restrições impostas pela maneira como o hardware de processamento gráfico executa seus cálculos. Uma dessas restrições é que a textura deve representar uma imagem cuja contagem de pixels em X e Y é uma *potência de dois*.
+Uma textura que é um objeto na computação gráfica vinculado por algumas restrições impostas pela maneira como o hardware de processamento gráfico realiza seus cálculos. Uma dessas restrições é que a textura deve representar uma imagem cuja contagem de pixels em X e Y é uma *potência de dois*.
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -64,16 +62,16 @@ Isso também se aplica quando o valor do Tamanho de Saída é controlado por uma
 >[!IMPORTANT]
 >
 > O aumento ou a diminuição da resolução em X e Y multiplica ou divide a contagem de pixels por *4*, o que tem um impacto significativo no *desempenho* e na *área ocupada pela memória* de um gráfico.\
-> Portanto, recomendamos usar a *resolução mais baixa* realmente necessária para obter o resultado desejado. Manter as resoluções sob controle é uma das muitas nossas [diretrizes de otimização de desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md).
+> Portanto, recomendamos usar a *resolução mais baixa* realmente necessária para obter o resultado desejado. Manter as resoluções sob controle é uma das muitas nossas [diretrizes de otimização de desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md).
 
 >[!NOTE]
 >
-> Em [Gráficos de função](../../function-graphs/function-graphs.md), as `$size` e `$sizelog2` [variáveis de sistema](../../function-graphs/variables/system-variables/system-variables.md) retornam um valor Float2 correspondente à resolução atual do nó ou gráfico como uma contagem de pixels brutos ou uma potência de dois, respectivamente.\
+> Em [Gráficos de função](../../function-graphs/function-graphs.md), as `$size` e `$sizelog2` [variáveis de sistema](../../function-graphs/variables/system-variables/system-variables.md) retornam um valor Precisão decimal 2 correspondente à resolução atual do nó ou gráfico como uma contagem de pixels brutos ou uma potência de dois, respectivamente.\
 > Por exemplo, para uma imagem 1024\*512, `$size` retorna `(1024,512)` enquanto `$sizelog2` retorna `(10,9)`.
 
 ## Tamanho relativo
 
-Quando a propriedade Tamanho de Saída usa um *Método de herança Relativo a...*[&#128279;](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md), seu valor é expresso como um modificador *relativamente ao valor logarítmico herdado*.
+Quando a propriedade Tamanho de Saída usa um *Método de herança Relativo a...*[](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md), seu valor é expresso como um modificador *relativamente ao valor logarítmico herdado*.
 
 Modificadores relativos à resolução herdada variam de -12 a +12 em uma escala logarítmica, com o padrão sendo 0. Isso significa que cada etapa acima ou abaixo resulta na duplicação ou na redução da resolução para a metade. A tabela à direita fornece um exemplo de como a resolução relativa é alterada em uma dimensão para um valor herdado de 9 (ou seja, 512 = 2^9) e 11 (ou seja, 2048 = 2^11):
 
@@ -94,7 +92,7 @@ Na maioria dos casos, o [método de herança](../../compositing-graphs/inheritan
 
 * Gráfico: *Relativo ao pai*
 * Nó: *Relativo à entrada* - os valores herdados pela [entrada Primária](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) do nó são usados neste caso
-* Nó [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absoluto* - consulte a página [Recurso de bitmap](../../resources/bitmap-resource/bitmap-resource.md) e as [diretrizes de otimização de desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por que isso ocorre
+* Nó [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absoluto* - consulte a página [Recurso de bitmap](../../resources/bitmap-resource/bitmap-resource.md) e as [diretrizes de otimização de desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por que isso ocorre
 
 Exiba as propriedades de um nó ou gráfico clicando nesse item e, no painel [Propriedades](../../interface/properties/properties.md), localize a propriedade <b>Tamanho da Saída</b> na seção <b>Parâmetros base</b>. Clique no menu suspenso método de herança e selecione o método de herança desejado.
 

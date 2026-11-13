@@ -1,22 +1,20 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/release-notes/version-15-0.html"
-breadcrumb-title: ''
-description: Revise as notas de versão do Substance 3D Designer versão 15.0 para saber mais sobre o novo renderizador 3D e suporte nativo ao USD.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-15-0.html"
+breadcrumb-title: ""
+description: Consulte as notas de versão do Substance 3D Designer versão 15.0 para saber mais sobre o novo renderizador 3D e o suporte nativo ao USD.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 15.0
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Versão 15.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: fde9d7a455c1c7b366323c119f4c1f9a2c114952
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1894'
 ht-degree: 0%
-
 ---
-
 
 # Versão 15.0
 
@@ -41,13 +39,13 @@ A [barra de ferramentas de exibição 3d](../../interface/3d-view/3d-view.md) fo
 * <b>Ativar sombras:</b> para ativar sombras na cena, útil para ver como os materiais se comportam de acordo com a luz.
 * <b>Habilitar o plano terrestre:</b> para habilitar ou não o plano terrestre na cena.
 
-Além disso, a tecla de atalho para girar a luz ambiente foi alterada para corresponder aos outros aplicativos Substance, então agora é possível clicar com o *<b>shift-right</b>* em vez de *<b>ctrl-shift-right click</b>*.
+Além disso, a tecla de atalho para girar a iluminação do ambiente foi alterada para corresponder aos outros aplicativos Substance, então agora é possível clicar com o *<b>shift-right</b>* em vez de *<b>ctrl-shift-right click</b>*.
 
 ### Pós-efeitos
 
-[Os pós-efeitos voltaram](../../interface/3d-view/camera/post-effects/post-effects.md)! Elas agora estão disponíveis pelo menu Câmera e são desenvolvidas internamente.
+[Os Pós-efeitos voltaram](../../interface/3d-view/camera/post-effects/post-effects.md)! Elas agora estão disponíveis pelo menu Câmera e são desenvolvidas internamente.
 
-* <b>Bloom:</b> simule o brilho em pontos brilhantes como luzes e reflexos, permitindo visualizar melhor superfícies emissivas.
+* <b>Inchar</b> simula o brilho em torno de pontos brilhantes como luzes e reflexos, permitindo visualizar melhor as superfícies do emissivo.
 * <b>Mapeamento de tons: </b>o intervalo de cores com perfis para obter um efeito de intervalo dinâmico alto (HDR).
 * A <b>Profundidade de campo:</b> simula as propriedades de foco de uma lente de câmera (somente rasterizador).
 
@@ -55,16 +53,16 @@ Além disso, a tecla de atalho para girar a luz ambiente foi alterada para corre
 
 ## Edição de ativo em contexto
 
-Ao trabalhar em seus materiais, talvez você queira [visualizá-los no contexto de uma cena 3D específica](../../working-with-3d-scenes/working-with-3d-scenes.md). É por isso que adicionamos a possibilidade de importar e renderizar uma cena completa, com todas as suas texturas, câmeras e luzes. E cereja em cima, se esta cena faz referência a sombreadores MaterialX, eles serão renderizados corretamente com o rasterizador!
+Ao trabalhar em seus materiais, talvez você queira [visualizá-los no contexto de uma cena 3D específica](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md). Foi por isso que adicionamos a possibilidade de importar e renderizar uma cena completa, com todas as suas texturas, câmeras e luzes. E cereja em cima, se esta cena faz referência a sombreadores MaterialX, eles serão renderizados corretamente com o rasterizador!
 
-Cena ![USD carregada e renderizada no Designer](version-15-0.resources/feature_2.png)
+![Cena do USD carregada e renderizada no Designer](version-15-0.resources/feature_2.png)
 
-Depois de importado, você pode trabalhar em sua cena selecionando uma malha (com um SHIFT + clique ou graças ao navegador de cena) e [substituindo qualquer um de seus materiais](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md). Você pode então:
+Depois de importado, você pode trabalhar em sua cena selecionando uma malha (com um SHIFT + clique ou graças ao navegador de cena) e [substituindo qualquer um de seus materiais](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md). Você pode então:
 
 * Crie ou carregue um gráfico e aplique-o a um material de cena.
-* Faça ajustes em um material existente [extraindo suas texturas](../../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md) em um novo gráfico.
+* Faça ajustes em um material existente [extraindo suas texturas](../../learning-tutorials/3d-view/working-with-3d-scenes/extracting-materials/extracting-materials.md) em um novo gráfico.
 
-Por fim, depois que a cena 3d for editada, você poderá [exportá-la](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) como um novo arquivo ou como uma nova camada do arquivo original, evitando a perda de dados (somente para o formato USD).
+Por fim, depois que a cena 3d for editada, você poderá [exportá-la](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md) como um novo arquivo ou como uma nova camada do arquivo original, evitando a perda de dados (somente para o formato USD).
 
 Por último, mas não menos importante, mais formatos 3d agora são suportados para importação e exportação: USD (+ usda, usdc, usdz), STL, PLY e GLTF, além de formatos já disponíveis FBX e OBJ.
 
@@ -100,7 +98,7 @@ Se você precisar trabalhar com texturas não quadradas, essa nova opção é fe
 
 ## Baking
 
-Embora a interface de cozimento tenha visto apenas pequenas atualizações (consulte a lista detalhada abaixo para obter mais informações), a biblioteca de panificação foi totalmente reconstruída para usar panificadores baseados em GPU, resultando em um desempenho muito melhor. Juntamente com os novos formatos de arquivo compatíveis mencionados acima, esta atualização representa um avanço substancial para usuários envolvidos em fluxos de trabalho de culinária.
+Embora a interface de fça bake tenha recebido apenas pequenas atualizações (consulte a lista detalhada abaixo para obter mais informações), a biblioteca de baker foi totalmente reconstruída para usar baker baseados em GPU, resultando em um desempenho muito melhor. Juntamente com os novos formatos de arquivo compatíveis mencionados acima, esta atualização representa um avanço substancial para os usuários envolvidos no fça bake de fluxos de trabalho.
 
 Observação: se você estava usando sbsbaker.exe para automatizar o processo, a ferramenta foi renomeada para substance3d\_baker.exe (use substance3d-baker —help para obter mais informações).
 
@@ -120,23 +118,23 @@ Todos os anos, a [Plataforma de Referência VFX](https://vfxplatform.com/) publi
 
 ### Adicionado
 
-* [Exibição 3D] Renderizador completamente novo, com modos rasterizador e rastreador de caminho
-* [Visualização 3D] Adicione uma ferramenta de seleção para escolher um objeto na cena 3D
-* [Exibição 3D] Adicionar nova “Exportar cena com camadas...” ação no menu “Cena”
+* [Visualização 3D] Renderizador completamente novo, com modos rasterizador e pathtracer
+* [Visualização 3D] Adicionar uma ferramenta de seleção para escolher um objeto na cena 3D
+* [Visualização 3D] Adicionar nova “Exportar cena com camadas...” ação no menu “Cena”
 * [Visualização 3D] Adicionar novos botões da barra de ferramentas
-* [Exibição 3D] Adicione a possibilidade de alternar entre várias câmeras contidas em uma cena do USD
-* [Visualização 3D] Permita que o foco se concentre no objeto selecionado ao pressionar “F” na janela de visualização
-* [Exibição 3D] Permite gerar um Substance Gráfico de composição a partir de um material existente
-* [Exibição 3D] Permite enviar um Gráfico de composição SBS na Exibição 3D e atribuir sua saída exclusiva ao uso de Ambiente/Panorama
-* [Visualização 3D] Limpe a seleção atual pressionando a tecla Escape
-* [Visualização 3D] Exibir uma cena 3D importada com texturas
+* [Visualização 3D] Adicione a possibilidade de alternar entre várias câmeras contidas em uma cena de USD
+* [Visualização 3D] Permita que o foco se concentre no objeto selecionado ao pressionar &#39;F&#39; no visor
+* [Visualização 3D] Permitir a geração de um gráfico de composição de Substance a partir de um material existente
+* [Visualização 3D] Permite enviar um SBS Comp Graph no Visualização 3D e atribui sua saída exclusiva ao uso de Environment/Panorama
+* [Visualização 3D] Limpar a seleção atual pressionando a tecla Escape
+* [Visualização 3D] Exibir uma cena 3D importada com o textura
 * [Visualização 3D] Distinguir controles de repetição de textura X e Y
-* [Exibição 3D] Ativar/desativar sombras
-* [Exibição 3D] Ativar/desativar plano terrestre
-* [Exibição 3D] No menu “Materiais”, adicione “Remover” apenas para os Materiais que foram adicionados manualmente e não são usados
-* [Exibição 3D] No menu “Materiais”, remova a ação “Remover tudo”
+* [Visualização 3D] Ativar/desativar sombras
+* [Visualização 3D] Ativar/desativar plano terrestre
+* [Visualização 3D] No menu “Materiais”, adicione “Remover” apenas para os Materiais que foram adicionados manualmente e não são usados
+* [Visualização 3D] No menu “Materiais”, remova a ação “Remover tudo”.
 * [Visualização 3D] Tornar arquivos USDZ exportados independentes
-* [Exibição 3D] Tornar as propriedades do renderizador persistentes ao alternar o modo de renderizador
+* [Visualização 3D] Tornar as propriedades do renderizador persistentes ao alternar o modo de renderizador
 * [Visualização 3D] Preservar as entradas de material existentes ao substituir um Material
 * [Visualização 3D] Reorganizar propriedades da câmera
 * [Visualização 3D] Remover ações “Câmera/Salvar captura de tela...” e “Captura de tela da câmera/cópia para a área de transferência”

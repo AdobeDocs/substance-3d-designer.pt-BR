@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: Solucione problemas de Visualização 3D no Substance 3D Designer, incluindo problemas de renderização, exibição e desempenho.
 helpx_creative_field: ""
@@ -7,16 +7,16 @@ helpx_description: Designer > Technical issues > 3D View issues
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Problemas de visualização 3D
+title: Visualização 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1723'
 ht-degree: 0%
 ---
 
-# Problemas de visualização 3D
+# Visualização 3D
 
 Esta página lista problemas técnicos relacionados à [exibição 3D](../../interface/3d-view/3d-view.md) no Substance 3D Designer e oferece etapas de solução de problemas para cada um.
 
@@ -112,7 +112,7 @@ Você pode continuar usando o renderizador OpenGL por padrão, usando a [nova op
 4. Defina a opção &#39;Renderizador padrão&#39; como &#39;OpenGL (deprecated)&#39;
 5. Clique em &#39;OK&#39; para validar as alterações
 
-Agora, toda nova visualização 3D usará o renderizador OpenGL por padrão, o que permitirá que você continue trabalhando como antes.
+Agora, todos os novos Visualização 3D usarão o renderizador OpenGL por padrão, o que permitirá que você continue trabalhando como antes.
 
 >[!NOTE]
 >
@@ -165,7 +165,7 @@ Depois de trabalhar nos dados enviados para a **saída [do** do Height](../../co
 
 ![(tick)](3d-view-issues.resources/check.svg) **Etapas recomendadas**
 
-Verifique se os dados do height estão *convertidos em normais* que estão conectados à saída **Normal** [&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md).
+Verifique se os dados do height estão *convertidos em normais* que estão conectados à saída **Normal** [](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md).
 
 Ao usar a técnica de **Deslocamento de mosaico** - consulte “objeto 3D plano” acima - os objetos podem *se deformar* para seguir os dados do height, mas sua superfície *não reagirá de forma diferente à luz* até que seus *normais* também sejam modificados para levar em conta os dados do height.
 
@@ -194,7 +194,7 @@ A imagem renderizada parece desfocada ou pixelada quando o sistema usa o *dimens
 
 Por padrão, o Designer usa a resolução de exibição *dimensionada* para definir a resolução de renderização da [exibição 3D](../../interface/3d-view/3d-view.md). Você pode alterar isso para que a resolução de exibição *nativa* seja usada em vez disso para uma renderização nítida.
 
-Abra o menu **Editar** e selecione a opção **Preferências...**. Na janela [Preferências](../../interface/preferences-window/preferences-window.md), abra a seção **Exibição 3D** e defina o parâmetro **Escala de viewport** como *Nenhum*.
+Abra o menu **Editar** e selecione a opção **Preferências...**. Na janela [Preferências](../../interface/preferences-window/preferences-window.md), abra a seção **Visualização 3D** e defina o parâmetro **Escala de viewport** como *Nenhum*.
 
 </td>
 <td style="border: 0; width: 40%; vertical-align: top">
@@ -213,7 +213,7 @@ Depois de atualizar o Designer para a versão 15.0.0, não consigo encontrar o p
 
 ![(tick)](3d-view-issues.resources/check.svg) **Etapas recomendadas**
 
-Ao usar os novos renderizadores (Rasterizador e GPU Pathtracer), o “fator de mosaico” é encontrado nas propriedades desses renderizadores. No Modo de Exibição 3D, vá para <b>Renderizador > Editar configurações</b>. A propriedade será listada na área de Propriedades.
+Ao usar os novos renderizadores (Rasterizador e GPU Pathtracer), o “fator de mosaico” é encontrado nas propriedades desses renderizadores. No Visualização 3D, vá para <b>Renderizador > Editar configurações</b>. A propriedade será listada na área de Propriedades.
 
 >[!NOTE]
 >
@@ -231,7 +231,7 @@ O sombreamento de objetos depende de seus vetores normais, tangentes e binormais
 
 Por exemplo, uma escala de 2 e uma polarização de -1 adapta o valor x de `[0, 1]` para `[-1, 1]` assim: `x * 2 - 1`.
 
-O Designer não aplica uma escala e uma polarização normais a menos que sejam especificadas por uma malha 3D. Se essas informações estiverem ausentes, um aviso será emitido no Console ao [substituir qualquer um de seus materiais](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md):
+O Designer não aplica uma escala e uma polarização normais a menos que sejam especificadas por uma malha 3D. Se essas informações estiverem ausentes, um aviso será emitido no Console ao [substituir qualquer um de seus materiais](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -240,9 +240,9 @@ O Designer não aplica uma escala e uma polarização normais a menos que sejam 
 
 ![(tick)](3d-view-issues.resources/check.svg) **Etapas recomendadas**
 
-Para cenas exportadas para formatos USD há algum tempo: exporte a cena novamente usando uma versão recente do USD, que incluirá os dados necessários. Preste atenção às propriedades relacionadas à escala normal e à polarização, se houver, que dependerá do software usado para exportar a cena.
+Para cenas exportadas para formatos USD há algum tempo: reexporte a cena usando uma versão recente do USD, que incluirá os dados necessários. Preste atenção às propriedades relacionadas à escala normal e à polarização, se houver, que dependerá do software usado para exportar a cena.
 
-Ao [substituir um material](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), o Designer processa a malha e computa todos os dados ausentes relacionados às suas normais, tangentes e binormais. Se a escala e a polarização padrão do Designer corresponderem às necessárias para a malha, ela parecerá correta quando substituída.
+Ao [substituir um material](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), o Designer processa a malha e computa todos os dados ausentes relacionados às suas normais, tangentes e binormais. Se a escala e a polarização padrão do Designer corresponderem às necessárias para a malha, ela parecerá correta quando substituída.
 
 ## Falha ao iniciar o Visualização 3D
 

@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/resources/bitmap-resource.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/bitmap-resource.html"
+breadcrumb-title: ""
 description: Saiba como importar, criar e usar recursos de bitmap no Substance 3D Designer para a criação de materiais com base em textura.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Recurso de bitmap
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4f8830fa9ab6012f0a7ba5054eb171b151c44874
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '648'
 ht-degree: 2%
-
 ---
-
 
 # Recurso de bitmap
 
@@ -66,9 +64,9 @@ Os recursos de bitmap em um pacote têm vários atributos que podem ser personal
 | Tags | Usado para [classificar e organizar o recurso](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) na [Biblioteca](../../interface/the-library/the-library.md). |
 | Dados do usuário | Dados extras opcionais, não usados em bitmaps. |
 | Mostrar na biblioteca | Determina se o bitmap deve ficar oculto na [exibição Biblioteca.](../../interface/the-library/the-library.md) |
-| Formato de bitmap | Raw ou Jpeg, tem um grande efeito no tamanho de arquivo SBSAR. Consulte nossas [diretrizes de redução de tamanho de arquivo](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) para saber mais. |
+| Formato de bitmap | Raw ou Jpeg, tem um grande efeito no tamanho de arquivo SBSAR. Consulte nossas [diretrizes de redução de tamanho de arquivo](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) para saber mais. |
 | Qualidade de compactação do bitmap | Afeta somente a compactação Jpeg, determina o equilíbrio qualidade/tamanho do arquivo. |
 
 ## Redução do tamanho do arquivo
 
-Consulte a página [Diretrizes de redução de tamanho de arquivo](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) na seção [Práticas recomendadas](../../best-practices/best-practices.md) para obter nossas recomendações sobre a minimização do tamanho de arquivo de bitmaps incorporados aos [ativos publicados do Substance 3D (SBSAR)](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
+Consulte a página [Diretrizes de redução de tamanho de arquivo](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) na seção [Práticas recomendadas](../../learning-tutorials/essentials/best-practices/best-practices.md) para obter nossas recomendações sobre a minimização do tamanho de arquivo de bitmaps incorporados aos [ativos publicados do Substance 3D (SBSAR)](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).

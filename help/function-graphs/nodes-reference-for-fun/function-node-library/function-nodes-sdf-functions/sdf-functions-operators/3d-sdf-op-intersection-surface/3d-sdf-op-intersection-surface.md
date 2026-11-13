@@ -1,13 +1,11 @@
 ---
 title: Superfície de interseção
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Operador > Superfície de interseção
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '104'
 ht-degree: 1%
-
 ---
-
 
 # Superfície de interseção
 
@@ -34,12 +32,12 @@ Retorna a superfície da parte de uma forma SDF base que é cruzada por outra fo
 
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
 |  |  |
 | :--- | :--- |
-| <b>SDF Base</b> *Flutuante* | A forma SDF na qual a superfície resultante se baseia. |
-| <b>SDF de interseção</b> *Flutuante* | A forma SDF que faz interseção com a forma SDF base. |
-| <b>Thickness</b> *Flutuante* | O thickness da superfície resultante.<br><br><i>Padrão: 0,02</i> |
+| <b>SDF Base</b> *Precisão decimal* | A forma SDF na qual a superfície resultante se baseia. |
+| <b>SDF de interseção</b> *Precisão decimal* | A forma SDF que faz interseção com a forma SDF base. |
+| <b>Thickness</b> *Precisão decimal* | O thickness da superfície resultante.<br><br><i>Padrão: 0,02</i> |

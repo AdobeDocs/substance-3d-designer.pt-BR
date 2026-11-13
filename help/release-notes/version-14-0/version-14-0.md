@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/release-notes/version-14-0.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-14-0.html"
+breadcrumb-title: ""
 description: Revise as notas de versão do Substance 3D Designer versão 14.0 para saber mais sobre novos nós, navegação gráfica e melhorias de desempenho.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 14.0
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Versão 14.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: e540abf8ed046d72f116e9e43ae0743c5ae39c24
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
-
 ---
-
 
 # Versão 14.0
 
@@ -38,7 +36,7 @@ Esta versão 14.0 traz muito conteúdo novo com os novos nós listados abaixo:
 
 * <b>Filtro de Kuwahara</b>: se você quiser ir ainda mais longe com a estilização, poderá gerar alguns efeitos de pintura graças aos filtros de [Cor de Kuwahara anisotrópica](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara/anisotropic-kuwahara.md) / [tons de cinza](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara-gra/anisotropic-kuwahara-grayscale.md). Em detalhes, ele aplica um desfoque direcional anisotrópico que se adapta aos detalhes da imagem. O resultado é uma imagem que parece fluir na direção das formas dentro.
 
-Estes nós (Quantize a cor e Kuwahara anisotrópico) estão explicados neste [tutorial](https://www.adobe.com/go/designer-tutorial-quantize_br). Ele mostra como usá-los para estilizar materiais, bem como manipular cores de forma mais eficiente e intuitiva!
+Estes nós (Quantize a cor e Kuwahara anisotrópico) estão explicados neste [tutorial](https://www.adobe.com/go/designer-tutorial-quantize). Ele mostra como usá-los para estilizar materiais, bem como manipular cores de forma mais eficiente e intuitiva!
 
 Outros nós poderosos unem-se ao partido:
 
@@ -131,11 +129,11 @@ Descombinar normal
 
 ## Melhorias na qualidade de vida
 
-* <b>Os desempenhos </b>e a <b>capacidade de resposta</b> ao trabalhar em projetos grandes foram aprimorados. Por exemplo, a remoção de nós pode ser até 75 vezes mais rápida. O tempo de [cozimento](../../glossary/glossary.md) também foi reduzido para gráficos que fazem referência várias vezes ao mesmo bitmap.
-* <b>Parâmetros herdados</b>: quando um parâmetro é [herdado](../../glossary/glossary.md), em vez de mostrar o valor padrão, agora exibimos o herdado para que você saiba o valor usado atualmente. Saiba mais sobre herança em [esta página dedicada da nossa documentação](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
+* <b>Os desempenhos </b>e a <b>capacidade de resposta</b> ao trabalhar em projetos grandes foram aprimorados. Por exemplo, a remoção de nós pode ser até 75 vezes mais rápida. O tempo de [cozimento](../../learning-tutorials/essentials/glossary/glossary.md#cooking) também foi reduzido para gráficos que fazem referência várias vezes ao mesmo bitmap.
+* <b>Parâmetros herdados</b>: quando um parâmetro é [herdado](../../learning-tutorials/essentials/glossary/glossary.md#inheritance), em vez de mostrar o valor padrão, agora exibimos o herdado para que você saiba o valor usado atualmente. Saiba mais sobre herança em [esta página dedicada da nossa documentação](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
 * O <b>suporte a trackpad</b> no MacOS foi totalmente reformulado para ser mais natural e estar em conformidade com outros softwares. Mover os nós além das bordas da [Exibição de gráfico](../../interface/the-graph-view/the-graph-view.md) também foi repensado para ser mais suave e consistente em todos os sistemas operacionais.
 
-* <b>Exibição 2D: </b>quando a exibição lado a lado está habilitada na [exibição 2D](../../interface/2d-view/2d-view.md), agora você pode obter valores mesmo para pixels que não estão no bloco original: ajuda muito verificar [amostragem](../../glossary/glossary.md) e transições de valor entre blocos.
+* <b>Visualização 2D: </b>quando a exibição lado a lado está habilitada no [Visualização 2D](../../interface/2d-view/2d-view.md), agora você pode obter valores mesmo para pixels que não estão no bloco original: ajuda muito verificar a [amostragem](../../learning-tutorials/essentials/glossary/glossary.md#texture-sampling) e as transições de valor entre os blocos.
 
 ![exibição 2d](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -164,7 +162,7 @@ A API de script inclui quatro novos métodos:
 * Métodos para obter e definir o tipo de gráfico de um gráfico de composição de Substance: myGraph.setGraphType(”newType”) ; myGraph.getGraphType()
 * Método para abrir um recurso de pacote em seu editor (por exemplo, um gráfico de Substance na Visualização de gráfico): myUIManager.openResourceInEditor(myResource)
 * Método para selecionar um recurso de pacote no Explorer (por exemplo, um gráfico de Substance): myUIManager.setExplorerSelection(myResource)
-* Método para enquadrar um nó específico na exibição de gráfico: myUIManager.focusGraphNode(myGraphViewID, myNode)
+* Método para quadro um nó específico na exibição de gráfico: myUIManager.focusGraphNode(myGraphViewID, myNode)
 
 ## Requisitos da plataforma VFX
 
@@ -198,7 +196,7 @@ Observe que essas atualizações têm duas consequências principais:
 * [Content] Preterir nó &#39;Negate Precisão decimal1&#39; no gráfico de função Substance
 * [Content] Renomeie “Quantize cor” para “Quantize cor (simples)”
 * [Visualização 2D] Exibir valores no painel Informações para pixels fora do intervalo 0-1
-* [Mecanismo]&#x200B;[Texto] Novo kerning para algumas fontes
+* [Mecanismo][Texto] Novo kerning para algumas fontes
 * [Graph] Melhorar o tempo de invalidação ao editar subgrafos profundos ao usar a edição no contexto
 * [Vinculador] Não duplicar bitmaps em SBSASM
 * [Parâmetros] Adiciona um novo widget “função” para todos os tipos de parâmetro de entrada
@@ -207,15 +205,15 @@ Observe que essas atualizações têm duas consequências principais:
 * [UX] Modernizar panorâmica ao atingir a borda do gráfico ao selecionar
 * [UX] Remover a funcionalidade “Desativar Hi DPI”
 * [Branding] Nova marca para a tela de apresentação e a janela Sobre
-* [Mapa de degradê] Adicionar uma maneira de deslocar todas as teclas e loop
+* [Mapa de gradiente] Adicionar uma maneira de deslocar todas as teclas e loop
 * [Library] Alternar todos os filtros padrão para maiúsculas e minúsculas da frase
-* [API] Adicionar método para enquadrar um nó específico no visor da Exibição de gráfico
+* [API] Adicionar método para quadro um nó específico no visor da Exibição de gráfico
 * [API] Adicionar método para abrir um recurso de pacote em seu editor (por exemplo, um gráfico de Substance na Exibição de gráfico)
 * [API] Adicionar método para selecionar um recurso de pacote no Explorer (por exemplo, um gráfico de Substance)
 * [API] Adicionar métodos para obter e definir o tipo de gráfico de um gráfico de composição de Substance
 * [Terceiros] Siga as recomendações das plataformas 2023 VFX
 * [Terceiros] Siga as recomendações das plataformas 2024 VFX
-* [Terceiro] Atualize o impulso para 1.82.0 + US$ para 23.08
+* [Terceiro] Atualize o aumento para 1.82.0 + USD para 23.08
 * [ThirdParty] Atualize o NGL para 1.38
 * [Terceiros] Atualize o OpenColorIO para 2.3.x
 * [ThirdParty] Atualize o OpenExr para a versão 3.2.x
@@ -229,7 +227,7 @@ Observe que essas atualizações têm duas consequências principais:
 
 ### Correções
 
-* [Bakers] Falha ao reassentar uma cena cujo nome de arquivo foi alterado
+* [Baker] Falha ao reativar uma cena cujo nome de arquivo foi alterado
 * [Baker] Falha ao salvar baker predefinidos em arquivo JSON
 * [Content] &#39;Dispersão na spline&#39;: Parâmetro alfa Expor imagem de entrada
 * [Content] &#39;Tile Sampler Color&#39;: expressão visibleif ausente

@@ -1,13 +1,11 @@
 ---
 title: Prismo hexagonal
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Primitivo > Prisma hexagonal
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '157'
 ht-degree: 1%
-
 ---
-
 
 # Prismo hexagonal
 
@@ -34,14 +32,14 @@ Uma Função SDF para um prisma de 6 lados de height ajustável, raio e arredond
 
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
 |  |  |
 | :--- | :--- |
-| <b>Height</b> *Flutuante* | O height Z-up do prisma hexagonal de sua base.<br><br><i>Padrão: 1</i> |
-| <b>Raio</b> *Flutuante* | O raio do prisma hexagonal.<br><br><i>Padrão: 0,5</i> |
-| <b>Arredondamento</b> *Flutuante* | O raio dos arcos arredondados aplicados às bordas do prisma hexagonal.<br><br><i>Observação:</i> bordas sólidas podem aparecer onde os raios de arredondamento se cruzam.<br><br><i>Padrão: 0</i> |
-| <b>Posição central</b> *Flutuante3* | A posição do espaço global da tabela dinâmica do prisma hexagonal.<br><br><i>Padrão: (0, 0, 0)</i> |
-| <b>P</b> *Flutuante3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |
+| <b>Height</b> *Precisão decimal* | O height Z-up do prisma hexagonal de sua base.<br><br><i>Padrão: 1</i> |
+| <b>Raio</b> *Precisão decimal* | O raio do prisma hexagonal.<br><br><i>Padrão: 0,5</i> |
+| <b>Arredondamento</b> *Precisão decimal* | O raio dos arcos arredondados aplicados às bordas do prisma hexagonal.<br><br><i>Observação:</i> bordas sólidas podem aparecer onde os raios de arredondamento se cruzam.<br><br><i>Padrão: 0</i> |
+| <b>Posição central</b> *Precisão decimal 3* | A posição do espaço global da tabela dinâmica do prisma hexagonal.<br><br><i>Padrão: (0, 0, 0)</i> |
+| <b>P</b> *Precisão decimal 3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |

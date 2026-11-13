@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/3d-view.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view.html"
 breadcrumb-title: ""
 description: Use a visualização 3D no Substance 3D Designer para visualizar materiais em objetos 3D e testar condições de iluminação.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Visualização 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '3549'
 ht-degree: 1%
@@ -18,7 +18,7 @@ ht-degree: 1%
 
 # Visualização 3D
 
-A visualização 3D ajuda você a visualizar e entender seus materiais com malhas personalizadas e materiais PBR renderizados.<br>Assim como ocorre com todas as janelas do Substance 3D Designer, ele funciona com outras janelas por meio de opções de menu de clique com o botão direito do mouse e operações de arrastar e soltar.
+O Visualização 3D ajuda você a visualizar e entender seus materiais com malhas personalizadas e materiais PBR renderizados.<br>Assim como ocorre com todas as janelas do Substance 3D Designer, ele funciona com outras janelas por meio de opções de menu de clique com o botão direito do mouse e operações de arrastar e soltar.
 
 A visualização 3D também fornece dois métodos principais de renderização de materiais em cenas 3D:
 * Visualização rápida e em tempo real com o **Rasterizador** e os **OpenGL** renderizadores
@@ -40,7 +40,7 @@ A seção abaixo explica como realizar ações comuns resumidamente, juntamente 
 
 ### Navegação
 
-A câmera e o ambiente de exibição 3D podem ser manipulados de três maneiras:
+A Visualização 3D e o ambiente podem ser manipulados de três maneiras:
 
 * <b>Órbita:</b> LMB+Arrastar
 * <b>Panorâmica</b>: MMB+Arrastar/Ctrl+RMB+Arrastar
@@ -76,17 +76,17 @@ Você pode interagir com malhas diretamente na viewport:
 
 <b>Segure e clique no LMB em uma malha para selecionar uma malha.</b> As malhas selecionadas têm um contorno azul.
 
-<b>Pressione F para focalizar em uma malha selecionada</b>. A focagem de uma malha move a câmera para enquadrá-la e orbitar ao redor dela.
+<b>Pressione F para focalizar em uma malha selecionada</b>. A focagem de uma malha move a câmera para quadro-la e orbitar ao redor dela.
 
 <b>Clique em RMB enquanto uma malha é selecionada</b> para acessar suas [ações materiais](#material-actions) em um menu contextual.
 
 <b>Pressione Esc para cancelar a seleção.</b> O cursor não precisa estar na malha.
 
-![Exibição 3D - Focalizar e desmarcar](3d-view.resources/sceneBrowser-focus.gif "Exibição 3D - Focalizar e desmarcar"){zoomable="yes"}
+![Visualização 3D - Focalizar e desmarcar](3d-view.resources/sceneBrowser-focus.gif "Visualização 3D - Focalizar e desmarcar"){zoomable="yes"}
 
 *Selecionar, focar, desmarcar*
 
-![Exibição 3D - Menu contextual](3d-view.resources/sceneBrowser-contextualMenu.gif "Exibição 3D - Menu contextual"){zoomable="yes"}
+![Visualização 3D - Menu contextual](3d-view.resources/sceneBrowser-contextualMenu.gif "Visualização 3D - Menu contextual"){zoomable="yes"}
 
 *Selecionar, menu contextual*
 
@@ -138,32 +138,32 @@ Ao *carregar um gráfico*, suas saídas são aplicadas automaticamente no Visual
 > 
 > Se você usar malhas personalizadas com mais de um material, será solicitado a escolher a qual slot de material atribuir o material. Com qualquer um dos métodos acima, clique em um slot para confirmar sua escolha. Para obter mais informações sobre os materiais e suas atribuições, leia a seção detalhada abaixo.
 
-![Visualizando nó vs. saídas de gráfico na Visualização 3D](3d-view.resources/3d-channel.gif "Visualizando nó vs. saídas de gráfico na Visualização 3D")
+![Exibindo saídas de nó vs de gráfico em Visualização 3D](3d-view.resources/3d-channel.gif "Exibindo saídas de nó vs de gráfico em Visualização 3D")
 
 ### Nó individual/saída do gráfico
 
-Você pode exibir apenas uma única saída em qualquer canal de material disponível na [Exibição 3D](https://substance3d.adobe.com/). Isso é usado com menos frequência, mas é bom para visualizar testes rápidos ou nós individuais sem saída.
+Você pode exibir apenas uma única saída em qualquer canal de material disponível no [Visualização 3D](https://substance3d.adobe.com/). Isso é usado com menos frequência, mas é bom para visualizar testes rápidos ou nós individuais sem saída.
 
-Você pode exibir qualquer nó, não apenas os nós de saída, clicando com o botão direito do mouse no [Modo de exibição de Gráfico](../../interface/the-graph-view/the-graph-view.md) e escolhendo <b>Modo de Exibição 3D</b>. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
+Você pode exibir qualquer nó, não apenas os nós de saída, clicando com o botão direito do mouse no [Modo de exibição de gráfico](../../interface/the-graph-view/the-graph-view.md) e escolhendo <b>Modo de exibição em Visualização 3D</b>. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
 
-Você também pode usar *RMB* para arrastar e soltar qualquer nó da exibição Gráfico para a exibição 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
+Você também pode usar *RMB* para arrastar e soltar qualquer nó da exibição Gráfico para o Visualização 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
 
-Você pode exibir qualquer saída de gráfico individual expandindo o recurso de gráfico no encaixe do [Explorer](../the-explorer-window/the-explorer-window.md) e usando o *LMB* para arrastar essa saída para a Exibição 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
+Você pode exibir qualquer saída de gráfico individual expandindo o recurso de gráfico no encaixe do [Explorer](../the-explorer-window/the-explorer-window.md) e usando o *LMB* para arrastar essa saída para o Visualização 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
 
 ![Visualização de malhas 3D personalizadas](3d-view.resources/3d-mesh.gif "Visualização de malhas 3D personalizadas")
 
 ## Exibir (personalizar) cenas 3D
 
-O Designer oferece uma dúzia de malhas predefinidas. Essas malhas têm coordenadas UV uniformes e utilizáveis e servem à maioria dos cenários para texturas de revestimento. Também é possível importar e visualizar suas próprias malhas 3D.\
+O Designer oferece uma dúzia de malhas predefinidas. Essas malhas têm coordenadas UV uniformes e utilizáveis e servem a maioria dos cenários para texturas de azulejos. Também é possível importar e visualizar suas próprias malhas 3D.\
 Escolha qualquer uma das malhas padrão no menu suspenso <b>Cena</b> na barra superior.
 
-Para cenas 3D personalizadas, vá para a seção [Trabalhando com cenas 3D](../../working-with-3d-scenes/working-with-3d-scenes.md).
+Para cenas 3D personalizadas, vá para a seção [Trabalhando com cenas 3D](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md).
 
 ![Alterando propriedades do material](3d-view.resources/3d-materials.gif "Alterando propriedades do material")
 
 ## Alterar propriedades do sombreador
 
-Há alguns [sombreadores](../../glossary/glossary.md) diferentes disponíveis por padrão no Designer, e cada sombreador tem opções além de apenas canais de textura. Eles podem ser configurados individualmente.
+Há alguns [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#shader) diferentes disponíveis por padrão no Designer, e cada sombreador tem opções além de apenas canais de textura. Eles podem ser configurados individualmente.
 
 Lembre-se de que os sombreadores são diferentes nos [renderizadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) do Designer e somente configurações marcadas com um rótulo &#39;Comum&#39; serão mantidas ao alternar os renderizadores.
 
@@ -187,16 +187,16 @@ Os sombreadores podem ser redefinidos usando as ações “Redefinir material”
 
 ## Exportar cena
 
-Saiba como exportar cenas 3D em [esta página](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Saiba como exportar cenas 3D em [esta página](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 ### Exportar malha em mosaico (somente renderizador OpenGL)
 
-Você pode exportar a malha da <b>Exibição 3D</b> para um arquivo nos formatos <b>OBJ</b>, <b>FBX</b> ou <b>PLY</b>. Se o deslocamento *mosaico* estiver habilitado, a subdivisão da geometria será inserida na malha exportada.
+Você pode exportar a malha do <b>Visualização 3D</b> para um arquivo nos formatos <b>OBJ</b>, <b>FBX</b> ou <b>PLY</b>. Se o deslocamento *mosaico* estiver habilitado, a subdivisão da geometria será feita bake na malha exportada.
 
 Entretanto, os normais de vértice da malha original podem não corresponder à sua nova forma deslocada, o que significa que a malha deslocada pode não ser renderizada corretamente. É possível gerenciar isso de duas maneiras:
 
 * Use a malha *mapa normal* que fornecerá os normais corretos
-* *Recalcular os normais de malha* na exportação usando o mapa de malha normal, o que significa que esses normais são colocados na malha exportada e que o mapa normal não é mais necessário
+* *Recalcule os normais de malha* na exportação usando o mapa de normal de malha, o que significa que esses normais são feitos bake para a malha exportada e que o mapa normal não é mais necessário
 
 Para exportar a malha de Visualização 3D, vá para <b>Cena > Exportar malha em mosaico...</b>, defina sua escolha com relação ao recálculo normal e selecione um local, nome e formato de arquivo para a malha exportada.
 
@@ -220,7 +220,7 @@ Para exportar a malha de Visualização 3D, vá para <b>Cena > Exportar malha em
 >
 > **TDR (somente Windows)**
 > 
-> Este recurso requer que o <b>Timeout Detection and Recovery (TDR)</b> corresponda aos valores recomendados em [esta página](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) da nossa documentação, conforme estabelecido nos [Requisitos técnicos](../../getting-started/system-requirements/system-requirements.md) da Designer.
+> Este recurso requer que o <b>Timeout Detection and Recovery (TDR)</b> corresponda aos valores recomendados em [esta página](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) da nossa documentação, conforme estabelecido nos [Requisitos técnicos](../../getting-started/system-requirements/system-requirements.md) da Designer.
 
 ## Barra de menus
 
@@ -269,18 +269,18 @@ O menu <b>Cena</b> lida com a geometria (Recurso 3D) exibida e com os estados de
 
 <b>Criar recurso 3D da cena atual...:</b> cria um novo [recurso de cena 3D](../../resources/3d-scene-resource/3d-scene-resource.md) em um pacote fora da cena atual.
 
-<b>Carregar arquivo de estado...: </b>Carrega um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Não substitui a malha 3D, carrega apenas configurações para renderizador 3D, câmera e luzes.
+<b>Carregar arquivo de estado...: </b>Carrega um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Não substitui a malha 3D, carrega apenas configurações para renderizador 3D, câmera e luzes.
 
-<b>Arquivo de estado de carregamento com malha...:</b> Carrega um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Carrega as configurações de renderizador 3D, câmera, luzes, juntamente com sua cena 3D de referência. .
+<b>Arquivo de estado de carregamento com malha...:</b> Carrega um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) salvo externamente (\*.sbsscn). Carrega as configurações de renderizador 3D, câmera, luzes, juntamente com sua cena 3D de referência. .
 
-<b>Salvar arquivo de estado...: </b>Salve o estado atual da exibição 3D em um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
+<b>Salvar arquivo de estado...: </b>Salve o estado atual da exibição 3D em um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
 
-<b>Salvar o estado atual como padrão: </b>Definir o estado atual da exibição 3D como um [arquivo de estado de cena](../../working-with-3d-scenes/working-with-3d-scenes.md) a ser usado por padrão ao criar novas Exibições 3D. Este arquivo é carregado sempre que a exibição 3D é redefinida ou inicializada e pode ser definido nas [Configurações do projeto](../../interface/preferences-window/project-settings/project-settings.md).
+<b>Salvar o estado atual como padrão: </b>Definir o estado atual da exibição 3D como um [arquivo de estado de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) a ser usado por padrão ao criar novas Exibições 3D. Este arquivo é carregado sempre que a exibição 3D é redefinida ou inicializada e pode ser definido nas [Configurações do projeto](../../interface/preferences-window/project-settings/project-settings.md).
 
-<b>Exportar cena:</b> *(Somente renderizadores Rasterizador/GPU Pathtracer)* Exporta a cena atual como uma [cena achatada](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), em que apenas a cena resultante é gravada e todas as referências à cena original são perdidas. O conteúdo da cena exportada depende dos recursos compatíveis com o formato de exportação selecionado.\
+<b>Exportar cena:</b> *(Somente renderizadores Rasterizador/GPU Pathtracer)* Exporta a cena atual como uma [cena achatada](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), em que apenas a cena resultante é gravada e todas as referências à cena original são perdidas. O conteúdo da cena exportada depende dos recursos compatíveis com o formato de exportação selecionado.\
 Formatos disponíveis: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>Exportar cena com camadas:</b> *(Somente renderizadores rasterizadores/GPU Pathtracer)*Exporta a cena atual como uma [cena em camadas](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), onde todas as edições na cena original são salvas em arquivos separados em um fluxo de trabalho não destrutivo. Isso só está disponível para formatos de arquivo USD.\
+<b>Exportar cena com camadas:</b> *(Somente renderizadores rasterizadores/GPU Pathtracer)*Exporta a cena atual como uma [cena em camadas](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), onde todas as edições na cena original são salvas em arquivos separados em um fluxo de trabalho não destrutivo. Isso só está disponível para formatos de arquivo USD.\
 Os formatos disponíveis são: USDC, USD, USDA.
 
 <b>Exportar geometria em mosaico:</b> *(Somente renderizador OpenGL)* Exporta a cena atual com mosaico como geometria bruta. Consulte a seção Exportar cena.
@@ -300,19 +300,19 @@ O menu “Materiais” apresenta uma lista de todos os materiais atribuídos a u
 
 <b>Editar</b> - Edite as configurações do material atual na janela Propriedades.
 
-<b>Lista de sombreadores</b> - Todos os [sombreadores](../../glossary/glossary.md) disponíveis para o [renderizador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) atual.
+<b>Lista de sombreadores</b> - Todos os [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#shader) disponíveis para o [renderizador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) atual.
 
 <b>Carregar definição...: </b>(somente renderizador OpenGL) permite carregar seu próprio sombreador personalizado de [GLSLFX.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) O sombreador é adicionado à lista acima.
 
-<b>Redefinir parâmetros comuns:</b> redefine todos os parâmetros que são comuns entre sombreadores. Por exemplo, ao alternar entre os renderizadores Rasterizer/GPU Pathtracer e OpenGL, vários valores de parâmetro no [Adobe Standard Material](https://experienceleague.adobe.com/pt-br/docs/substance-3d/general-knowledge/asm/adobe-standard-material) são transportados.
+<b>Redefinir parâmetros comuns:</b> redefine todos os parâmetros que são comuns entre sombreadores. Por exemplo, ao alternar entre os renderizadores Rasterizer/GPU Pathtracer e OpenGL, vários valores de parâmetro no [Adobe Standard Material](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material) são transportados.
 
 <b>Renomear:</b> altere o rótulo deste material.
 
 <b>Redefinir material:</b> redefine todos os parâmetros de sombreador para seus valores padrão. Se as texturas estiverem conectadas a qualquer um dos classificadores do sombreador, elas serão desconectadas.
 
-<b>Redefinir o material para o estado da cena: </b>*(apenas renderizadores Rasterizador/GPU Pathtracer)* Redefine todas as propriedades de [materiais substituídos](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) para os valores originais da cena, incluindo texturas originais, se houver.
+<b>Redefinir o material para o estado da cena: </b>*(apenas renderizadores Rasterizador/GPU Pathtracer)* Redefine todas as propriedades de [materiais substituídos](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) para os valores originais da cena, incluindo texturas originais, se houver.
 
-<b>Adicionar: </b>Adiciona um novo material à lista. Ele não é usado por padrão e pode estar [conectado a um material de cena](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) usando o [navegador de cena](../../interface/3d-view/scene-browser/scene-browser.md).
+<b>Adicionar: </b>Adiciona um novo material à lista. Ele não é usado por padrão e pode estar [conectado a um material de cena](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) usando o [navegador de cena](../../interface/3d-view/scene-browser/scene-browser.md).
 
 +++
 
@@ -382,7 +382,7 @@ O menu de exibição permite alternar os modos de exibição, auxiliares e infor
 
 <b>Tempo de renderização:</b> O tempo para calcular uma amostra para a imagem completa.
 
-<b>Amostras:</b> a quantidade de amostras de pixels computadas para suavização de borda de acumulação (rasterizador) ou rastreamento de caminho (rastreador de caminho de GPU).
+<b>Amostras:</b> a quantidade de amostras de pixels computadas para suavização de contornos de acumulação (Rasterizador) ou rastreamento de caminho (GPU pathtracer).
 
 <b>Seleção de face de fundo:</b> desabilitar esta opção permite ver uma face de malha de *ambos os lados*. A opção funciona em combinação com o Wireframe
 
@@ -407,13 +407,13 @@ Os renderizadores disponíveis e suas configurações estão documentados em [es
 
 ## Barra de ferramentas Cena
 
-A barra de ferramentas **Cena**, localizada na borda esquerda da Exibição 3D por padrão, oferece controles para exibir e interagir com a cena.
+A barra de ferramentas **Cena**, localizada na borda esquerda da Visualização 3D por padrão, oferece controles para exibir e interagir com a cena.
 
 Também permite acessar o [pop-up de Deslocamento](displacement/displacement.md) e o encaixe do [navegador de cena](scene-browser/scene-browser.md).
 
 >[!NOTE]
 >
-> A barra de ferramentas pode ser *reposicionada* em torno do encaixe da **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
+> A barra de ferramentas pode ser *reposicionada* em torno do encaixe **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
 
 
 
@@ -549,11 +549,11 @@ Alterna a exibição da malha como um wireframe.
 
 ## Exibir barra de ferramentas
 
-A barra de ferramentas <b>Exibição</b>, localizada na *parte inferior* do painel <b>Exibição 3D</b> por padrão, permite controlar como a imagem renderizada é exibida no visor.
+A barra de ferramentas <b>Exibição</b>, localizada na *parte inferior* do painel <b>Visualização 3D</b> por padrão, permite controlar como a imagem renderizada é exibida no visor.
 
 >[!NOTE]
 >
-> A barra de ferramentas pode ser *reposicionada* em torno do encaixe da **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
+> A barra de ferramentas pode ser *reposicionada* em torno do encaixe **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
 
 ### Renderização 3D de AOVs
 

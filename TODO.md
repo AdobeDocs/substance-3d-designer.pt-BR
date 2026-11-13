@@ -1,7 +1,7 @@
 ---
-source-git-commit: d52b7765f51d2f7702d9a6d1b590e24db76c7d9d
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
-source-wordcount: '243'
+source-wordcount: '259'
 ht-degree: 4%
 ---
 # A FAZER
@@ -41,6 +41,10 @@ ht-degree: 4%
 
 * Página &#39;Atalhos de teclado&#39; de atualização e conclusão do [WIP]
 
+## Alterações
+
+* Reestruturar [Trabalhando com splines](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) para priorizar splines
+
 ## Correções
 
 * Corrigir o tamanho dos ícones em [overview.md](help/getting-started/overview/overview.md)
@@ -55,12 +59,18 @@ ht-degree: 4%
 
 - Entenda o que bloqueia o download de arquivos SBS (perguntado [aqui](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379))
 - Entenda como podemos testar páginas em tempo real sem sermos públicos ou incluídos em ToC
-- Opções de filtragem do Explorer para a lista de amostras: Microsite? ([Exemplo](https://experienceleague.adobe.com/pt-br/tools/campaign-error-codes))
+- Opções de filtragem do Explorer para a lista de amostras: Microsite? ([Exemplo](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
 - Automatizar criação de item de amostra
   - Assimilar metadados de arquivos (JSON, YAML, ...)
   - Miniatura em linha (clique para ampliar)
   - Marcador de complexidade em itens de amostra
 - Fornecer aos autores da amostra a ferramenta de validação de SBS
 - Mencione arquivos SBS para download de ativos 3D (com assinatura ativa)
+
+### Adições
+
+* Página de aterrisagem
+* Seção &#39;Novos recursos&#39;
+* Seção &#39;Funções&#39; (?)
 
 Microsite para glossário?

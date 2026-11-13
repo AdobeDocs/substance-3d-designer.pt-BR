@@ -1,13 +1,11 @@
 ---
 title: Interseção suave
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Operador > Suavização de interseção
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '114'
 ht-degree: 1%
-
 ---
-
 
 # Interseção suave
 
@@ -34,12 +32,12 @@ Retorna o volume comum a duas formas SDF, ou seja, o volume criado onde duas for
 
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
 |  |  |
 | :--- | :--- |
-| <b>SDF 1</b> *Flutuante* | A primeira forma SDF. |
-| <b>SDF 2</b> *Flutuante* | A segunda forma SDF. |
-| <b>Smoothness</b> *Flutuante* | O smoothness das bordas na interseção das duas formas SDF.<br><br><i>Observação:</i> bordas sólidas podem aparecer onde os raios de suavização se cruzam.<br><br><i>Padrão: 0</i> |
+| <b>SDF 1</b> *Precisão decimal* | A primeira forma SDF. |
+| <b>SDF 2</b> *Precisão decimal* | A segunda forma SDF. |
+| <b>Smoothness</b> *Precisão decimal* | O smoothness das bordas na interseção das duas formas SDF.<br><br><i>Observação:</i> bordas sólidas podem aparecer onde os raios de suavização se cruzam.<br><br><i>Padrão: 0</i> |
