@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Navegador de cena
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '789'
 ht-degree: 1%
@@ -112,11 +112,11 @@ Os objetos pai têm as seguintes ações adicionais:
 
 ### Ambientes
 
-A visibilidade de qualquer luz ambiente (DomeLight) pode ser ativada e desativada da mesma forma que outros objetos.
+A visibilidade de qualquer iluminação do ambiente (DomeLight) pode ser ativada e desativada da mesma forma que outros objetos.
 
-Quando uma luz ambiente é desativada, sua contribuição de iluminação para a cena também é desativada.
+Quando uma iluminação do ambiente é desativada, sua contribuição de iluminação para a cena também é desativada.
 
-Se mais de uma iluminação ambiente estiver habilitada, suas contribuições de iluminação serão *adicionadas cumulativamente*.
+Se mais de uma iluminação do ambiente estiver habilitada, suas contribuições de iluminação serão *adicionadas cumulativamente*.
 
 ![Navegador de cena - Alternando a visibilidade do ambiente](scene-browser.resources/sceneBrowser-toggleEnvLights.gif "Navegador de cena - Alternando a visibilidade do ambiente"){zoomable="yes"}
 

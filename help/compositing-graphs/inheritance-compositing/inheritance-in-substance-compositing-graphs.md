@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Herança em gráficos do Substance
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1681'
 ht-degree: 0%
@@ -72,7 +72,7 @@ Os métodos de herança são aplicados aos [parâmetros base](../../compositing-
 * **Formato de saída** (por exemplo, profundidade de bits)
 * **Tamanho de pixel**
 * **Proporção de pixels**
-* **Modo de divisão em blocos gráficos**
+* **Modo Revestimento**
 * **Propagação Aleatória**
 
 Isso deve permitir que você aprecie como as alterações no nó *um* podem afetar a resolução, a precisão e o comportamento de divisão em blocos gráficos de *todos os nós downstream* dele.

@@ -1,13 +1,11 @@
 ---
 title: Toro limitado
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Primitiva > Toro limitado
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '234'
 ht-degree: 0%
-
 ---
-
 
 # Toro limitado
 
@@ -40,10 +38,10 @@ Uma Função SDF para um toro arremate, onde a varredura do círculo menor ao lo
 
 |  |  |
 | :--- | :--- |
-| <b>Raio principal</b> *Flutuante* | O raio do círculo principal ao longo do qual o círculo secundário é varrido para formar a superfície do toro.<br><br><i>Padrão: 0,5</i> |
-| <b>Raio menor</b> *Flutuante* | O raio do círculo secundário sendo varrido ao longo do círculo principal para formar a superfície do toro.<br><br><i>Padrão: 0.2</i> |
-| <b>Ângulo</b> *Flutuante* | O ângulo central, por sua vez, que define o arco de recorte do círculo principal ao longo do qual o círculo secundário não será varrido.<br><br><i>Padrão: 0,75</i> |
-| <b>Deslocamento de ângulo</b> *Flutuante* | O deslocamento, ao longo do raio principal, do arco de aparagem ao longo do qual o círculo secundário não será varrido.<br><br><i>Padrão: 0</i> |
+| <b>Raio principal</b> *Precisão decimal* | O raio do círculo principal ao longo do qual o círculo secundário é varrido para formar a superfície do toro.<br><br><i>Padrão: 0,5</i> |
+| <b>Raio menor</b> *Precisão decimal* | O raio do círculo secundário sendo varrido ao longo do círculo principal para formar a superfície do toro.<br><br><i>Padrão: 0.2</i> |
+| <b>Ângulo</b> *Precisão decimal* | O ângulo central, por sua vez, que define o arco de recorte do círculo principal ao longo do qual o círculo secundário não será varrido.<br><br><i>Padrão: 0,75</i> |
+| <b>Deslocamento de ângulo</b> *Precisão decimal* | O deslocamento, ao longo do raio principal, do arco de aparagem ao longo do qual o círculo secundário não será varrido.<br><br><i>Padrão: 0</i> |
 | <b>Simétrico</b> *Booleano* | Controla se o arco de aparo deve ser desenhado em uma ou duas direções.<br><br><i>Padrão: Verdadeiro</i> |
-| <b>Posição central</b> *Flutuante3* | A posição do espaço global da tabela dinâmica do toro limitado.<br><br><i>Padrão: (0, 0, 0,5)</i> |
+| <b>Posição central</b> *Precisão decimal 3* | A posição do espaço global da tabela dinâmica do toro limitado.<br><br><i>Padrão: (0, 0, 0,5)</i> |
 | <b>P</b> *Precisão decimal 3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |

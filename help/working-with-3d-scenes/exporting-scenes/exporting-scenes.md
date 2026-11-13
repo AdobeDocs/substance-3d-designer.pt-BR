@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/working-with-3d-scenes/exporting-scenes.html"
 breadcrumb-title: ""
-description: Exporte cenas 3D com todas as edições feitas no Designer usando a ação Exportar cena no menu Visualização de cena 3D.
+description: Exporte cenas 3D com todas as edições feitas no Designer usando a ação Exportar cena no menu Visualização 3D Cena.
 helpx_creative_field: ""
 helpx_description: Designer > Working with 3D scenes > Exporting scenes
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Exportação de cenas
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '366'
 ht-degree: 0%
@@ -18,9 +18,9 @@ ht-degree: 0%
 
 # Exportação de cenas
 
-Quando precisar exportar a cena com todas as edições feitas no Designer, use as ações “Exportar cena...” no menu “Cena” da [Exibição 3D](../../interface/3d-view/3d-view.md).
+Quando precisar exportar a cena com todas as edições feitas no Designer, use as ações “Exportar cena...” no menu “Cena” do [Visualização 3D](../../interface/3d-view/3d-view.md).
 
-Para exportações em formatos USD, o conteúdo da cena corresponderá à árvore exibida no [Navegador de cena](../../interface/3d-view/scene-browser/scene-browser.md).
+Para exportações para formatos USD, o conteúdo da cena corresponderá à árvore exibida no [Navegador de cena](../../interface/3d-view/scene-browser/scene-browser.md).
 
 Para outros formatos, o conteúdo da cena e sua estrutura interna dependerão dos recursos compatíveis com o formato de arquivo selecionado.
 
@@ -80,6 +80,6 @@ Os arquivos exportados seguem esta estrutura:
 
 ## Texturas
 
-As texturas são exportadas em um diretório ao lado do arquivo exportado e nomeado com base nele, com um sufixo ‘<b>\_texturas</b>’.
+As texturas são exportadas em um diretório ao lado do arquivo exportado e nomeado com base nele, com um sufixo ‘<b>\_textura</b>’.
 
 Eles usam o formato <b>PNG</b>, exceto texturas HDR (ponto flutuante) que usam o formato <b>EXR</b>.

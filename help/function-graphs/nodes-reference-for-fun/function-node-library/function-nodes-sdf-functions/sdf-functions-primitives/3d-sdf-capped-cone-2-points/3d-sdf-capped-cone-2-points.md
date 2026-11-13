@@ -1,13 +1,11 @@
 ---
 title: Cone de arremate 2 pontos
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Primitiva > Cone limitado de 2 pontos
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 1%
-
 ---
-
 
 # Cone de arremate 2 pontos
 
@@ -40,8 +38,8 @@ Uma Função SDF para um cone limitado definido pelas posições de sua base e t
 
 |  |  |
 | :--- | :--- |
-| <b>Posição base</b> *Flutuante3* | A posição da base do cone limitado.<br><br><i>Padrão: (0, 0, 0)</i> |
-| <b>Posição superior</b> *Flutuante3* | A posição da parte superior do cone limitado.<br><br><i>Padrão: (0, 0, 1)</i> |
-| <b>Base do raio</b> *Flutuante* | O raio da base do cone limitado.<br><br><i>Padrão: 0,5</i> |
-| <b>Raio superior</b> *Flutuante* | O raio da parte superior do cone limitado.<br><br><i>Padrão: 0,2</i> |
-| <b>P</b> *Flutuante3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |
+| <b>Posição base</b> *Precisão decimal 3* | A posição da base do cone limitado.<br><br><i>Padrão: (0, 0, 0)</i> |
+| <b>Posição superior</b> *Precisão decimal 3* | A posição da parte superior do cone limitado.<br><br><i>Padrão: (0, 0, 1)</i> |
+| <b>Base do raio</b> *Precisão decimal* | O raio da base do cone limitado.<br><br><i>Padrão: 0,5</i> |
+| <b>Raio superior</b> *Precisão decimal* | O raio da parte superior do cone limitado.<br><br><i>Padrão: 0,2</i> |
+| <b>P</b> *Precisão decimal 3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |

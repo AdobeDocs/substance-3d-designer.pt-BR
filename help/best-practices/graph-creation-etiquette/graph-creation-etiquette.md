@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/best-practices/graph-creation-etiquette.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba mais sobre as práticas recomendadas e etiqueta para criar gráficos de Substance para garantir fluxos de trabalho limpos, sustentáveis e eficientes.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices > Graph Creation Etiquette
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Etiqueta de criação de gráfico
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1163'
 ht-degree: 0%
-
 ---
-
 
 # Etiqueta de criação de gráfico
 
@@ -81,11 +79,11 @@ Tente não ter o identificador e o Rótulo diferentes demais: caso o Identificad
 
 Tente combinar seus Rótulos com os termos que você usa em Quadros (Rótulos de Quadro) e comentários. Isso facilita a localização de qual seção do gráfico está vinculada ao parâmetro exposto
 
-![Correspondência de rótulos de quadro e parâmetro](graph-creation-etiquette.resources/match-labels.png "Correspondência de rótulos de quadro e parâmetro")
+![quadro correspondente e rótulos de parâmetro](graph-creation-etiquette.resources/match-labels.png "quadro correspondente e rótulos de parâmetro")
 
 ### Configurações de parâmetro
 
-Ao expor Parâmetros, mais do que apenas o Rótulo e o Identificador são importantes, os seguintes pontos devem ser considerados:
+Ao expor Parâmetros, mais do que apenas o Rótulo e o Identificador são importantes, os seguintes pontos devem ser levados em consideração:
 
 * Escolha o tipo de Editor correto. Um controle deslizante nem sempre faz sentido: um elemento de interface Ângulo ou Suspenso também são possibilidades.
 * Defina valores mínimos e máximos apropriados e decida se é recomendável cortá-los.

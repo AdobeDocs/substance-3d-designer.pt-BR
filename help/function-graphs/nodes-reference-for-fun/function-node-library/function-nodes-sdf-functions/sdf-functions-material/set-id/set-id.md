@@ -1,13 +1,11 @@
 ---
 title: Definir ID de material
 description: Defina a ID de material de uma cena SDF.
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '88'
 ht-degree: 2%
-
 ---
-
 
 # Definir ID de material
 
@@ -40,7 +38,7 @@ Este valor pode ser recuperado para todas as formas SDF espalhadas na saída *Sp
 
 |                          |                        |
 |--------------------------|------------------------|
-| <b>Cena SDF</b> *Flutuante* | A cena do SDF de entrada. |
+| <b>Cena SDF</b> *Precisão decimal* | A cena do SDF de entrada. |
 | <b>ID</b> *Inteiro* | A ID de inteiro a ser definida. |
 
 

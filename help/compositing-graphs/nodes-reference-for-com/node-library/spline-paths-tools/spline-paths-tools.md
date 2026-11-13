@@ -1,22 +1,20 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools.html"
-breadcrumb-title: ''
-description: Acesse os nós de ferramenta spline e caminho para criar padrões de procedimentos, curvas e formas orgânicas em gráficos de Substance.
+breadcrumb-title: ""
+description: Acesse os nós de ferramenta spline e caminho para criar padrões processuais, curvas e formas orgânicas em gráficos de Substance.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Ferramentas de caminho de spline
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 5b9c9d12e2ccd76f75ec2a74815f9c68c43c06a2
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 0%
-
 ---
-
 
 # Ferramentas de Spline e Caminho
 

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/preferences-window.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Acesse a janela Preferências no Substance 3D Designer para personalizar as configurações e o comportamento do aplicativo.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Preferences
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Preferências
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1973'
 ht-degree: 1%
-
 ---
-
 
 # Janela Preferências
 
@@ -55,14 +53,14 @@ Recomendamos a revisão de todas essas configurações para obter uma visão mel
 
 |  |  |
 | --- | --- |
-| <b>Inverter exibições de zoom</b>  *Padrão: Desmarcado* | Se marcado, os controles de zoom serão invertidos na [Exibição 2D](../../interface/2d-view/2d-view.md), na [Exibição 3D](../../interface/3d-view/3d-view.md) e nos [gráficos](../../interface/the-graph-view/the-graph-view.md). |
+| <b>Inverter exibições de zoom</b>  *Padrão: Desmarcado* | Se marcado, os controles de zoom serão invertidos nos [gráficos de Visualização 2D](../../interface/2d-view/2d-view.md), [Visualização 3D](../../interface/3d-view/3d-view.md) e [imagens](../../interface/the-graph-view/the-graph-view.md). |
 
 ### Caminhos
 
 |  |  |
 | --- | --- |
 | <b>Caminho de salvamento/exportação</b>  *Padrão: último caminho* | Determina se o caminho de salvamento/exportação sugerido é o último caminho selecionado ou o caminho do [pacote SBS](../../getting-started/overview/overview.md). O último caminho selecionado é salvo entre as sessões. |
-| <b>Pasta temporária</b>  *Padrão: caminho que depende do sistema operacional* | Quando os dados da imagem de um gráfico excedem o pool de memória alocado (veja abaixo <b>Memória > Cache de Imagem</b>), os dados de estouro são gravados no disco. Essa configuração permite definir o local no qual os dados excedentes do cache de imagem são gravados.   Este local também é usado para armazenar uma cópia do pacote SBS atualmente aberto com as modificações mais recentes desde o último salvamento manual. |
+| <b>Pasta temporária</b>  *Padrão: caminho que depende do sistema operacional* | Quando os dados da imagem de um gráfico excedem o pool de memória alocado (veja abaixo <b>Memória > Cache de Imagem</b>), os dados de estouro são gravados no disco. Essa configuração permite definir o local no qual os dados excedentes do cache de imagem são gravados.   Esta localização também é usada para armazenar uma cópia do pacote SBS atualmente aberto com as modificações mais recentes desde a última gravação manual. |
 
 ### Memória
 
@@ -82,7 +80,7 @@ Para evitar que isso aconteça, recomendamos dar uma olhada nas sugestões para 
 
 #### Agendador de tarefas
 
-Durante tarefas específicas, como conversões de imagem para miniaturas ou a [Exibição 2D](../../interface/2d-view/2d-view.md), trabalhos separados serão criados e distribuídos pelos núcleos de processamento do sistema para proporcionar eficiência. Cada trabalho gravará dados na memória do sistema para executar suas operações.\
+Durante tarefas específicas, como conversões de imagem para miniaturas ou o [Visualização 2D](../../interface/2d-view/2d-view.md), trabalhos separados serão criados e distribuídos pelos núcleos de processamento do sistema para eficiência. Cada trabalho gravará dados na memória do sistema para executar suas operações.\
 Esta configuração permite definir o pool de memória alocado para *todos os trabalhos simultâneos*. Quando este pool for totalmente usado, novos trabalhos serão enfileirados até que os trabalhos atuais sejam concluídos.
 
 |  |  |
@@ -178,20 +176,20 @@ Consulte a página [Configurações de projetos](../../interface/preferences-win
 
 |  |  |
 | --- | --- |
-| <b>Ambiente oculto por padrão</b>  *Padrão: Verificado* | Determina a configuração de visibilidade padrão do [Ambiente](../../interface/3d-view/3d-view.md). Quando oculto, o plano de fundo da Exibição 3D é substituído por uma *cor sólida*. |
-| <b>Dimensionamento do visor</b>  *Padrão: Automático* | Controla o dimensionamento da resolução de renderização da Exibição 3D quando o sistema usa o dimensionamento de exibição.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automático</i>: a resolução de renderização é baseada na resolução de exibição <i>dimensionada</i></li> <li data-preserve-html="true"><i>Nenhum</i>: a resolução de renderização é baseada na resolução de exibição <i>nativa</i></li> </ul> |
+| <b>Ambiente oculto por padrão</b>  *Padrão: Verificado* | Determina a configuração de visibilidade padrão do [Ambiente](../../interface/3d-view/3d-view.md). Quando oculto, o plano de fundo da Visualização 3D é substituído por uma *cor sólida*. |
+| <b>Dimensionamento do visor</b>  *Padrão: Automático* | Controla o dimensionamento da resolução de renderização do Visualização 3D quando o sistema usa o dimensionamento de exibição.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automático</i>: a resolução de renderização é baseada na resolução de exibição <i>dimensionada</i></li> <li data-preserve-html="true"><i>Nenhum</i>: a resolução de renderização é baseada na resolução de exibição <i>nativa</i></li> </ul> |
 
 ### OpenGL
 
 |  |  |
 | --- | --- |
-| <b>Contagem de exemplos</b>  *Padrão: 64* | Afeta o tamanho da tabela de amostra dos sombreadores de visualização 3D. Um valor mais alto resultará em uma qualidade de imagem mais alta em detrimento do desempenho.  **Observação:** a tabela de exemplo dos sombreadores também é afetada pela GPU e pelo sistema operacional do sistema. |
+| <b>Contagem de exemplos</b>  *Padrão: 64* | Afeta o tamanho da tabela de amostra dos Visualização 3D. Um valor mais alto resultará em uma qualidade de imagem mais alta em detrimento do desempenho.  **Observação:** a tabela de exemplo dos sombreadores também é afetada pela GPU e pelo sistema operacional do sistema. |
 
 ## Baking
 
 |  |  |
 | --- | --- |
-| <b>Rastreamento de raios do GPU</b>  *Padrão: Verificado* | Se marcado, o rastreamento de raios será executado na GPU para [padeiros compatíveis](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing).   As seguintes infraestruturas de Rastreamento de raios do GPU serão o padrão, dependendo da arquitetura da GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e mais recentes</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Observação:** mais informações sobre padeiros alimentados por GPU estão disponíveis na seção [Rastreamento de raios do GPU](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing) da documentação do [Substance Bakers](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/home).  **Dica:** você pode usar os *argumentos de linha de comando* a seguir ao iniciar o aplicativo para *forçar* o uso de uma infraestrutura de Rastreamento de raios do GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forçar o uso do Optix na Turing da Nvidia ou GPUs mais novas</li> <li data-preserve-html="true"><code>—force-dxr</code> : forçar o uso de DXR em GPUs Nvidia Pascal</li> </ul> |
+| <b>Rastreamento de raios do GPU</b>  *Padrão: Verificado* | Se marcado, o Rastreamento de raios será executado na GPU para [baker compatíveis](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing).   As seguintes infraestruturas de Rastreamento de raios do GPU serão o padrão, dependendo da arquitetura da GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e mais recentes</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Observação:** mais informações sobre baker alimentados por GPU estão disponíveis na seção [Rastreamento de raios do GPU](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing) da documentação do [Substance Bakers](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/home).  **Dica:** você pode usar os *argumentos de linha de comando* a seguir ao iniciar o aplicativo para *forçar* o uso de uma infraestrutura de Rastreamento de raios do GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forçar o uso do Optix na Turing da Nvidia ou GPUs mais novas</li> <li data-preserve-html="true"><code>—force-dxr</code> : forçar o uso do DXR nas GPUs Nvidia Pascal</li> </ul> |
 
 ## Biblioteca
 

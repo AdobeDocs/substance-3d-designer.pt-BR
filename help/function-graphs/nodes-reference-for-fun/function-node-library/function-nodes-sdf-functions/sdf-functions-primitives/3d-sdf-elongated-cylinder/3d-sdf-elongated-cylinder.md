@@ -1,13 +1,11 @@
 ---
 title: Cilindro alongado
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Primitivo > Cilindro alongado
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '196'
 ht-degree: 1%
-
 ---
-
 
 # Cilindro alongado
 
@@ -40,9 +38,9 @@ Uma Função SDF para um cilindro alongado de comprimento ajustável, raio e arr
 
 |  |  |
 | :--- | :--- |
-| <b>Height</b> *Flutuante* | O height Z-up dos cilindros de início e de término de sua base.<br><br><i>Padrão: 0,5</i> |
-| <b>Raio</b> *Flutuante* | O raio dos cilindros de início e de término.<br><br><i>Padrão: 0,5</i> |
-| <b>Arredondamento</b> *Flutuante* | O raio dos arcos arredondados aplicados às bordas do cilindro alongado.<br><br><i>Observação:</i> bordas sólidas podem aparecer onde os raios de arredondamento se cruzam.<br><br><i>Padrão: 0</i> |
-| <b>Posição central</b> *Flutuante3* | A posição do espaço global da tabela dinâmica do cilindro alongado.<br><br><i>Padrão: (0, 0, 0)</i> |
-| <b>Distância de alongamento</b> *Flutuante* | A distância ao longo da qual o cilindro inicial é alongado.<br>Ou seja, a distância entre os centros dos cilindros inicial e final.<br><br><i>Padrão: 0,5</i> |
-| <b>P</b> *Flutuante3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |
+| <b>Height</b> *Precisão decimal* | O height Z-up dos cilindros de início e de término de sua base.<br><br><i>Padrão: 0,5</i> |
+| <b>Raio</b> *Precisão decimal* | O raio dos cilindros de início e de término.<br><br><i>Padrão: 0,5</i> |
+| <b>Arredondamento</b> *Precisão decimal* | O raio dos arcos arredondados aplicados às bordas do cilindro alongado.<br><br><i>Observação:</i> bordas sólidas podem aparecer onde os raios de arredondamento se cruzam.<br><br><i>Padrão: 0</i> |
+| <b>Posição central</b> *Precisão decimal 3* | A posição do espaço global da tabela dinâmica do cilindro alongado.<br><br><i>Padrão: (0, 0, 0)</i> |
+| <b>Distância de alongamento</b> *Precisão decimal* | A distância ao longo da qual o cilindro inicial é alongado.<br>Ou seja, a distância entre os centros dos cilindros inicial e final.<br><br><i>Padrão: 0,5</i> |
+| <b>P</b> *Precisão decimal 3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |

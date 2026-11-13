@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Visualização 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '3549'
 ht-degree: 1%
@@ -18,7 +18,7 @@ ht-degree: 1%
 
 # Visualização 3D
 
-A visualização 3D ajuda você a visualizar e entender seus materiais com malhas personalizadas e materiais PBR renderizados.<br>Assim como ocorre com todas as janelas do Substance 3D Designer, ele funciona com outras janelas por meio de opções de menu de clique com o botão direito do mouse e operações de arrastar e soltar.
+O Visualização 3D ajuda você a visualizar e entender seus materiais com malhas personalizadas e materiais PBR renderizados.<br>Assim como ocorre com todas as janelas do Substance 3D Designer, ele funciona com outras janelas por meio de opções de menu de clique com o botão direito do mouse e operações de arrastar e soltar.
 
 A visualização 3D também fornece dois métodos principais de renderização de materiais em cenas 3D:
 * Visualização rápida e em tempo real com o **Rasterizador** e os **OpenGL** renderizadores
@@ -40,7 +40,7 @@ A seção abaixo explica como realizar ações comuns resumidamente, juntamente 
 
 ### Navegação
 
-A câmera e o ambiente de exibição 3D podem ser manipulados de três maneiras:
+A Visualização 3D e o ambiente podem ser manipulados de três maneiras:
 
 * <b>Órbita:</b> LMB+Arrastar
 * <b>Panorâmica</b>: MMB+Arrastar/Ctrl+RMB+Arrastar
@@ -76,17 +76,17 @@ Você pode interagir com malhas diretamente na viewport:
 
 <b>Segure e clique no LMB em uma malha para selecionar uma malha.</b> As malhas selecionadas têm um contorno azul.
 
-<b>Pressione F para focalizar em uma malha selecionada</b>. A focagem de uma malha move a câmera para enquadrá-la e orbitar ao redor dela.
+<b>Pressione F para focalizar em uma malha selecionada</b>. A focagem de uma malha move a câmera para quadro-la e orbitar ao redor dela.
 
 <b>Clique em RMB enquanto uma malha é selecionada</b> para acessar suas [ações materiais](#material-actions) em um menu contextual.
 
 <b>Pressione Esc para cancelar a seleção.</b> O cursor não precisa estar na malha.
 
-![Exibição 3D - Focalizar e desmarcar](3d-view.resources/sceneBrowser-focus.gif "Exibição 3D - Focalizar e desmarcar"){zoomable="yes"}
+![Visualização 3D - Focalizar e desmarcar](3d-view.resources/sceneBrowser-focus.gif "Visualização 3D - Focalizar e desmarcar"){zoomable="yes"}
 
 *Selecionar, focar, desmarcar*
 
-![Exibição 3D - Menu contextual](3d-view.resources/sceneBrowser-contextualMenu.gif "Exibição 3D - Menu contextual"){zoomable="yes"}
+![Visualização 3D - Menu contextual](3d-view.resources/sceneBrowser-contextualMenu.gif "Visualização 3D - Menu contextual"){zoomable="yes"}
 
 *Selecionar, menu contextual*
 
@@ -138,23 +138,23 @@ Ao *carregar um gráfico*, suas saídas são aplicadas automaticamente no Visual
 > 
 > Se você usar malhas personalizadas com mais de um material, será solicitado a escolher a qual slot de material atribuir o material. Com qualquer um dos métodos acima, clique em um slot para confirmar sua escolha. Para obter mais informações sobre os materiais e suas atribuições, leia a seção detalhada abaixo.
 
-![Visualizando nó vs. saídas de gráfico na Visualização 3D](3d-view.resources/3d-channel.gif "Visualizando nó vs. saídas de gráfico na Visualização 3D")
+![Exibindo saídas de nó vs de gráfico em Visualização 3D](3d-view.resources/3d-channel.gif "Exibindo saídas de nó vs de gráfico em Visualização 3D")
 
 ### Nó individual/saída do gráfico
 
-Você pode exibir apenas uma única saída em qualquer canal de material disponível na [Exibição 3D](https://substance3d.adobe.com/). Isso é usado com menos frequência, mas é bom para visualizar testes rápidos ou nós individuais sem saída.
+Você pode exibir apenas uma única saída em qualquer canal de material disponível no [Visualização 3D](https://substance3d.adobe.com/). Isso é usado com menos frequência, mas é bom para visualizar testes rápidos ou nós individuais sem saída.
 
-Você pode exibir qualquer nó, não apenas os nós de saída, clicando com o botão direito do mouse no [Modo de exibição de Gráfico](../../interface/the-graph-view/the-graph-view.md) e escolhendo <b>Modo de Exibição 3D</b>. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
+Você pode exibir qualquer nó, não apenas os nós de saída, clicando com o botão direito do mouse no [Modo de exibição de gráfico](../../interface/the-graph-view/the-graph-view.md) e escolhendo <b>Modo de exibição em Visualização 3D</b>. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
 
-Você também pode usar *RMB* para arrastar e soltar qualquer nó da exibição Gráfico para a exibição 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
+Você também pode usar *RMB* para arrastar e soltar qualquer nó da exibição Gráfico para o Visualização 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
 
-Você pode exibir qualquer saída de gráfico individual expandindo o recurso de gráfico no encaixe do [Explorer](../the-explorer-window/the-explorer-window.md) e usando o *LMB* para arrastar essa saída para a Exibição 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
+Você pode exibir qualquer saída de gráfico individual expandindo o recurso de gráfico no encaixe do [Explorer](../the-explorer-window/the-explorer-window.md) e usando o *LMB* para arrastar essa saída para o Visualização 3D. Você verá uma lista com canais disponíveis para atribuir o nó. Clique em qualquer para confirmar.
 
 ![Visualização de malhas 3D personalizadas](3d-view.resources/3d-mesh.gif "Visualização de malhas 3D personalizadas")
 
 ## Exibir (personalizar) cenas 3D
 
-O Designer oferece uma dúzia de malhas predefinidas. Essas malhas têm coordenadas UV uniformes e utilizáveis e servem à maioria dos cenários para texturas de revestimento. Também é possível importar e visualizar suas próprias malhas 3D.\
+O Designer oferece uma dúzia de malhas predefinidas. Essas malhas têm coordenadas UV uniformes e utilizáveis e servem a maioria dos cenários para texturas de azulejos. Também é possível importar e visualizar suas próprias malhas 3D.\
 Escolha qualquer uma das malhas padrão no menu suspenso <b>Cena</b> na barra superior.
 
 Para cenas 3D personalizadas, vá para a seção [Trabalhando com cenas 3D](../../working-with-3d-scenes/working-with-3d-scenes.md).
@@ -191,12 +191,12 @@ Saiba como exportar cenas 3D em [esta página](../../working-with-3d-scenes/expo
 
 ### Exportar malha em mosaico (somente renderizador OpenGL)
 
-Você pode exportar a malha da <b>Exibição 3D</b> para um arquivo nos formatos <b>OBJ</b>, <b>FBX</b> ou <b>PLY</b>. Se o deslocamento *mosaico* estiver habilitado, a subdivisão da geometria será inserida na malha exportada.
+Você pode exportar a malha do <b>Visualização 3D</b> para um arquivo nos formatos <b>OBJ</b>, <b>FBX</b> ou <b>PLY</b>. Se o deslocamento *mosaico* estiver habilitado, a subdivisão da geometria será feita bake na malha exportada.
 
 Entretanto, os normais de vértice da malha original podem não corresponder à sua nova forma deslocada, o que significa que a malha deslocada pode não ser renderizada corretamente. É possível gerenciar isso de duas maneiras:
 
 * Use a malha *mapa normal* que fornecerá os normais corretos
-* *Recalcular os normais de malha* na exportação usando o mapa de malha normal, o que significa que esses normais são colocados na malha exportada e que o mapa normal não é mais necessário
+* *Recalcule os normais de malha* na exportação usando o mapa de normal de malha, o que significa que esses normais são feitos bake para a malha exportada e que o mapa normal não é mais necessário
 
 Para exportar a malha de Visualização 3D, vá para <b>Cena > Exportar malha em mosaico...</b>, defina sua escolha com relação ao recálculo normal e selecione um local, nome e formato de arquivo para a malha exportada.
 
@@ -382,7 +382,7 @@ O menu de exibição permite alternar os modos de exibição, auxiliares e infor
 
 <b>Tempo de renderização:</b> O tempo para calcular uma amostra para a imagem completa.
 
-<b>Amostras:</b> a quantidade de amostras de pixels computadas para suavização de borda de acumulação (rasterizador) ou rastreamento de caminho (rastreador de caminho de GPU).
+<b>Amostras:</b> a quantidade de amostras de pixels computadas para suavização de contornos de acumulação (Rasterizador) ou rastreamento de caminho (GPU pathtracer).
 
 <b>Seleção de face de fundo:</b> desabilitar esta opção permite ver uma face de malha de *ambos os lados*. A opção funciona em combinação com o Wireframe
 
@@ -407,13 +407,13 @@ Os renderizadores disponíveis e suas configurações estão documentados em [es
 
 ## Barra de ferramentas Cena
 
-A barra de ferramentas **Cena**, localizada na borda esquerda da Exibição 3D por padrão, oferece controles para exibir e interagir com a cena.
+A barra de ferramentas **Cena**, localizada na borda esquerda da Visualização 3D por padrão, oferece controles para exibir e interagir com a cena.
 
 Também permite acessar o [pop-up de Deslocamento](displacement/displacement.md) e o encaixe do [navegador de cena](scene-browser/scene-browser.md).
 
 >[!NOTE]
 >
-> A barra de ferramentas pode ser *reposicionada* em torno do encaixe da **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
+> A barra de ferramentas pode ser *reposicionada* em torno do encaixe **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
 
 
 
@@ -549,11 +549,11 @@ Alterna a exibição da malha como um wireframe.
 
 ## Exibir barra de ferramentas
 
-A barra de ferramentas <b>Exibição</b>, localizada na *parte inferior* do painel <b>Exibição 3D</b> por padrão, permite controlar como a imagem renderizada é exibida no visor.
+A barra de ferramentas <b>Exibição</b>, localizada na *parte inferior* do painel <b>Visualização 3D</b> por padrão, permite controlar como a imagem renderizada é exibida no visor.
 
 >[!NOTE]
 >
-> A barra de ferramentas pode ser *reposicionada* em torno do encaixe da **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
+> A barra de ferramentas pode ser *reposicionada* em torno do encaixe **Visualização 3D** usando a *alça* mais à esquerda representada por três linhas paralelas.
 
 ### Renderização 3D de AOVs
 

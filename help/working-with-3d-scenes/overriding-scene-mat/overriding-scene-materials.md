@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Substituição de materiais de cena
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 0%
@@ -39,7 +39,7 @@ A ação &#39;Substituir material&#39; pode ser encontrada em dois locais:
 
 ![Substituir material - Ação no visor &#39;Visualização 3D&#39;](overriding-scene-materials.resources/overrideMaterialActionViewport.png "Substituir material - Ação no visor &#39;Visualização 3D&#39;"){zoomable="yes"}
 
-*Ação no visor 3D*
+*Ação no Visualização 3D viewport*
 
 </td>
 <td style="border: 0;" valign="top">
@@ -99,7 +99,7 @@ A ação pode ser encontrada em três locais:
 
 ![Redefinir material para o estado da cena - Ação no visor &#39;Visualização 3D&#39;](overriding-scene-materials.resources/resetMaterialToSceneStateActionViewport.png "Redefinir material para o estado da cena - Ação no visor &#39;Visualização 3D&#39;"){zoomable="yes"}
 
-*Ação no visor 3D*
+*Ação no Visualização 3D viewport*
 
 </td>
 <td style="border: 0;" valign="top">

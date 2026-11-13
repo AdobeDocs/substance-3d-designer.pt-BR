@@ -1,13 +1,11 @@
 ---
 title: respingo de forma v2 para máscara
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Gerador > Padrão > respingo de forma v2 para máscara
-source-git-commit: f688c618b01d3ca8059e67cf0797268e44e94b17
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '621'
 ht-degree: 0%
-
 ---
-
 
 # respingo de forma v2 para máscara
 
@@ -73,5 +71,5 @@ Computa uma máscara a partir de uma seleção de formas geradas pelo nó [respi
 | <b>Combinação de máscara de ID de material/padrão</b> *Inteiro* | Especificado o operador lógico usado para combinar a seleção por identificador exclusivo (ID) com a seleção por ID de material/ID de padrão.<br><br>- <b>Nenhum:</b> Ignore totalmente a ID de material/ID de padrão para a seleção.<br>- <b>E:</b> As formas selecionadas devem ser incluídas nos intervalos de ID e ID de material/ID de padrão. (Inclui menos formas)<br>- <b>OU:</b> As formas selecionadas devem ser incluídas nos intervalos de ID ou ID de material/ID de padrão. (Inclui mais formas) |
 | <b>Intervalo inicial de ID de material/padrão</b> *Inteiro* | A ID de material ou ID de padrão* usada como o início da faixa de seleção. (Incluído)<br><br><b>*:</b> Consulte a descrição do nó para obter detalhes. |
 | <b>Intervalo final de ID de material/padrão</b> *Inteiro* | A ID de material ou ID de padrão* usada como o final da faixa de seleção. (Incluído)<br><br><b>*:</b> Consulte a descrição do nó para obter detalhes. |
-| <b>Máscara aleatória da forma</b> *Flutuante* | Um fator para o mascaramento aleatório de formas, onde 1 significa que todas as formas estão mascaradas. |
+| <b>Máscara aleatória da forma</b> *Precisão decimal* | Um fator para o mascaramento aleatório de formas, onde 1 significa que todas as formas estão mascaradas. |
 

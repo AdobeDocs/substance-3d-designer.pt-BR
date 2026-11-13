@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Trabalhar com cenas 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 0%
@@ -44,7 +44,7 @@ Você pode interagir com os seguintes conteúdos da cena:
 
 ![Conteúdo de uma cena 3D](working-with-3d-scenes.resources/loaded3DScene.png "Conteúdo de uma cena 3D"){zoomable="yes"}
 
-O Designer usa uma descrição em USD para sua cena 3D. Seu layout pode ser navegado no navegador de Cena, onde cada tipo de [USD prim](https://openusd.org/release/glossary.html#usdglossary-prim) tem seu próprio ícone (geometria, material, sombreador, câmera, transformação, ...).
+O Designer usa uma descrição de USD para sua cena 3D. Seu layout pode ser navegado no navegador de Cena, onde cada tipo de [prim USD](https://openusd.org/release/glossary.html#usdglossary-prim) tem seu próprio ícone (geometria, material, sombreador, câmera, transformo, ...).
 
 O [navegador de cena](../interface/3d-view/scene-browser/scene-browser.md) pode ser usado para selecionar, habilitar e desabilitar o conteúdo da cena. Portanto, recomendamos que você o mantenha exibido ao trabalhar com cenas 3D personalizadas.
 
@@ -128,9 +128,9 @@ Depois de configurar um material, câmera, luzes etc. no Visualização 3D, esse
 
 ![Carregar arquivo de estado de cena](working-with-3d-scenes.resources/loadSceneStateFile.gif "Carregar arquivo de estado de cena"){zoomable="yes"}
 
-Um estado da cena salva também pode ser usado como o estado padrão da Visualização 3D, de modo que, a qualquer momento que uma nova Visualização 3D for criada, esse estado seja usado. Isso é útil se você deseja visualizar materiais de seus materiais por padrão na malha Esfera 2 ladrilhos com um valor de revestimento de 2 e um mapa de ambiente específico.
+Um estado de cena salvo também pode ser usado como o estado padrão da Visualização 3D, portanto, sempre que um novo Visualização 3D for criado, esse estado será usado. Isso é útil se você deseja visualizar materiais de seus materiais por padrão na malha Esfera 2 ladrilhos com um valor de revestimento de 2 e um mapa de ambiente específico.
 
-As ações relacionadas aos arquivos de estado da cena estão localizadas no menu Cena da Exibição 3D e estão documentadas [aqui](../interface/3d-view/3d-view.md).
+As ações relacionadas aos arquivos de estado de cena estão localizadas no menu Cena da Visualização 3D e estão documentadas [aqui](../interface/3d-view/3d-view.md).
 
 Os arquivos de estado de cena usam o formato XML e usam [aliases](../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md) se houver algum definido nas [configurações do projeto](../interface/preferences-window/project-settings/project-settings.md).
 

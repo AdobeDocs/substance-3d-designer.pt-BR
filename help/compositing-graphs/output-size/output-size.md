@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/output-size.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Defina as configurações de tamanho de saída para gráficos de composição de Substance para controlar a resolução e a qualidade da textura.
 helpx_creative_field: ""
 helpx_description: Designer > Substance graphs > Output size
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Tamanho da saída
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 46563ec789547cc1add76655dbad02f5099927a6
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
-
 ---
-
 
 # Tamanho da saída
 
@@ -38,7 +36,7 @@ ht-degree: 5%
 
 O parâmetro Tamanho de saída determina a resolução da saída de *textura* por um gráfico ou nó.
 
-Uma textura que é um objeto na computação gráfica vinculado por algumas restrições impostas pela maneira como o hardware de processamento gráfico executa seus cálculos. Uma dessas restrições é que a textura deve representar uma imagem cuja contagem de pixels em X e Y é uma *potência de dois*.
+Uma textura que é um objeto na computação gráfica vinculado por algumas restrições impostas pela maneira como o hardware de processamento gráfico realiza seus cálculos. Uma dessas restrições é que a textura deve representar uma imagem cuja contagem de pixels em X e Y é uma *potência de dois*.
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -68,7 +66,7 @@ Isso também se aplica quando o valor do Tamanho de Saída é controlado por uma
 
 >[!NOTE]
 >
-> Em [Gráficos de função](../../function-graphs/function-graphs.md), as `$size` e `$sizelog2` [variáveis de sistema](../../function-graphs/variables/system-variables/system-variables.md) retornam um valor Float2 correspondente à resolução atual do nó ou gráfico como uma contagem de pixels brutos ou uma potência de dois, respectivamente.\
+> Em [Gráficos de função](../../function-graphs/function-graphs.md), as `$size` e `$sizelog2` [variáveis de sistema](../../function-graphs/variables/system-variables/system-variables.md) retornam um valor Precisão decimal 2 correspondente à resolução atual do nó ou gráfico como uma contagem de pixels brutos ou uma potência de dois, respectivamente.\
 > Por exemplo, para uma imagem 1024\*512, `$size` retorna `(1024,512)` enquanto `$sizelog2` retorna `(10,9)`.
 
 ## Tamanho relativo

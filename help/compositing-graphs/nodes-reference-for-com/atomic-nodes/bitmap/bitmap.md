@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Bitmap
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 0%
@@ -52,7 +52,7 @@ Você pode criar o nó do zero ou soltando um [bitmap](../../../../glossary/glos
 
 >[!TIP]
 >
-> Os bitmaps de 8 bits gerados ou importados podem ser pintados usando as [ferramentas de pintura de bitmaps](../../../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md) no encaixe da [exibição 2D](../../../../interface/2d-view/2d-view.md).
+> Os bitmaps de 8 bits gerados ou importados podem ser pintados usando as [ferramentas de pintura de bitmaps](../../../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md) no encaixe do [Visualização 2D](../../../../interface/2d-view/2d-view.md).
 
 >[!IMPORTANT]
 >

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Os parâmetros não estão funcionando como esperado
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: cd632984ee7783acd19a9a8ea2945130a1855935
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '295'
 ht-degree: 6%
@@ -51,4 +51,4 @@ Um gráfico de função Substance aplicado a um parâmetro de nó não gera o va
 
 ![(tick)](parameters-not-working-as-expected.resources/check.svg) <b>Etapas recomendadas</b>
 
-No momento, não há suporte adequado para inteiros negativos. Como solução alternativa, use o valor inteiro negativo em um valor [Inteiro2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) e extraia-o usando um nó [Inteiro do Swizzle](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/vector-and-swizzle-nodes/vector-and-swizzle-nodes.md).
+No momento, não há suporte adequado para inteiros negativos. Como solução alternativa, use o valor inteiro negativo em um valor [Inteiro2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) e extraia-o usando um nó [Swizzle Integer](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/vector-and-swizzle-nodes/vector-and-swizzle-nodes.md).

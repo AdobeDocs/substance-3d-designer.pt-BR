@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Extraindo valores e texturas de materiais
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '853'
 ht-degree: 0%
@@ -142,7 +142,7 @@ Algumas coisas acontecem ao usar esta ação:
 
 Se uma Saída configurada para a propriedade de material *já existir* no gráfico, *nenhum nó será criado*.
 
-Por exemplo: extrair um valor da propriedade “nível de Anisotropia” para um gráfico que já hospeda um nó de saída configurado para “nível de Anisotropia” resultará na ausência de nós criados no gráfico.
+Por exemplo: extrair um valor da propriedade “Nível de anisotropia” para um gráfico que já hospeda um nó de saída configurado para “Nível de anisotropia” resultará em nenhum nó criado no gráfico.
 
 <table>
 <tr style="border: 0;">
@@ -162,9 +162,9 @@ Caixa de diálogo “Selecionar gráfico de destino”
 </td>
 <td style="border: 0;" valign="top">
 
-![Extrair valor para o gráfico - Nó constante na função do nó do processador de valores](extracting-materials-values-and-textures.resources/extractValueResult2.png "Extrair valor para o gráfico - Nó constante na função do nó do processador de valores"){zoomable="yes"}
+![Extrair valor para gráfico - Nó constante na função do nó de Processador de valor](extracting-materials-values-and-textures.resources/extractValueResult2.png "Extrair valor para gráfico - Nó constante na função do nó de Processador de valor"){zoomable="yes"}
 
-Nó constante na função do nó do processador de valor
+Nó constante na função do nó Processador de valor
 
 </td>
 </tr>

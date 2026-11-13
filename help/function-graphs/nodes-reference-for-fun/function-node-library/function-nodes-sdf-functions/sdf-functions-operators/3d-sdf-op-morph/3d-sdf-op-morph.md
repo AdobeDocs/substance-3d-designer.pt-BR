@@ -1,13 +1,11 @@
 ---
 title: Morph
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Operador > Morph
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '102'
 ht-degree: 1%
-
 ---
-
 
 # Morph
 
@@ -40,6 +38,6 @@ Retorna a interpolação linear entre uma forma SDF de base e uma forma SDF de d
 
 |  |  |
 | :--- | :--- |
-| <b>SDF Base</b> *Flutuante* | A forma SDF base. |
-| <b>SDF de Destino</b> *Flutuante* | A forma SDF de destino. |
-| <b>Fator de combinação</b> *Flutuante* | O fator de mistura usado para combinar as formas de entrada, onde 0 é a forma de base e 1 a forma de destino. |
+| <b>SDF Base</b> *Precisão decimal* | A forma SDF base. |
+| <b>SDF de Destino</b> *Precisão decimal* | A forma SDF de destino. |
+| <b>Fator de combinação</b> *Precisão decimal* | O fator de mistura usado para combinar as formas de entrada, onde 0 é a forma de base e 1 a forma de destino. |

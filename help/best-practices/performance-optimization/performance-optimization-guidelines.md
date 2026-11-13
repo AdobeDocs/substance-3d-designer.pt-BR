@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/best-practices/performance-optimization-guidelines.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba mais sobre as diretrizes de otimização de desempenho para o Substance 3D Designer para melhorar o desempenho do gráfico e reduzir o tempo de processamento.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices > Performance optimization guidelines
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Diretrizes de otimização de desempenho
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1027'
 ht-degree: 0%
-
 ---
-
 
 # Diretrizes de otimização de desempenho
 
@@ -29,7 +27,7 @@ Em geral, os nós que expõem parâmetros personalizados - que podem ser modific
 
 Isso ocorre porque a saída de cada nó é armazenada em cache sempre que possível. Portanto, quanto mais acima o gráfico seu nó ajustável estiver, mais saídas precisarão ser processadas sempre que um desses parâmetros expostos for modificado. Se o nó exposto estiver próximo ao final do gráfico, somente alguns nós entre ele e os nós de saída precisarão ser recalculados.
 
-Por exemplo, se ajustar uma cor uniforme no início do seu gráfico, todos os nós seguintes serão recalculados. Se você ajustar um nó HSL colocado logo antes da saída, somente esse nó será recalculado, melhorando significativamente o desempenho do gráfico.
+Por exemplo, se ajustar uma cor uniforme no início do gráfico, todos os nós seguintes serão recalculados. Se você ajustar um nó HSL colocado logo antes da saída, somente esse nó será recalculado, melhorando muito o desempenho do gráfico.
 
 Anote bem as seguintes diretrizes:
 
@@ -141,7 +139,7 @@ Dessa forma, o tamanho do bitmap será alterado com base no gráfico pai, e voc�
 
 >[!WARNING]
 >
-> Definir um nó [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) como “Relativo ao pai” e [publicar](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) o gráfico em um ativo do Substance 3D (SBSAR) salvará o bitmap em uma resolução de **256x256** em vez do tamanho original. Em vez disso, é aconselhável manter o [método de herança](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) dos nós de Bitmap&#39; [Tamanho de Saída](../../compositing-graphs/output-size/output-size.md) como &#39;Absoluto&#39; e usar um nó [Transformation 2D](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md) definido como &#39;Relativo ao pai&#39; logo após o nó de Bitmap.
+> Definir um nó [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) como “Relativo ao pai” e [publicar](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) o gráfico em um ativo do Substance 3D (SBSAR) salvará o bitmap em uma resolução de **256x256** em vez do tamanho original. Em vez disso, é aconselhável manter o [método de herança](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) dos nós de Bitmap&#39; [Tamanho de Saída](../../compositing-graphs/output-size/output-size.md) como &#39;Absoluto&#39; e usar um nó [Transformação 2D](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md) definido como &#39;Relativo ao pai&#39; logo após o nó de Bitmap.
 
 ![Otimização de bitmaps incorporados 1](performance-optimization-guidelines.resources/input-1.jpg "Otimização de bitmaps incorporados 1")
 

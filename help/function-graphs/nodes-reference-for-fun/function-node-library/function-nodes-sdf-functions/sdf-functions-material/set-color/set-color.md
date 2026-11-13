@@ -1,13 +1,11 @@
 ---
 title: Definir cor
 description: Defina a cor de base do material de uma cena SDF.
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '89'
 ht-degree: 2%
-
 ---
-
 
 # Definir cor
 
@@ -40,8 +38,8 @@ Esta cor pode ser recuperada para todas as formas de SDF espalhadas na saída da
 
 |                            |                                  |
 |----------------------------|----------------------------------|
-| <b>Cena SDF</b> *Flutuante* | A cena do SDF de entrada. |
-| <b>Cor base</b> *Flutuante3* | O valor de cor de base de RGB a ser definido. |
+| <b>Cena SDF</b> *Precisão decimal* | A cena do SDF de entrada. |
+| <b>Cor de base</b> *Precisão decimal 3* | O valor de cor de base de RGB a ser definido. |
 
 
 

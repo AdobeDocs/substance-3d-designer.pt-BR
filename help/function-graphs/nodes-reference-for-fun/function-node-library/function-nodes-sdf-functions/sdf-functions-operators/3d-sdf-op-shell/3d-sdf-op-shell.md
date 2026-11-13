@@ -1,13 +1,11 @@
 ---
 title: Concha
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Operador > Shell
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 4%
-
 ---
-
 
 # Concha
 
@@ -40,5 +38,5 @@ Torna uma forma SDF oca, com thickness ajustável para o envelope resultante.
 
 |  |  |
 | :--- | :--- |
-| <b>FDS</b> *Flutuante* | A forma SDF de entrada. |
-| <b>Thickness</b> *Flutuante* | O thickness da concha, aplicado para dentro e para fora.<br>O shell é arredondado quando o thickness é aumentado.<br><br><i>Padrão: 0.02</i> |
+| <b>FDS</b> *Precisão decimal* | A forma SDF de entrada. |
+| <b>Thickness</b> *Precisão decimal* | O thickness da concha, aplicado para dentro e para fora.<br>O shell é arredondado quando o thickness é aumentado.<br><br><i>Padrão: 0.02</i> |

@@ -1,13 +1,11 @@
 ---
 title: Cilindro 2 pontos
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Primitiva > Cilindro 2 pontos
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '133'
 ht-degree: 1%
-
 ---
-
 
 # Cilindro 2 pontos
 
@@ -40,7 +38,7 @@ Uma Função SDF para um cilindro de raio ajustável definido pelas posições d
 
 |  |  |
 | :--- | :--- |
-| <b>Iniciar</b> *Flutuante3* | A posição do disco de início do cilindro.<br><br><i>Padrão: (0, 0, 0)</i> |
-| <b>Fim</b> *Flutuante3* | A posição do disco final do cilindro.<br><br><i>Padrão: (0, 0, 1)</i> |
-| <b>Raio</b> *Flutuante* | O raio do cilindro.<br><br><i>Padrão: 0,25</i> |
-| <b>P</b> *Flutuante3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |
+| <b>Iniciar</b> *Precisão decimal 3* | A posição do disco de início do cilindro.<br><br><i>Padrão: (0, 0, 0)</i> |
+| <b>Fim</b> *Precisão decimal 3* | A posição do disco final do cilindro.<br><br><i>Padrão: (0, 0, 1)</i> |
+| <b>Raio</b> *Precisão decimal* | O raio do cilindro.<br><br><i>Padrão: 0,25</i> |
+| <b>P</b> *Precisão decimal 3* | A posição transformada do espaço mundial. Use esta entrada para aplicar transformações adicionais usando os nós <b>Deslocamento P</b> e <b>Girar P</b>.<br><br><i>Padrão: a posição do espaço mundial não transformado.</i> |

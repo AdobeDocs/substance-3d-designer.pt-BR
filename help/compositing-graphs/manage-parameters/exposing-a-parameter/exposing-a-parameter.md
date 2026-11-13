@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba como expor parâmetros em gráficos de composição do Substance 3D Designer para tornar materiais personalizáveis e reutilizáveis.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exposing a parameter
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Exposição de um parâmetro
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 69056338cc47db71e0754c72495d33a2a3c36dea
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 4%
-
 ---
-
 
 # Exposição de um parâmetro
 
@@ -44,7 +42,7 @@ Os parâmetros podem vir em muitas formas diferentes: controles deslizantes, mos
 +++
 
 +++Por que a exposição é útil?
-***Expor parâmetros é o que leva o Substance 3D Designer além de um editor de textura simples, permitindo que você crie ferramentas personalizáveis e dinâmicas de geração de textura*** **.** Sem a exposição, os materiais em Substance não seriam muito diferentes das texturas estáticas: você não teria como modificar suas saídas.
+***Expor Parâmetros é o que leva o Substance 3D Designer além de um simples editor de textura, permitindo que você crie ferramentas personalizáveis e dinâmicas de geração de textura*** **.** Sem a exposição, os materiais Substance não seriam muito diferentes das texturas estáticas: você não teria como modificar suas saídas.
 
 +++
 
@@ -91,9 +89,9 @@ Ao expor um parâmetro, esse método será um pouco mais lento do que o anterior
 1. Escolha <b>Parâmetros de exposição em lote...</b> no menu suspenso
 1. A caixa de diálogo <b>Exposição em lote</b> é exibida, permitindo personalizar a exposição de todos os <b>parâmetros específicos</b> de um nó
 1. Use <b>Todos</b>, <b>Nenhum</b> ou caixas de seleção específicas para decidir quais parâmetros expor
-1. Clique em um nome de parâmetro na coluna <b>Identificador de entrada de gráfico</b> da lista para alterar seu nome.
+1. Clique em um nome de parâmetro na coluna <b>identificador de entrada de gráfico</b> da lista para alterar seu nome.
 1. Clique em um <b>Nome do grupo</b> na coluna <b>Grupo de entrada de gráfico</b> da lista para adicionar um (sub)grupo para um parâmetro específico
-1. Use as caixas de inserção <b>Identificador de entrada de gráfico</b> e <b>Grupo de entrada de gráfico</b> na parte inferior para adicionar prefixo, sufixo e grupos de entrada a todos os parâmetros expostos de uma só vez. Todos esses valores são aplicados sobre as configurações por parâmetro.
+1. Use as caixas de inserção <b>identificador de entrada de gráfico</b> e <b>Grupo de entrada de gráfico</b> na parte inferior para adicionar prefixo, sufixo e grupos de entrada a todos os parâmetros expostos de uma só vez. Todos esses valores são aplicados sobre as configurações por parâmetro.
 1. Clique em <b>OK</b> para confirmar e expor todos os parâmetros selecionados. Os nomes dos parâmetros agora mostram *azul* para confirmar que os parâmetros estão expostos, bem como um botão de ![](exposing-a-parameter.resources/image2020-9-17-15-35-46.png) <b>Editar função</b>.
 
 ## Limitações
@@ -117,7 +115,7 @@ Como solução alternativa, você pode usar um nó [Chave](../../../compositing-
 | Todos os nós | Proporção de pixel no modo de divisão em blocos gráficos |
 | [Cor uniforme](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md) | Modo de cores |
 | [Processador de pixels](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) | Modo de cores |
-| [Mesclar](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) | Modo de mesclagem Alpha área de corte de mesclagem |
+| [Combinar](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) | Modo de mistura Área de corte de mistura alfa |
 | [FX-Map](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) | Modo de mesclagem |
 | [Quadrante](../../../function-graphs/fxmaps/the-quadrant-node/the-quadrant-node.md) | Filtragem de imagem de entrada alfa da imagem de entrada de padrão |
 
@@ -136,17 +134,17 @@ Para alterar as opções de um parâmetro exposto:
 
 ### PARÂMETROS DE ENTRADA
 
-Todos os Parâmetros expostos são listados na guia Parâmetros de entrada. As propriedades a seguir estão disponíveis para os casos mais comuns, como Flutuações e Inteiros com tipo de Editor padrão.
+Todos os Parâmetros expostos são listados na guia Parâmetros de entrada. As propriedades a seguir estão disponíveis para os casos mais comuns, como Precisão decimal e Inteiros com tipo de Editor padrão.
 
 1. <b>Identificador</b>: identificador exclusivo para este parâmetro. Não pode conter espaços ou caracteres especiais.
-1. <b>Rótulo</b>: rótulo somente de interface do usuário. Se nenhum rótulo for definido, o identificador será mostrado na interface do usuário. Pode conter espaços e caracteres especiais
+1. <b>Rótulo</b>: rótulo somente de interface do usuário. Se nenhuma Etiqueta for definida, o identificador será mostrado na interface. Pode conter espaços e caracteres especiais
 1. <b>Grupo</b>: agrupe parâmetros em uma seção recolhível para manter longas listas de parâmetros limpas e gerenciáveis. Os parâmetros serão agrupados se compartilharem o mesmo nome de grupo *exato*. Use o caractere `/` para criar *subgrupos* - por exemplo, `My Group/My Sub-group`
 1. <b>Descrição</b>: campo de texto para descrição, usado como dica de ferramenta.
 1. <b>Tipo/Editor</b>: defina o tipo de dados e o tipo de editor de interface do usuário. Alguns editores estão disponíveis apenas para certos tipos de dados (como uma lista suspensa apenas para inteiros). *Alterar o Editor limpará, em muitos casos, os valores padrão.*
 1. <b>Padrão</b>: valor padrão no qual o parâmetro começa. Esse também é o valor usado no gráfico durante a visualização dos nós. Tente usar um valor fácil e utilizável aqui, evite casos extremos.
 1. <b>Mín</b>: valor mínimo para a interface do usuário
 1. <b>Máx</b>: valor máximo para a interface do usuário
-1. <b>Grampo</b>: defina se Mín e Máx são limites suaves ou rígidos (permitem que o usuário ultrapasse os limites).
+1. <b>Restringir</b>: defina se Min e Max são limites rígidos ou suaves (permitem que o usuário ultrapasse os limites).
 1. <b>Etapa</b>:Set a precisão ou granularidade do valor.
 1. <b>Dados do usuário: </b>dados de usuário personalizados, disponíveis para qualquer finalidade.
 1. <b>Visível se</b>: sistema de expressão especial para mostrar ou ocultar parâmetros com base em condições externas. Consulte [Visível se: controle a visibilidade de entradas, saídas e parâmetros](../../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md)
