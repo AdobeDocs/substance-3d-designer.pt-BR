@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Saiba como trabalhar com caminhos e ferramentas de linha flexível para criar padrões processuais e formas orgânicas em seus gráficos.
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: Trabalhar com Ferramentas de linha flexível de caminho
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ O Path e o ferramenta de linha flexível exigem cálculos intensos, de modo que 
 
 Você deve notar uma melhora significativa no desempenho ao alterar qualquer uma dessas duas configurações para o estado recomendado.
 
-![Ferramentas de caminho na biblioteca](working-with-path-and-spline-tools.resources/PathsTools.jpg "Ferramentas de caminho na biblioteca")
+![Ferramentas de caminho na biblioteca](working-with-path-and-spline-tools.resources/PathsTools.jpg "Ferramentas de caminho na biblioteca"){align="center" width="80%" zoomable="yes"}
 
 ## Ferramentas de caminho
 
@@ -96,7 +96,7 @@ O [Polígono dos caminhos](../../../compositing-graphs/nodes-reference-for-com/n
 Como alternativa, os caminhos podem ser extraídos de uma imagem em tons de cinza usando o nó [Máscara para caminhos](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md).\
 Atualmente, esta é a única maneira de produzir formas complexas e permite aproveitar toda a biblioteca de [nós de gráfico de Substance](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md) para produzir as formas que eventualmente serão convertidas em caminhos.
 
-![Nós de geração de caminhos](working-with-path-and-spline-tools.resources/paths_generation.png "Nós de geração de caminhos"){width="600px"}
+![Nós de geração de caminhos](working-with-path-and-spline-tools.resources/paths_generation.png "Nós de geração de caminhos"){align="center" width="80%" zoomable="yes"}
 
 ### Edição de demarcadores
 
@@ -136,7 +136,7 @@ Uma combinação muito útil para aproveitar o conjunto de ferramentas splines p
 
 <b>Máscara > Máscara para caminhos > Caminhos para spline</b>
 
-![Caminhos para Spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Caminhos para Spline")
+![Caminhos para Spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Caminhos para Spline"){align="center" width="80%" zoomable="yes"}
 
 ### Especificações de formato de caminho
 
@@ -145,7 +145,7 @@ Esta codificação segue uma especificação descrita na página [Especificaçõ
 
 Você pode usar essa especificação para produzir seus próprios nós usando esse formato e aproveitar ao máximo os nós [Processador de Vértice de Caminhos](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md).
 
-![Ferramentas de linha flexível na biblioteca](working-with-path-and-spline-tools.resources/SplineTools.jpg "Ferramentas de linha flexível na biblioteca")
+![Ferramentas de linha flexível na biblioteca](working-with-path-and-spline-tools.resources/SplineTools.jpg "Ferramentas de linha flexível na biblioteca"){align="center" width="80%" zoomable="yes"}
 
 ## Ferramentas de linha flexível
 
@@ -184,7 +184,7 @@ Portanto, é muito importante considerar a ordem na qual você acrescenta spline
 
 Isso afeta os nós que precisam combinar splines, como [Ponte de spline (Lista)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [Mapeador da Ponte de Spline](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) e [Lista de Mesclagem de Spline](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md).
 
-![Anexando splines com modos de criação de link](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Anexando splines com modos de criação de link")
+![Anexando splines com modos de criação de link](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Anexando splines com modos de criação de link"){align="center" width="80%" zoomable="yes"}
 
 ### Entradas e saídas de spline
 
@@ -211,7 +211,7 @@ Esta visualização pode ser ajustada nos parâmetros do nó, usando os parâmet
 </td>
 <td style="border: 0;" valign="top">
 
-![Visualizar saída no nó spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Visualizar saída no nó spline")
+![Visualizar saída no nó spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Visualizar saída no nó spline"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ Esta visualização pode ser ajustada nos parâmetros do nó, usando os parâmet
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### Renderizar como segmentos
 
@@ -228,7 +228,7 @@ Splines são curvas sem resolução inerente, o que significa que podem ser aume
 Para desenhar spline como pixels, o conjunto de ferramentas os simplifica em linhas ou segmentos desenhados ao longo da trajetória das splines.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Spline renderizado como segmentos](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "Spline renderizado como segmentos")
 
