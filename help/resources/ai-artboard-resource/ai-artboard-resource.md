@@ -21,7 +21,7 @@ ht-degree: 0%
 
 O Designer oferece suporte à extração de pranchetas de arquivos do Adobe Illustrator (`.ai`) em [recursos de bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Pranchetas](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) são as telas individuais em um arquivo do Illustrator. Cada prancheta é extraída em um recurso de bitmap separado.
+[Pranchetas](https://helpx.adobe.com/br/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) são as telas individuais em um arquivo do Illustrator. Cada prancheta é extraída em um recurso de bitmap separado.
 
 </td>
 </tr>

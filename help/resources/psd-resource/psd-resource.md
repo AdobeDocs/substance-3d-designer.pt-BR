@@ -21,7 +21,7 @@ ht-degree: 0%
 
 O Designer oferece suporte à extração de tela e camadas de arquivos Adobe Photoshop (`.psd`) em [recursos de bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-[As camadas](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) são o componente individual de uma ilustração em um arquivo do Photoshop. Cada camada é extraída em um recurso de bitmap separado.
+[As camadas](https://helpx.adobe.com/br/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) são o componente individual de uma ilustração em um arquivo do Photoshop. Cada camada é extraída em um recurso de bitmap separado.
 
 </td>
 </tr>
