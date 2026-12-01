@@ -2,7 +2,7 @@
 title: Conhecimento essencial
 description: Designer > Centro de aprendizado > Conhecimento essencial
 hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -14,14 +14,14 @@ Estas seções contêm uma coleção de páginas com conhecimento básico que de
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Principais conceitos](essentials.resources/essentials-key-concepts-card.png)](key-concepts/substance-graph-key-concepts.md)
 
 O trabalho bem-sucedido no Designer depende da boa compreensão de alguns conceitos principais, como subgrafos, herança e parâmetros de exposição.
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Práticas recomendadas](essentials.resources/essentials-best-practices-card.png)](best-practices/best-practices.md)
 
@@ -33,16 +33,16 @@ Otimize o desempenho e a eficiência, facilite a leitura e a manutenção de seu
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Glossário](essentials.resources/essentials-glossary-card.png)](glossary/glossary.md)
 
 Um conjunto de termos e definições relevantes para trabalhar no Designer.
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
-[![Guia de PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/br/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![Guia de PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Tenha um entendimento sólido da renderização baseada fisicamente (PBR) e de como aplicar seus princípios ao criar materiais.
 
