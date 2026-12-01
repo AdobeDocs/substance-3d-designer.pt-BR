@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-warp.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-warp.html"
 breadcrumb-title: ""
-description: Use o nó Distorção direcional para aplicar distorção direcional a texturas para criar efeitos de fluxo e movimento.
+description: Use o nó de Deformação direcional para aplicar distorção direcional às texturas para criar efeitos de fluxo e movimento.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Directional warp
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Distorção direcional
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '231'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: distorção direcional](directional-warp.resources/comp_directionalwarp_1.png "Nó atômico: distorção direcional"){width="100%"}
+![Nó atômico: distorção direcional](../atomic-nodes.resources/comp_directionalwarp.png "Nó atômico: distorção direcional"){width="200px"}
 
 **<b>Entrada:</b> Nós Atômicos**
 
@@ -53,10 +54,10 @@ O nó Distorcer é um nó bastante simples, mas útil, que serve como uma boa ba
 
 |  |  |
 | --- | --- |
-| <b>Intensidade</b> *Flutuante* | Define a intensidade da distorção. |
-| <b>Ângulo de distorção</b> *Flutuante* | Define o ângulo do efeito de distorção, em número de voltas. |
-| <b>Modo de filtragem de entrada</b> *Booleano* | Controla se a filtragem mais próxima ou bilinear é usada para obter amostra da <b>Entrada</b>. |
-| <b>Deslocamento do mapa de intensidade</b> *Flutuante* | Este valor é subtraído dos valores de imagem de <b>Entrada de intensidade</b>. |
+| <b>Intensidade</b> *Precisão decimal* | Define a intensidade da distorção. |
+| <b>Ângulo de distorção</b> *Precisão decimal* | Define o ângulo do efeito de distorção, em número de voltas. |
+| <b>modo de filtragem de entrada</b> *Booleano* | Controla se a filtragem mais próxima ou bilinear é usada para obter amostra da <b>Entrada</b>. |
+| <b>Deslocamento do mapa de intensidade</b> *Precisão decimal* | Este valor é subtraído dos valores de imagem de <b>Entrada de intensidade</b>. |
 
 ## Conectores de entrada
 
@@ -72,17 +73,17 @@ O nó Distorcer é um nó bastante simples, mas útil, que serve como uma boa ba
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Distorção Direcional - Exemplo 1](directional-warp.resources/dir-warp.gif "Distorção Direcional - Exemplo 1"){zoomable="yes"}
+![Deformação direcional - Exemplo 1](directional-warp.resources/dir-warp.gif "Deformação direcional - Exemplo 1"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Distorção Direcional - Exemplo 2](directional-warp.resources/dir-warp02.gif "Distorção Direcional - Exemplo 2"){zoomable="yes"}
+![Deformação direcional - Exemplo 2](directional-warp.resources/dir-warp02.gif "Deformação direcional - Exemplo 2"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Distorção Direcional - Exemplo 3](directional-warp.resources/dir-warp03.gif "Distorção Direcional - Exemplo 3"){zoomable="yes"}
+![Deformação direcional - Exemplo 3](directional-warp.resources/dir-warp03.gif "Deformação direcional - Exemplo 3"){zoomable="yes"}
 
 </td>
 </tr>

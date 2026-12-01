@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
+breadcrumb-title: ""
 description: Saiba mais sobre os modos de mesclagem disponíveis no Substance 3D Designer para combinar texturas com diferentes efeitos de composição.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Blend > Blending modes
@@ -8,15 +8,14 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Modos de mesclagem
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 989234054615406114d2f7664ebee6f8c86f4bf2
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '555'
 ht-degree: 2%
-
 ---
-
 
 # Modos de mesclagem
 
@@ -100,7 +99,7 @@ O modo de mesclagem *Dividir* dividirá o valor dos pixels de entrada do plano d
 
 O modo de mesclagem *Sobreposição* combina os modos de mesclagem Multiplicação e Tela:
 
-* &#x200B;
+* 
   * Se o valor do pixel da camada inferior estiver abaixo de 0,5, a mesclagem de tipo *Multiplicar* será aplicada
   * Se o valor do pixel da camada inferior estiver acima de 0,5, uma mesclagem de tipo de *Tela* será aplicada
 

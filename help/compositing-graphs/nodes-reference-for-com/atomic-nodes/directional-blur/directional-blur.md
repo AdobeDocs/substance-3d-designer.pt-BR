@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
 description: Use o nó Desfoque direcional para aplicar efeitos de desfoque em uma direção específica para criar efeitos de desfoque de movimento e listras.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Desfoque direcional
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: desfoque direcional](directional-blur.resources/comp_dirmotionblur_1.png "Nó atômico: desfoque direcional"){width="100%"}
+![Nó atômico: desfoque direcional](../atomic-nodes.resources/comp_dirmotionblur.png "Nó atômico: desfoque direcional"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 
@@ -83,7 +84,7 @@ As imagens abaixo mostram o desfoque direcional e o [desfoque anisotrópico](../
 
 |  |  |
 | --- | --- |
-| <b>Entrada</b> *Tons de Cinza/Cor* [PRIMÁRIO](../../../../glossary/glossary.md) | A imagem a ser processada. |
+| <b>Entrada</b> *Tons de Cinza/Cor* [PRIMÁRIO](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | A imagem a ser processada. |
 
 
 ## Exemplos

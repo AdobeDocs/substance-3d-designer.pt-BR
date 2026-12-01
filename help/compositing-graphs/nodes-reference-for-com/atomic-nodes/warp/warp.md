@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/warp.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/warp.html"
 breadcrumb-title: ""
 description: Use o nó Distorcer para aplicar efeitos de distorção ao textura para criar efeitos de distorção e de deslocamento.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Distorcer
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '260'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: Distorcer](warp.resources/comp_warp_1.png "Nó atômico: Distorcer"){width="100%"}
+![Nó atômico: Distorcer](../atomic-nodes.resources/comp_warp.png "Nó atômico: Distorcer"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 
@@ -55,8 +56,8 @@ Se você estiver familiarizado com Mapas normais, pode imaginar o funcionamento 
 
 |  |  |
 | --- | --- |
-| <b>Intensidade</b> *Flutuante* | Define a intensidade da distorção. |
-| <b>Modo de filtragem de entrada</b> *Booleano* | Controla se a filtragem mais próxima ou bilinear é usada para obter amostra da Entrada. |
+| <b>Intensidade</b> *Precisão decimal* | Define a intensidade da distorção. |
+| <b>modo de filtragem de entrada</b> *Booleano* | Controla se a filtragem mais próxima ou bilinear é usada para obter amostra da Entrada. |
 
 ## Conectores de entrada
 
