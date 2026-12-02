@@ -10,9 +10,10 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '321'
+source-wordcount: '331'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: FX-Map](fx-map.resources/fxmap.png "Nó atômico: FX-Map"){width="100%"}
+![Nó atômico: FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Nó atômico: FX-Map"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 
@@ -65,7 +66,7 @@ Lembre-se de que, diferentemente de outros nós, a maior parte do comportamento 
 | <b>Fundo</b> *Precisão decimal/Precisão decimal 4* | Define a cor inicial do plano de fundo na qual serão compostos os resultados. |
 | <b>Região de renderização</b> *Precisão decimal 4* | Permite definir o intervalo de pixels inicial para cada lado do FX-Map, resultando em um efeito de amplificação. |
 | <b>Região de divisão</b> *Precisão decimal 4* | Permite que você desloque a distância de divisão em blocos gráficos do FX-Map. |
-| <b>Selecionar para fora</b> *Booleano* | Executa uma otimização por [remoção](../../../../glossary/glossary.md) de padrões que estão fora do intervalo normal. |
+| <b>Selecionar para fora</b> *Booleano* | Executa uma otimização por [remoção](../../../../learning-tutorials/essentials/glossary/glossary.md#c) de padrões que estão fora do intervalo normal. |
 | <b>Aspereza</b> *Precisão decimal* | Funciona como um multiplicador de profundidade e opacidade. Isso aplica uma tendência ao processo de mesclagem do FX-map. |
 | <b>Opacidade global</b> *Precisão decimal* | Define a opacidade global da saída do FX-map. |
 
@@ -84,3 +85,10 @@ Lembre-se de que, diferentemente de outros nós, a maior parte do comportamento 
 ## Exemplos
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## Projetos de amostra
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>

@@ -10,10 +10,11 @@ helpx_tags: ""
 title: Nós atômicos
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '353'
-ht-degree: 12%
+ht-degree: 13%
 ---
 
 # Nós atômicos
@@ -22,11 +23,11 @@ Os nós atômicos são os blocos de construção básicos dos grafos de Substanc
 
 Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interface/the-library/the-library.md) são criados a partir de nós atômicos, caso você os decomponha para o nível mais baixo.
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Nó atômico: Bitmap](atomic-nodes.resources/comp_bitmap_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
+[![Nó atômico: Bitmap](atomic-nodes.resources/comp_bitmap.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 [Bitmap](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
@@ -62,7 +63,7 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -102,7 +103,7 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -142,7 +143,7 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -182,7 +183,7 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -193,7 +194,7 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nó atômico: embaralhamento de canais](atomic-nodes.resources/comp_shuffle_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
+[![Nó atômico: embaralhamento de canais](atomic-nodes.resources/comp_shuffle.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
 [Embaralhamento de canais](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
@@ -222,7 +223,7 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -247,12 +248,8 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 </td>
 <td style="border: 0;" valign="top">
 
-
-
 </td>
 <td style="border: 0;" valign="top">
-
-
 
 </td>
 </tr>
@@ -262,28 +259,28 @@ Todos os outros nós de gráficos de Substance na [Biblioteca](../../../interfac
 
 Há várias maneiras de criar nós atômicos em gráficos de Substance:
 
-### <b>A paleta de nós</b>
+### A PALETA DE NÓS
 
-![](atomic-nodes.resources/atomic-bar.png)
+![](atomic-nodes.resources/node-palette.png)
 
 A paleta de nós fica na [barra de ferramentas Exibição de gráfico](../../../interface/the-graph-view/the-graph-view.md) e fornece acesso fácil aos nós atômicos: basta clicar em um nó ou arrastá-lo no gráfico.
 
 A paleta é alternada usando este botão: ![](atomic-nodes.resources/node-palette-toggle.png)
 
-### <b>Menu de nós</b>
+### O menu do nó
 
 Pressione a *Barra de espaço* ou a *Guia* no Modo de Exibição de Gráfico para exibir uma lista pesquisável de nós e listar todos os nós atômicos por padrão.
 
 O campo de pesquisa permite procurar [todos os outros nós da biblioteca](../../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md), incluindo [seu próprio conteúdo](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) (se adicionado).
 
-### <b>Menu contextual do gráfico</b>
+### O menu contextual do gráfico
 
 Clique com o botão direito do mouse no gráfico e vá para o submenu “Adicionar nó” para acessar uma lista de nós atômicos.
 
-### <b>A Biblioteca</b>
+### A biblioteca
 
 A categoria &#39;Nós atômicos&#39; da [Biblioteca](../../../interface/the-library/the-library.md) hospeda todos os nós atômicos. Eles podem ser arrastados e soltos em um gráfico de Substance.
 
-### <b>Atalhos de teclado</b>
+### Atalhos do teclado
 
 Você pode definir [seus próprios atalhos de teclado](../../../interface/preferences-window/preferences-window.md) para criar instantaneamente qualquer nó em um gráfico, incluindo nós atômicos.

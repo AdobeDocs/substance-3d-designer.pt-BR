@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
 breadcrumb-title: ""
-description: Use o nó Mapa de degradê para mapear valores em tons de cinza para cores usando rampas de degradê para colorização e efeitos.
+description: Use o nó Mapa de gradiente para mapear valores em tons de cinza para cores usando rampas de gradiente para colorir e aplicar efeitos.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Gradient map
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Mapa de gradiente
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -22,7 +23,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: mapa de gradiente](gradient-map.resources/comp_gradient_1.png "Nó atômico: mapa de gradiente"){width="100%"}
+![Nó atômico: mapa de gradiente](../atomic-nodes.resources/comp_gradient.png "Nó atômico: mapa de gradiente"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 
@@ -57,41 +58,41 @@ O nó oferece um editor de degradê avançado e repleto de recursos para mapear 
 
 ## Editor de gradiente
 
-Essa janela oferece controles para editar o gradiente de referência usado pelo nó Mapa de gradientes para mapear valores de tons de cinza para cores.
+Essa janela oferece controles para editar o gradiente de referência usado pelo nó de Mapa de gradiente para mapear valores em tons de cinza para cores.
 
-Ele pode ser aberto a partir das <b>Propriedades</b> do nó Mapa de Degradê das seguintes maneiras:
+Ele pode ser aberto a partir das <b>Propriedades</b> do nó do Mapa de gradiente das seguintes maneiras:
 
 * Clique no LMB no botão <b>Editor de Degradê</b>;
-* Clique duas vezes no LMB em um pino na barra de gradientes. O pino clicado será então selecionado automaticamente no Editor de Degradê para que você possa editar seus valores diretamente.
+* Clique duas vezes em LMB em um fixar na barra de gradientes. O fixar clicado será então selecionado automaticamente no Editor de Gradiente para que você possa editar seus valores diretamente.
 
 ![Editor de gradiente](gradient-map.resources/image2017-2-17-16-13-5.png "Editor de gradiente")
 
-### Edição dos pinos de gradiente
+### Edição dos fixares de gradiente
 
-As cores e suas posições ao longo do gradiente são controladas por pinos colocados ao longo da barra de gradientes.
+As cores e suas posições ao longo do gradiente são controladas por fixares colocados ao longo da barra de gradientes.
 
-Cada pino define uma cor em sua posição ao longo do gradiente.
+Cada fixar define uma cor em sua posição ao longo do gradiente.
 
-As partes do gradiente antes e depois do primeiro e do último pinos são definidas para as cores desses pinos, respectivamente.
+As partes do gradiente antes e depois do primeiro e do último fixares são definidas com as cores dessas fixares, respectivamente.
 
 ![Editor de gradiente - Exibição de gradiente](gradient-map.resources/image2017-2-17-17-27-46.png "Editor de gradiente - Exibição de gradiente")
 
-Os seguintes controles estão disponíveis para editar pinos:
+Os seguintes controles estão disponíveis para editar fixares:
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>Adicionar pino</b>
+<b>Adicionar fixar</b>
 
-Clique no LMB do gradiente ou logo abaixo para adicionar um pino na posição em que você clicou na barra de gradientes.
+Clique no LMB do gradiente ou logo abaixo para adicionar um fixar na posição em que você clicou na barra de gradientes.
 
-O novo pino será definido com a cor do gradiente nessa posição.
+O novo fixar será definido para a cor do gradiente nessa posição.
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de gradiente - Adicionar pino](gradient-map.resources/move-pin.gif "Editor de gradiente - Adicionar pino")
+![Editor de Degradê - Adicionar fixar](gradient-map.resources/move-pin.gif "Editor de Degradê - Adicionar fixar")
 
 </td>
 </tr>
@@ -101,40 +102,40 @@ O novo pino será definido com a cor do gradiente nessa posição.
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>Mover pino</b>
+<b>Mover fixar</b>
 
-Segure o LMB e arraste os pinos selecionados ao longo da barra de gradiente para movê-los.
+Segure o LMB e arraste os fixares selecionados ao longo da barra de gradientes para movê-los.
 
-Você também pode definir a posição de um pino com um valor numérico selecionando-o e usando o parâmetro <b>Posição</b>. A posição é um valor no intervalo [0;1] em que 0 é o início do gradiente e 1 é o seu fim.
+Você também pode definir a posição de um fixar com um valor numérico selecionando-o e usando o parâmetro <b>Posição</b>. A posição é um valor no intervalo [0;1] em que 0 é o início do gradiente e 1 é o seu fim.
 
-![Editor de gradiente - Parâmetro de posição de pino](gradient-map.resources/image2015-8-27-13-56-2.png "Editor de gradiente - Parâmetro de posição de pino")
+![Editor de gradiente - parâmetro de posição de Fixar](gradient-map.resources/image2015-8-27-13-56-2.png "Editor de gradiente - parâmetro de posição de Fixar")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de gradiente - Pino de movimento](gradient-map.resources/movepin2.gif "Editor de gradiente - Pino de movimento")
+![Editor de Degradê - Mover fixar](gradient-map.resources/movepin2.gif "Editor de Degradê - Mover fixar")
 
 </td>
 </tr>
 </table>
 
-Quando vários pinos são selecionados, todos eles podem ser movidos *simultaneamente*. Quando um ou mais pinos alcançam e terminam o gradiente à medida que são movidos, dois comportamentos estão disponíveis dependendo do botão do mouse usado para se mover:
+Quando vários fixares são selecionados, todos eles podem ser movidos *simultaneamente*. Quando um ou mais fixares atingem e terminam o gradiente à medida que são movidos, dois comportamentos estão disponíveis dependendo do botão do mouse usado para se mover:
 
-* <b>LMB:</b> os pinos permanecem no final, o que significa que serão empilhados nesse local à medida que chegarem e suas posições relativas forem alteradas;
-* <b>MMB:</b> pinos fazem loop em volta da outra extremidade do gradiente, o que significa que suas posições relativas permanecem inalteradas.
+* <b>LMB:</b> Fixares permanecem no final, o que significa que serão empilhados nesse local à medida que chegarem e suas posições relativas forem alteradas;
+* <b>MMB:</b> Fixares fazem loop em torno da outra extremidade do gradiente, o que significa que suas posições relativas permanecem inalteradas.
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>Excluir pino</b>
+<b>Excluir fixar</b>
 
-Selecione os pinos e pressione Excluir ou arraste os pinos para fora da barra de gradientes para excluí-los.
+Selecione os fixares e pressione Delete ou arraste os fixares para fora da barra de gradientes para excluí-los.
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de gradiente - Excluir pino](gradient-map.resources/removepin.gif "Editor de gradiente - Excluir pino")
+![Editor de Degradê - Excluir fixar](gradient-map.resources/removepin.gif "Editor de Degradê - Excluir fixar")
 
 </td>
 </tr>
@@ -146,7 +147,7 @@ Selecione os pinos e pressione Excluir ou arraste os pinos para fora da barra de
 
 <b>Inverter posições</b>
 
-Espelha as posições dos pinos selecionados no gradiente.
+Espelha as posições dos fixares selecionados no gradiente.
 
 </td>
 <td style="border: 0;" valign="top">

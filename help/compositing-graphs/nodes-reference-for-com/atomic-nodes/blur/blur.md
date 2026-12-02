@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blur.html"
 breadcrumb-title: ""
-description: Use o nó Desfoque para aplicar efeitos de desfoque em texturas para suavizar detalhes e criar efeitos de foco suave.
+description: Use o nó Desfoque para aplicar efeitos de desfoque ao textura para suavizar detalhes e criar efeitos de foco suave.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Blur
 helpx_experience_level: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Desfoque
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: a22681c0410386966a80a0170c62fae57da6ef74
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '170'
+source-wordcount: '172'
 ht-degree: 6%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 6%
 <tr style="border: 0;">
 <td width="41.60%" style="border: 0;" valign="top">
 
-![Ícone de nó de desfoque](blur.resources/blur-9.png)
+![Nó atômico: Desfoque](../atomic-nodes.resources/comp_blur.png "Nó atômico: Desfoque"){width="200px"}
 
 **Entrada:** Nós Atômicos
 

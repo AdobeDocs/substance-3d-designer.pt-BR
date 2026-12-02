@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Entalhe
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '258'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: Relevo](emboss.resources/comp_emboss_1.png "Nó atômico: Relevo"){width="100%"}
+![Nó atômico: Relevo](../atomic-nodes.resources/comp_emboss.png "Nó atômico: Relevo"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 
@@ -62,7 +63,7 @@ Esse nó não é usado com frequência para projetos do tipo PBR, mas pode servi
 
 |  |  |
 | --- | --- |
-| <b>Entrada</b> *Tons de Cinza/Cor* PRIMÁRIO | Fornece a base, cores não sombreadas. Veja como um tipo de textura difusa ou de basecolor. |
+| <b>Entrada</b> *Tons de Cinza/Cor* PRIMÁRIO | Fornece a base, cores não sombreadas. Vê-lo como um tipo de textura difusa ou de cor base. |
 | <b>Entrada de intensidade</b> *Tons de cinza* | Representa o mapa de altura usado para calcular a iluminação na superfície. Preto é baixo e branco é alto. |
 
 

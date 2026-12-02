@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Nitidez
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '143'
 ht-degree: 4%
@@ -22,7 +23,7 @@ ht-degree: 4%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Ícone do nó de nitidez](sharpen.resources/sharpen-4.png "ícone do nó de nitidez")
+![Nó atômico: Tornar Nítido](../atomic-nodes.resources/comp_sharpen.png "Nó atômico: Tornar Nítido"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 

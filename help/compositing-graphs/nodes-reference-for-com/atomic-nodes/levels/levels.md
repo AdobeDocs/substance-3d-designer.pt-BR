@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Níveis
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '552'
 ht-degree: 3%
@@ -22,7 +23,7 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: Níveis](levels.resources/comp_levels_1.png "Nó atômico: Níveis"){width="100%"}
+![Nó atômico: Níveis](../atomic-nodes.resources/comp_levels.png "Nó atômico: Níveis"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 
@@ -75,8 +76,8 @@ O botão amarelo realçado alterna a interface entre os controles deslizantes (i
 | <b>Nivel em sombras</b> *Precisão decimal/Precisão decimal 4* | Define os níveis de luz baixa da imagem de entrada. Mapeia novamente os valores de Entrada baixos para ficarem totalmente pretos. |
 | <b>Nivel em realce</b> *Precisão decimal/Precisão decimal 4* | Define os níveis de realce da imagem de entrada.  Mapeia novamente os valores de entrada Altos para um branco completo. |
 | <b>Nível em tons médios</b> *Precisão decimal/Precisão decimal 4* | Define os níveis de tons médios da imagem de entrada.  Mapeia novamente os valores de entrada do Meio para se tornarem cinza médio. |
-| <b>Nivelar abaixo</b> *Precisão decimal/Precisão decimal 4* | Define os níveis de luz baixa da imagem de saída.  Agrava os valores de saída de Preto para definir o limite. |
-| <b>Nivelar acima</b> *Flutuante/Flutuante4* | Define os níveis de realce da imagem de saída.  Restringe os valores de branco de saída para definir o limite. |
+| <b>Nivelar abaixo</b> *Precisão decimal/Precisão decimal 4* | Define os níveis de luz baixa da imagem de saída.  Restringe os valores de saída de Preto para definir o limite. |
+| <b>Nível da saída do realce</b> *Precisão decimal/Precisão decimal 4* | Define os níveis de realce da imagem de saída.  Restringe os valores de branco de saída para definir o limite. |
 | <b>Pincel intermediário</b> *Booleano* | Determina se o valor de entrada transformado é fixado a [0, 1] antes do cálculo do nível de saída. |
 
 ## Guia de uso

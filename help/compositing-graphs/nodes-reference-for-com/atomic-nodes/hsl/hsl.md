@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
 breadcrumb-title: ""
-description: Use o nó HSL para ajustar o matiz, a saturação e a luminosidade das texturas para a manipulação e a correção de cores.
+description: Use o nó HSL para ajustar o matiz, a saturação e a luminosidade de texturas para manipulação e correção de cores.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > HSL
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: HSL
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '152'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nó atômico: HSL](hsl.resources/comp_hsl_1.png "Nó atômico: HSL"){width="100%"}
+![Nó atômico: HSL](../atomic-nodes.resources/comp_hsl.png "Nó atômico: HSL"){width="200px"}
 
 <b>Entrada:</b> Nós Atômicos
 
@@ -53,9 +54,9 @@ Se você estiver atrás de outras maneiras de editar os tons de uma imagem, obse
 
 |  |  |
 | --- | --- |
-| <b>Matiz</b> *Flutuante* | Determina a cor da imagem de entrada.   Valores abaixo de 0,5 deslocam a matiz negativamente, valores acima de 0,5 deslocam-na positivamente. |
-| <b>Saturação</b> *Flutuante* | Determina a saturação da cor da imagem de entrada.   Valores abaixo de 0,5 diminuem a Saturação; valores acima de 0,5 aumentam essa saturação. |
-| <b>Luminosidade</b> *Flutuante* | Determina a luminosidade dos valores da imagem de entrada abaixo de 0,5 para diminuir a Luminosidade. Valores acima de 0,5 para aumentá-la. |
+| <b>Matiz</b> *Precisão decimal* | Determina a cor da imagem de entrada.   Valores abaixo de 0,5 deslocam a matiz negativamente, valores acima de 0,5 deslocam-na positivamente. |
+| <b>Saturação</b> *Precisão decimal* | Determina a saturação da cor da imagem de entrada.   Valores abaixo de 0,5 diminuem a Saturação; valores acima de 0,5 aumentam essa saturação. |
+| <b>Luminosidade</b> *Precisão decimal* | Determina a luminosidade dos Valores da imagem de entrada abaixo de 0,5 para diminuir a Luminosidade. Valores acima de 0,5 para aumentá-la. |
 
 ## Conectores de entrada
 
