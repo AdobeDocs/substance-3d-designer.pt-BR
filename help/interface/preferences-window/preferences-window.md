@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: Acesse a janela Preferências no Substance 3D Designer para personalizar as configurações e o comportamento do aplicativo.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Preferências
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '1987'
 ht-degree: 1%
 ---
 
@@ -47,19 +47,19 @@ Recomendamos a revisão de todas essas configurações para obter uma visão mel
 
 |  |  |
 | --- | --- |
-| **Escolha o idioma do aplicativo** *Padrão: Sistema* | Esta configuração define o idioma usado na interface do aplicativo. A opção &#39;*Sistema*&#39; detecta automaticamente o idioma das configurações de idioma do sistema. Os idiomas disponíveis estão listados em nossos [Requisitos de sistema](../../getting-started/system-requirements/system-requirements.md).  **Observação:** a alteração desta configuração somente terá efeito após a reinicialização do aplicativo. |
+| **Escolha o idioma do aplicativo** *Padrão: Sistema* | Esta configuração define o idioma usado na interface do aplicativo. A opção &#39;*Sistema*&#39; detecta automaticamente o idioma das configurações de idioma do sistema. Os idiomas disponíveis estão listados em nossos [Requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md).  **Observação:** a alteração desta configuração somente terá efeito após a reinicialização do aplicativo. |
 
 ### Exibições
 
 |  |  |
 | --- | --- |
-| <b>Inverter exibições de zoom</b>  *Padrão: Desmarcado* | Se marcado, os controles de zoom serão invertidos nos [gráficos de Visualização 2D](../../interface/2d-view/2d-view.md), [Visualização 3D](../../interface/3d-view/3d-view.md) e [imagens](../../interface/the-graph-view/the-graph-view.md). |
+| <b>Inverter exibições de zoom</b><br>Padrão: desmarcada | Se marcado, os controles de zoom serão invertidos nos [gráficos de Visualização 2D](../../interface/2d-view/2d-view.md), [Visualização 3D](../../interface/3d-view/3d-view.md) e [imagens](../../interface/the-graph-view/the-graph-view.md). |
 
 ### Caminhos
 
 |  |  |
 | --- | --- |
-| <b>Caminho de salvamento/exportação</b>  *Padrão: último caminho* | Determina se o caminho de salvamento/exportação sugerido é o último caminho selecionado ou o caminho do [pacote SBS](../../getting-started/overview/overview.md). O último caminho selecionado é salvo entre as sessões. |
+| <b>Caminho de salvamento/exportação</b>  *Padrão: último caminho* | Determina se o caminho de salvamento/exportação sugerido é o último caminho selecionado ou o caminho do [pacote SBS](../../before-you-start/overview/overview.md). O último caminho selecionado é salvo entre as sessões. |
 | <b>Pasta temporária</b>  *Padrão: caminho que depende do sistema operacional* | Quando os dados da imagem de um gráfico excedem o pool de memória alocado (veja abaixo <b>Memória > Cache de Imagem</b>), os dados de estouro são gravados no disco. Essa configuração permite definir o local no qual os dados excedentes do cache de imagem são gravados.   Esta localização também é usada para armazenar uma cópia do pacote SBS atualmente aberto com as modificações mais recentes desde a última gravação manual. |
 
 ### Memória
@@ -73,10 +73,10 @@ Você pode definir o tamanho máximo de cache alocado para miniaturas e imagens 
 
 |  |  |
 | --- | --- |
-| <b>Orçamento de memória</b>  *Padrão: Automático* | Essa alocação é calculada automaticamente para aproximadamente 75% do total do pool de memória do sistema. Para definir esse valor manualmente, selecione a opção &#39;*Personalizado*&#39; e defina um valor no campo de entrada adjacente. |
+| <b>Orçamento de memória</b><br>Padrão: automático | Essa alocação é calculada automaticamente para aproximadamente 75% do total do pool de memória do sistema. Para definir esse valor manualmente, selecione a opção &#39;*Personalizado*&#39; e defina um valor no campo de entrada adjacente. |
 
 Observe que a gravação no disco é *ordens de magnitude mais lenta* do que a gravação na memória do sistema. Portanto, o tempo de renderização do gráfico *aumentará exponencialmente*, pois os dados excedentes precisam ser gravados na Pasta Temporária.\
-Para evitar que isso aconteça, recomendamos dar uma olhada nas sugestões para diminuir o impacto de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
+Para evitar que isso aconteça, recomendamos dar uma olhada nas sugestões para diminuir o impacto de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
 
 #### Agendador de tarefas
 
@@ -85,7 +85,7 @@ Esta configuração permite definir o pool de memória alocado para *todos os tr
 
 |  |  |
 | --- | --- |
-| <b>Orçamento de memória</b>  *Padrão: Automático* | Essa alocação é calculada automaticamente para aproximadamente 10% do total do pool de memória do sistema. Para definir esse valor manualmente, selecione a opção &#39;*Personalizado*&#39; e defina um valor no campo de entrada adjacente. |
+| <b>Orçamento de memória</b><br>Padrão: automático | Essa alocação é calculada automaticamente para aproximadamente 10% do total do pool de memória do sistema. Para definir esse valor manualmente, selecione a opção &#39;*Personalizado*&#39; e defina um valor no campo de entrada adjacente. |
 
 ### Interface
 
@@ -109,7 +109,7 @@ Observe também que os salvamentos automáticos devem ser abertos *depois de mov
 
 |  |  |
 | --- | --- |
-| <b>Sempre salvar o arquivo .sbs ao publicar em .sbsar ou enviar para outro aplicativo</b>  *Padrão: Verdadeiro* | Controla o salvamento automático do pacote SBS ao [publicá-lo](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) ou enviá-lo para outro aplicativo. |
+| <b>Sempre salvar o arquivo .sbs ao publicar em .sbsar ou enviar para outro aplicativo</b><br>Padrão: True | Controla o salvamento automático do pacote SBS ao [publicá-lo](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) ou enviá-lo para outro aplicativo. |
 
 ### Preparador
 
@@ -125,7 +125,7 @@ Observe também que os salvamentos automáticos devem ser abertos *depois de mov
 
 >[!NOTE]
 >
-> Recomendamos dar uma olhada nas sugestões para diminuir a área de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
+> Recomendamos dar uma olhada nas sugestões para diminuir a área de memória de um gráfico na seção [Diretrizes de Otimização de Desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) da documentação.
 
 ## Projetos
 
@@ -137,32 +137,33 @@ Consulte a página [Configurações de projetos](../../interface/preferences-win
 
 |  |  |
 | --- | --- |
-| <b>A tecla Tab mostra o menu do nó</b>  *Padrão: Verificado* | Se marcada, a tecla &#39;Tab&#39; abrirá o <b>menu Nó</b>, replicando a funcionalidade da tecla &#39;Espaço&#39;. |
-| <b>Habilite a criação de nós arrastando conectores com clique</b>  *Padrão: Verificado* | Se marcada, quando você clica em qualquer conector, arraste o cursor e solte o link criado no espaço vazio do gráfico para exibir o <b>menu Nó</b>.   O menu também será *filtrado* de acordo com o tipo do conector no qual você clicou. Isso significa que somente os nós compatíveis com o conector clicado serão exibidos. |
-| <b>Exibir saídas na exibição 3D ao abrir um gráfico</b>  *Padrão: Verificado* | Se marcada, todas as saídas do gráfico serão aplicadas automaticamente no [Visualização 3D](../../interface/3d-view/3d-view.md) quando esse gráfico for aberto.   Isso também tem o efeito de renderizar todos os nós que fazem parte de um fluxo que leva a um nó [Saída](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>A tecla Tab mostra o menu do nó</b><br>Padrão: marcado | Se marcada, a tecla &#39;Tab&#39; abrirá o <b>menu Nó</b>, replicando a funcionalidade da tecla &#39;Espaço&#39;. |
+| <b>Habilite a criação de nós arrastando conectores com clique</b><br>Padrão: marcado | Se marcada, quando você clica em qualquer conector, arraste o cursor e solte o link criado no espaço vazio do gráfico para exibir o <b>menu Nó</b>.   O menu também será *filtrado* de acordo com o tipo do conector no qual você clicou. Isso significa que somente os nós compatíveis com o conector clicado serão exibidos. |
+| <b>Exibir saídas em exibição 3D ao abrir um gráfico</b><br>Padrão: marcado | Se marcada, todas as saídas do gráfico serão aplicadas automaticamente no [Visualização 3D](../../interface/3d-view/3d-view.md) quando esse gráfico for aberto.   Isso também tem o efeito de renderizar todos os nós que fazem parte de um fluxo que leva a um nó [Saída](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Usar cores aleatórias ao criar novos quadros</b><br>Padrão: marcado | Se marcada, cada novo quadro em qualquer gráfico usará um matiz aleatório. Se essa opção estiver desmarcada, um matiz azul padrão será usado. |
 
 ### Gráfico de composição do Substance
 
 |  |  |
 | --- | --- |
-| <b>Calcular automaticamente todas as miniaturas de nós ao abrir um gráfico</b>  *Padrão: Verificado* | Se esta opção estiver marcada, todas as miniaturas de nós serão renderizadas automaticamente ao carregar o gráfico. |
-| <b>Exibir saída no Visualização 2D ao abrir um gráfico</b>  *Padrão: Verificado* | Se marcada, a primeira saída de gráfico será exibida automaticamente no [Visualização 2D](../../interface/2d-view/2d-view.md) quando esse gráfico for aberto. Isso também tem o efeito de renderizar todos os nós que fazem parte de um fluxo que leva a esse nó [Saída](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
-| <b>Exibir automaticamente o nó de composição recém-criado</b>  *Padrão: Verificado* | Se marcado, o [Visualização 2D](../../interface/2d-view/2d-view.md) será atualizado automaticamente para exibir a saída de um nó recém-criado. |
-| <b>Inserir automaticamente nó de conversão de cor/escala de cinza</b>  *Padrão: Desmarcado* | Se marcada, resolva automaticamente as inconsistências de tipos de conexão de Cor/Tons de Cinza, *colocando nós específicos* para executar a conversão apropriada.   Quando uma saída *Tons de Cinza* (conector cinza) é conectada a uma entrada *Cor* (conector amarelo), um nó [Mapa de gradiente](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) é colocado automaticamente entre os dois conectores.   Quando uma saída *Colorida* (conector amarelo) é conectada a uma entrada *Tons de Cinza* (conector cinza), um nó [Conversão em escala cinza](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) é colocado automaticamente entre os dois conectores. |
-| <b>Habilitar edição de gráfico no contexto</b>  *Padrão: Desmarcado* | Por padrão, ao abrir um gráfico referenciado por um [nó de instância](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) com um clique com o botão direito do mouse no nó e selecionando <b>Abrir Referência</b>, esse gráfico é carregado e editado *isoladamente*.   Se marcada, você pode editar gráficos referenciados por instâncias *usando as informações passadas na instância* pelo gráfico atual. Para fazer isso, clique com o botão direito do mouse em um nó de instância e selecione <b>Abrir Referência no Contexto</b> ou use o pressionamento de tecla Ctrl+E.   Isso significa que um gráfico com instância pode ser editado no contexto do gráfico no qual a instância é inserida. Isso é muito útil para visualizar os efeitos das edições no gráfico em que você estava trabalhando. Veja o exemplo abaixo.  **Observação:** as guias <b>Visualização</b> e <b>Predefinições</b> estão *desabilitadas* nas [propriedades de gráfico](../../compositing-graphs/graph-parameters/graph-parameters.md) ao usar a edição em contexto. |
+| <b>Calcular automaticamente todas as miniaturas de nós ao abrir um gráfico</b><br>Padrão: marcado | Se esta opção estiver marcada, todas as miniaturas de nós serão renderizadas automaticamente ao carregar o gráfico. |
+| <b>Exibir saída no Visualização 2D ao abrir um gráfico</b><br>Padrão: marcado | Se marcada, a primeira saída de gráfico será exibida automaticamente no [Visualização 2D](../../interface/2d-view/2d-view.md) quando esse gráfico for aberto. Isso também tem o efeito de renderizar todos os nós que fazem parte de um fluxo que leva a esse nó [Saída](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Exibir automaticamente o nó de composição recém-criado</b><br>Padrão: marcado | Se marcado, o [Visualização 2D](../../interface/2d-view/2d-view.md) será atualizado automaticamente para exibir a saída de um nó recém-criado. |
+| <b>Inserir automaticamente nó de conversão de cor/escala de cinza</b><br>Padrão: desmarcado | Se marcada, resolva automaticamente as inconsistências de tipos de conexão de Cor/Tons de Cinza, *colocando nós específicos* para executar a conversão apropriada.   Quando uma saída *Tons de Cinza* (conector cinza) é conectada a uma entrada *Cor* (conector amarelo), um nó [Mapa de gradiente](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) é colocado automaticamente entre os dois conectores.   Quando uma saída *Colorida* (conector amarelo) é conectada a uma entrada *Tons de Cinza* (conector cinza), um nó [Conversão em escala cinza](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) é colocado automaticamente entre os dois conectores. |
+| <b>Habilitar edição de gráfico no contexto</b><br>Padrão: desmarcado | Por padrão, ao abrir um gráfico referenciado por um [nó de instância](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) com um clique com o botão direito do mouse no nó e selecionando <b>Abrir Referência</b>, esse gráfico é carregado e editado *isoladamente*.   Se marcada, você pode editar gráficos referenciados por instâncias *usando as informações passadas na instância* pelo gráfico atual. Para fazer isso, clique com o botão direito do mouse em um nó de instância e selecione <b>Abrir Referência no Contexto</b> ou use o pressionamento de tecla Ctrl+E.   Isso significa que um gráfico com instância pode ser editado no contexto do gráfico no qual a instância é inserida. Isso é muito útil para visualizar os efeitos das edições no gráfico em que você estava trabalhando. Veja o exemplo abaixo.  **Observação:** as guias <b>Visualização</b> e <b>Predefinições</b> estão *desabilitadas* nas [propriedades de gráfico](../../compositing-graphs/graph-parameters/graph-parameters.md) ao usar a edição em contexto. |
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Edição do contexto interno desabilitada](preferences-window.resources/substance3ddesigner_incontext_no.gif "Edição do contexto interno desabilitada")
+![Edição do contexto interno desabilitada](preferences-window.resources/in-context-editing-disabled.gif "Edição do contexto interno desabilitada")
 
 *Abrir Referência*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Edição do contexto interno habilitada](preferences-window.resources/substance3ddesigner_incontext_yes.gif "Edição do contexto interno habilitada")
+![Edição do contexto interno habilitada](preferences-window.resources/in-context-editing-enabled.gif "Edição do contexto interno habilitada")
 
 *Abrir Referência No Contexto*
 
@@ -176,8 +177,8 @@ Consulte a página [Configurações de projetos](../../interface/preferences-win
 
 |  |  |
 | --- | --- |
-| <b>Ambiente oculto por padrão</b>  *Padrão: Verificado* | Determina a configuração de visibilidade padrão do [Ambiente](../../interface/3d-view/3d-view.md). Quando oculto, o plano de fundo da Visualização 3D é substituído por uma *cor sólida*. |
-| <b>Dimensionamento do visor</b>  *Padrão: Automático* | Controla o dimensionamento da resolução de renderização do Visualização 3D quando o sistema usa o dimensionamento de exibição.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automático</i>: a resolução de renderização é baseada na resolução de exibição <i>dimensionada</i></li> <li data-preserve-html="true"><i>Nenhum</i>: a resolução de renderização é baseada na resolução de exibição <i>nativa</i></li> </ul> |
+| <b>Ambiente oculto por padrão</b><br>Padrão: marcado | Determina a configuração de visibilidade padrão do [Ambiente](../../interface/3d-view/3d-view.md). Quando oculto, o plano de fundo da Visualização 3D é substituído por uma *cor sólida*. |
+| <b>Escala do visor</b><br>Padrão: Automático | Controla o dimensionamento da resolução de renderização do Visualização 3D quando o sistema usa o dimensionamento de exibição.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automático</i>: a resolução de renderização é baseada na resolução de exibição <i>dimensionada</i></li> <li data-preserve-html="true"><i>Nenhum</i>: a resolução de renderização é baseada na resolução de exibição <i>nativa</i></li> </ul> |
 
 ### OpenGL
 
@@ -189,7 +190,7 @@ Consulte a página [Configurações de projetos](../../interface/preferences-win
 
 |  |  |
 | --- | --- |
-| <b>Rastreamento de raios do GPU</b>  *Padrão: Verificado* | Se marcado, o Rastreamento de raios será executado na GPU para [baker compatíveis](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing).   As seguintes infraestruturas de Rastreamento de raios do GPU serão o padrão, dependendo da arquitetura da GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e mais recentes</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Observação:** mais informações sobre baker alimentados por GPU estão disponíveis na seção [Rastreamento de raios do GPU](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing) da documentação do [Substance Bakers](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/home).  **Dica:** você pode usar os *argumentos de linha de comando* a seguir ao iniciar o aplicativo para *forçar* o uso de uma infraestrutura de Rastreamento de raios do GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forçar o uso do Optix na Turing da Nvidia ou GPUs mais novas</li> <li data-preserve-html="true"><code>—force-dxr</code> : forçar o uso do DXR nas GPUs Nvidia Pascal</li> </ul> |
+| <b>Rastreamento de raios do GPU</b><br>Padrão: marcado | Se marcado, o Rastreamento de raios será executado na GPU para [baker compatíveis](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing).   As seguintes infraestruturas de Rastreamento de raios do GPU serão o padrão, dependendo da arquitetura da GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e mais recentes</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Observação:** mais informações sobre baker alimentados por GPU estão disponíveis na seção [Rastreamento de raios do GPU](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) da documentação do [Substance Bakers](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home).  **Dica:** você pode usar os *argumentos de linha de comando* a seguir ao iniciar o aplicativo para *forçar* o uso de uma infraestrutura de Rastreamento de raios do GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forçar o uso do Optix na Turing da Nvidia ou GPUs mais novas</li> <li data-preserve-html="true"><code>—force-dxr</code> : forçar o uso do DXR nas GPUs Nvidia Pascal</li> </ul> |
 
 ## Biblioteca
 
