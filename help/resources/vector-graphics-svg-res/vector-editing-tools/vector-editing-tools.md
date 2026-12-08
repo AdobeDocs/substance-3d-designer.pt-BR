@@ -172,7 +172,7 @@ Para desenhar uma primitiva, Mantenha o LMB em qualquer lugar na tela em qualque
 
 ![Ferramenta Caneta](vector-editing-tools.resources/2dview-vectorediting-pen.png "Ferramenta Caneta"){zoomable="yes"}
 
-![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) A ferramenta **Caneta** (P) permite desenhar uma nova forma personalizada, usando a cor de *preenchimento* atual. Há dois modos disponíveis: **Caminho** e ****.
+![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) A ferramenta **Caneta** (P) permite desenhar uma nova forma personalizada, usando a cor de *preenchimento* atual. Há dois modos disponíveis: **Caminho** e **&#x200B;**.
 
 **CAMINHO**
 
@@ -188,7 +188,7 @@ A forma é desenhada um vértice por vez. Os seguintes controles estão disponí
 | **Fechar forma no próximo vértice** | Pressione Ctrl |
 | **Fechar forma no vértice atual** | Pressione Enter ou clique no LMB no *primeiro vértice* da forma atual |
 
-****
+**&#x200B;**
 
 Permite desenhar formas diretamente arrastando a caneta pela tela enquanto segura o LMB.
 

@@ -33,7 +33,7 @@ A janela de fça bake pode ser acessada pelo arquivo de malha na janela do [Expl
 </td>
 <td width="30.00%" style="border: 0;" valign="top">
 
-![ opção&#39;Informações do modo de Faço bake&#39; no menu contextual do recurso de cena 3D](bakers.resources/sd-mesh-right-click.png " opção&#39;Informações do modo de Faço bake&#39; no menu contextual do recurso de cena 3D")
+![&#x200B; opção&#39;Informações do modo de Faço bake&#39; no menu contextual do recurso de cena 3D](bakers.resources/sd-mesh-right-click.png " opção&#39;Informações do modo de Faço bake&#39; no menu contextual do recurso de cena 3D")
 
 </td>
 </tr>

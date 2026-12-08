@@ -46,7 +46,7 @@ Um inteiro possui um único componente. É útil como um índice para fazer sele
 
 >[!IMPORTANT]
 >
-> **Não há suporte para *inteiros negativos**em funções de parâmetro*. Consulte [esta página](../../../../technical-issues/parameters-not-working/parameters-not-working-as-expected.md) na seção “Problemas técnicos” para obter uma solução alternativa.
+> **Não há suporte para *inteiros negativos**&#x200B;em funções de parâmetro*. Consulte [esta página](../../../../technical-issues/parameters-not-working/parameters-not-working-as-expected.md) na seção “Problemas técnicos” para obter uma solução alternativa.
 
 </td>
 </tr>
