@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Importação de arquivos do Photoshop
 description: Designer > Recursos > Importação de arquivos do Photoshop
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Ícone de arquivo do Adobe Illustrator">
+![Ícone de arquivo do Photoshop](psd-resource.resources/psd-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 O Designer oferece suporte à extração de tela e camadas de arquivos Adobe Photoshop (`.psd`) em [recursos de bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-[As camadas](https://helpx.adobe.com/br/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) são o componente individual de uma ilustração em um arquivo do Photoshop. Cada camada é extraída em um recurso de bitmap separado.
+[As camadas](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) são o componente individual de uma ilustração em um arquivo do Photoshop. Cada camada é extraída em um recurso de bitmap separado.
 
 </td>
 </tr>
