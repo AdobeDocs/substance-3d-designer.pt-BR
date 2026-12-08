@@ -1,6 +1,6 @@
 ---
 helpx_url: ""
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba mais sobre o status de fim de vida útil do recurso de gráfico MDL e do renderizador Iray e encontre soluções alternativas.
 helpx_creative_field: ""
 helpx_description: ""
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: O gráfico MDL e os recursos do renderizador Iray estão ausentes
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 0b8b2d2c05587d7fe84a71bb54244a492540d6dc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '150'
+source-wordcount: '151'
 ht-degree: 0%
-
 ---
-
 
 # O gráfico MDL e os recursos do renderizador Iray estão ausentes
 
@@ -24,7 +22,7 @@ ht-degree: 0%
 
 Os gráficos MDL e o renderizador Iray foram <b>removidos</b> na versão <b>16.0.0</b> do Substance 3D Designer.
 
-Para renderizações 3D fotorrealistas, você pode usar nosso renderizador GPU Pathtracer. Este renderizador foi desenvolvido internamente e será implantado progressivamente nos aplicativos da Substance 3D.
+Para renderizações 3D fotorrealistas, você pode usar nosso renderizador GPU path tracer. Este renderizador foi desenvolvido internamente e será implantado progressivamente nos aplicativos da Substance 3D.
 
 Em relação ao suporte MDL, ele está sendo removido como parte do Substance 3D, avançando com o [MaterialX](https://materialx.org/) como sua linguagem de sombreamento de escolha para definições de material intercambiáveis e amplamente suportadas.
 

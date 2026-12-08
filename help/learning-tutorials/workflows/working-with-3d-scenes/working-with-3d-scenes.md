@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/working-with-3d-scenes.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes.html"
 breadcrumb-title: ""
 description: Saiba como importar, editar e trabalhar com cenas 3D no Substance 3D Designer para visualizar e testar seus materiais.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Trabalhar com cenas 3D
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '864'
 ht-degree: 0%
@@ -21,7 +20,7 @@ ht-degree: 0%
 
 ![Trabalho com cenas 3D](working-with-3d-scenes.resources/workingWith3DScenes.png "Trabalho com cenas 3D"){zoomable="yes"}
 
-O Designer permite carregar [cenas 3D](../../essentials/glossary/glossary.md#0-9) para trabalhar em materiais no contexto. Você pode encontrar uma lista de formatos de arquivo compatíveis com cenas 3D [aqui](https://experienceleague.adobe.com/pt-br/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
+O Designer permite carregar [cenas 3D](../../essentials/glossary/glossary.md#0-9) para trabalhar em materiais no contexto. Você pode encontrar uma lista de formatos de arquivo compatíveis com cenas 3D [aqui](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
 
 O trabalho em contexto envolve [substituir](overriding-scene-materials/overriding-scene-materials.md) um dos [materiais](../../essentials/glossary/glossary.md#m) da cena para substituí-lo por um material criado no Designer.\
 Você pode começar do zero usando qualquer um dos modelos de gráfico de Substance disponíveis no Designer ou [extrair valores e texturas](extracting-materials/extracting-materials.md) do material da cena 3D como ponto de partida.

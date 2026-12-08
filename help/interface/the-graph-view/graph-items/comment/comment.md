@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/the-graph-view/graph-items/comment.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/graph-items/comment.html"
+breadcrumb-title: ""
 description: Adicione comentários aos gráficos do Substance 3D Designer para documentar seu fluxo de trabalho e explicar as conexões de nós.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items > Comment
@@ -8,26 +8,24 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Comentário
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4b938349fed501f5f6b3e3a70a1006519749e4e1
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: a1a8bdb1edb8783023191adc10e4351c7e510782
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '351'
 ht-degree: 1%
-
 ---
-
 
 # Comentário
 
 <table>
 <tr style="border: 0;">
-<td width="25.00%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Ícone de comentário](comment.resources/graphatomic-comment_1.png "Ícone de comentário")
+![Item de gráfico: Comentário](../graph-items.resources/graphatomic_comment.png "Item de gráfico: Comentário"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 Um comentário é simplesmente um pedaço de texto flutuante que pode ser colocado em qualquer lugar de um gráfico.
 
@@ -47,30 +45,35 @@ O tipo padrão de comentário é colocado independentemente dos nós no gráfico
 
 Ela pode ser criada das seguintes maneiras:
 
-+++Menu Nó
-Pressione a <b>Barra de espaço</b> no modo de exibição Gráfico para abrir o <b>menu Nó</b> e selecione o item &#39;Comentário&#39; na lista.
++++ Menu Nó
 
-Digite “comment” no campo de pesquisa para mostrar o item e encontrá-lo mais rapidamente.
+Pressione a **Barra de espaço** no modo de exibição Gráfico para abrir o **menu Nó** e selecione o item &#39;Comentário&#39; na lista.
+
+Digite `comment` no campo de pesquisa para exibir o item e localizá-lo mais rapidamente.
 
 +++
 
-+++Atalho
++++ Atalho
+
 Se um atalho de teclado estiver mapeado para o item &#39;Comentário&#39; nas [Preferências](../../../../interface/preferences-window/preferences-window.md), pressione esse atalho quando o Modo de Exibição de Gráfico tiver foco.
 
 +++
 
-+++Menu contextual
-Na Exibição de Gráfico, pressione <b>RMB</b> em qualquer objeto ou em um espaço vazio e selecione a opção <b>Adicionar Comentário</b>.
++++ Menu contextual
+
+Na Exibição de Gráfico, pressione **RMB** em qualquer objeto ou em um espaço vazio e selecione a opção **Adicionar Comentário**.
 
 +++
 
-+++Barra de ferramentas Gráfico
-Na barra de ferramentas Exibição de Gráfico, clique no botão &#39;Comentário&#39; na <b>Paleta de nós</b>.
++++ Barra de ferramentas Gráfico
+
+Na barra de ferramentas Exibição de Gráfico, clique no botão &#39;Comentário&#39; na **Paleta de nós**.
 
 +++
 
-+++Biblioteca
-Na Biblioteca, selecione a categoria <b>Itens de gráfico</b> e arraste e solte o item &#39;Comentário&#39; no Modo de Exibição de Gráfico.
++++ Biblioteca
+
+Na Biblioteca, selecione a categoria **Itens de gráfico** e arraste e solte o item &#39;Comentário&#39; no Modo de Exibição de Gráfico.
 
 +++
 
@@ -82,16 +85,18 @@ Na Biblioteca, selecione a categoria <b>Itens de gráfico</b> e arraste e solte 
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 Um comentário com parentesco é um comentário *anexado a um nó específico* no gráfico para que, quando o nó for movido, o comentário siga e, quando o nó for excluído, o comentário seja excluído junto com ele.
 
-Os comentários criados quando um nó *único* está selecionado no momento ou por meio do menu contextual de um único nó têm como pai esse nó.
+Comentários criados quando um nó *único* está selecionado no momento ou por meio do menu contextual de um único nó são pai desse nó.
+
+Passar o mouse sobre um comentário com parentesco realçará o nó ao qual ele está anexado.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
-![Comentários: comentários com parentesco](comment.resources/graph-comment_parented.gif "Comentários: comentários com parentesco")
+![Comentários: comentários com parentesco](comment.resources/graph-comment_parented.gif "Comentários: comentários com parentesco"){zoomable="yes"}
 
 </td>
 </tr>
@@ -105,4 +110,4 @@ O texto pode ser formatado usando tags HTML. Essa formatação é alternada usan
 >
 > Saiba mais sobre este recurso na seção <b>Descrição</b> da documentação de [Quadros](../../../../interface/the-graph-view/graph-items/frame/frame.md).
 
-![Comentários: marcação HTML](comment.resources/graph-comment_html-markup.gif "Comentários: marcação HTML")
+![Comentários: marcação HTML](comment.resources/graph-comment_html-markup.gif "Comentários: marcação HTML"){zoomable="yes" align="center"}

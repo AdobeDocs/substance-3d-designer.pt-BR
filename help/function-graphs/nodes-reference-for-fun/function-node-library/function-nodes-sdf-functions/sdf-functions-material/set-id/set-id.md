@@ -1,24 +1,24 @@
 ---
 title: Definir ID de material
 description: Defina a ID de material de uma cena SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '88'
-ht-degree: 2%
+source-wordcount: '90'
+ht-degree: 4%
 ---
 
 # Definir ID de material
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Definir ícone de ID de material](set-id.png "Definir ID de material")
 
-<b>Em:</b> Função 3D > Material
+**Em:** Função 3D > Material
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrição
 
@@ -32,14 +32,14 @@ Este valor pode ser recuperado para todas as formas SDF espalhadas na saída *Sp
 
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|                          |                        |
+| Nome | Descrição |
 |--------------------------|------------------------|
-| <b>Cena SDF</b> *Precisão decimal* | A cena do SDF de entrada. |
-| <b>ID</b> *Inteiro* | A ID de inteiro a ser definida. |
+| **Cena SDF** *Precisão decimal* | A cena do SDF de entrada. |
+| **ID** *Inteiro* | A ID de inteiro a ser definida. |
 
 
 

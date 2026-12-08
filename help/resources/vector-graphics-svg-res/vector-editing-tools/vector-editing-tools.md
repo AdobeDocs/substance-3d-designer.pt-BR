@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/resources/vector-graphics-svg-resource/vector-editing-tools.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/vector-graphics-svg-resource/vector-editing-tools.html"
+breadcrumb-title: ""
 description: Use ferramentas de edição vetorial para criar e modificar gráficos de SVG no Substance 3D Designer para texturas processuais.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Vector graphics (SVG) resource > Vector editing tools
@@ -8,19 +8,18 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Ferramentas de edição de vetor
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f0ba7fcd041b7c683b77de11d923d71bec338d08
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '1850'
-ht-degree: 0%
-
+source-wordcount: '1866'
+ht-degree: 1%
 ---
-
 
 # Ferramentas de edição de vetor
 
 Esta página descreve as ferramentas de edição disponíveis no painel [Visualização 2D](https://docs.substance3d.com/display/SDDOC/2D+view) para gráficos vetoriais compatíveis.
+
 
 ## Visão geral
 
@@ -37,23 +36,22 @@ As edições podem ser *desfeitas individualmente*, e todos os outros recursos d
 </td>
 <td style="border: 0;" valign="top">
 
-![](vector-editing-tools.resources/2dview-vectorediting-main.png){width="512px"}
+![](vector-editing-tools.resources/2dview-vectorediting-main.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
->[!TIP]
->
-> **Somente Windows**
-> 
-> Os usuários do tablet devem aplicar as configurações descritas na página a seguir para obter a experiência mais confiável no Designer: [Configurando Canetas e Tablets](https://docs.substance3d.com/display/SPDOC/Configuring+Pens+and+Tablets)
-
 >[!IMPORTANT]
 >
-> Você pode tinta *somente* em *recursos de gráficos vetoriais[&#128279;](../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) de 8 bits* que sejam [novos ou importados](https://docs.substance3d.com/display/SDDOC/Importing%2C+Linking+and+New+Resources).
+> Você só pode editar [recursos de gráficos vetoriais](../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) que são [novos ou importados](https://docs.substance3d.com/display/SDDOC/Importing%2C+Linking+and+New+Resources).
 
-![Caixa de diálogo Novo recurso de SVG](vector-editing-tools.resources/2dview-new-vector-image.png "Nova caixa de diálogo de recurso de SVG"){width="512px"}
+>[!TIP]
+>
+> Os usuários com acesso ao **Adobe Illustrator** podem criar gráficos vetoriais no Illustrator e, em seguida, importar os arquivos do Illustrator (`.ai`) para o Designer para usar as pranchetas do arquivo diretamente em gráficos como bitmaps rasterizados.
+>
+> Saiba mais na página dedicada: [Importando arquivos do Illustrator](../../ai-artboard-resource/ai-artboard-resource.md)
+
 
 ## Ativação das ferramentas de edição de vetores
 
@@ -86,16 +84,16 @@ Para obter a melhor compatibilidade e confiabilidade no Designer e em suas ferra
 
 Os usuários do **Adobe Illustrator** podem consultar a imagem anexada para obter as *configurações de exportação recomendadas para o SVG.*
 
-+++Opções de exportação para Adobe Illustrator
-![Opções de exportação do Illustrator para o SVG](vector-editing-tools.resources/demo-svg.png "Opções de exportação do Illustrator para o SVG")
++++ Opções de exportação para Adobe Illustrator
 
-
+![Opções de exportação do Illustrator para o SVG](vector-editing-tools.resources/demo-svg.png "Opções de exportação do Illustrator para o SVG"){width="80%" align="center" zoomable="true"}
 
 +++
 
 >[!NOTE]
 >
 > Para saber mais sobre limitações de SVG, exportando de outros softwares e propriedades de SVG no Designer, consulte a seção [Recurso de gráficos vetoriais (SVG)](../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
+
 
 ## Ferramentas
 
@@ -108,8 +106,9 @@ Duas barras de ferramentas são exibidas quando as ferramentas de edição de ve
 
 Os atalhos de teclado permitem acessar as ferramentas rapidamente e são marcados abaixo entre parênteses após o nome da ferramenta/função:
 
-+++Seleção de cor
-A ![](vector-editing-tools.resources/2dview-paintingtools-icon-colors-primary.png)![](vector-editing-tools.resources/2dview-paintingtools-icon-colors-secondary.png) **seleção de cores** *miniaturas* permite definir uma cor de *preenchimento* e de *contorno* para formas vetoriais. Você pode abrir o **Editor de cores** para cada uma dessas cores das seguintes maneiras:
++++ Seleção de cor
+
+![](vector-editing-tools.resources/2dview-paintingtools-icon-colors-primary.png)![](vector-editing-tools.resources/2dview-paintingtools-icon-colors-secondary.png) A **seleção de cores** *miniaturas* permite definir uma cor de *preenchimento* e de *contorno* para formas vetoriais. Você pode abrir o **Editor de cores** para cada uma dessas cores das seguintes maneiras:
 
 * **Cor de preenchimento:** clique na miniatura de cores de *preenchimento* (parte superior) ou clique duas vezes em LMB na tela
 
@@ -121,160 +120,145 @@ Se a cor atual do *contorno* for *preta* - isto é, luminância 0 ou RGB (0, 0, 
 
 +++
 
-+++Transformação
-![Ferramenta de transformação](vector-editing-tools.resources/2dview-vectorediting-transformation.png "Ferramenta de transformação"){width="512px"}
++++ Transformação
 
+![Ferramenta de transformação](vector-editing-tools.resources/2dview-vectorediting-transformation.png "Ferramenta de transformação"){zoomable="yes"}
 
+![](vector-editing-tools.resources/2dview-vectorediting-icon-transformation.png) A ferramenta **Transformação** (V) pode selecionar formas, que são incluídas em um gizmo de transformação.\
+Este gizmo permite executar as seguintes ações:
 
-A ferramenta ![](vector-editing-tools.resources/2dview-vectorediting-icon-transformation.png) <b>Transformação</b> (<b>V</b>) pode selecionar formas, que são incluídas em um gizmo de transformação. Este gizmo permite executar as seguintes ações:
-
-<b>Mover</b>: clique e segure o LMB *dentro* do cursor
-
-<b>Escala</b>: clique e segure o LMB em qualquer uma das *alças quadradas* ao longo do cursor para *dimensionar* o objeto horizontalmente, verticalmente ou ambos. Por padrão, o dimensionamento é feito relativamente à alça no lado *oposto* do gizmo. Você pode pressionar a tecla <b>Alt</b> para executar o dimensionamento relativamente ao *centro* do cursor e manter pressionada a tecla <b>Shift</b> para *bloquear* a *proporção* de largura/height do cursor
-
-<b>Gire: </b>clique e segure o LMB próximo a qualquer uma das *alças quadradas* ao longo do cursor, *fora* do cursor.
-
-+++
-
-+++Nó
-![Ferramenta Nó](vector-editing-tools.resources/2dview-vectorediting-node.png "Ferramenta Nó"){width="512px"}
-
-
-
-A ferramenta ![](vector-editing-tools.resources/2dview-vectorediting-icon-node.png) <b>Nó</b> (<b>A</b>) permite selecionar vértices individuais (ou seja, nós) da forma selecionada e editar sua posição e alças, bem como adicionar e remover vértices. Depois que uma forma é selecionada, as seguintes ações podem ser executadas:
-
-<b>Adicionar vértice:</b> Ctrl+LMB no contorno da forma
-
-<b>Remover vértice</b>: Ctrl+LMB no vértice
-
-<b>Mover vértice</b>: manter LMB no vértice
-
-<b>Mover alças de vértice</b>: manter LMB na alça
-
-<b>Mover a alça do vértice independentemente</b>: mantenha Alt+LMB pressionado na alça. Observe que os identificadores serão *desvinculados* após esse ponto até que sejam *redefinidos*
-
-<b>Redefinir alças</b>: clique em Alt+LMB no vértice. As alças serão redefinidas para a *posição do vértice*
-
-<b>Mover as alças de redefinição de vértice</b>: pressione Alt+LMB no vértice. Os identificadores *vinculados* serão exibidos
+| Ação | Descrição |
+| :-- | :-- |
+| **Mover** | Clique e mantenha pressionado o LMB *dentro* do gizmo. |
+| **Escala** | Clique e mantenha pressionado o LMB em qualquer uma das *alças quadradas* ao longo do cursor para *dimensionar* o objeto horizontalmente, verticalmente ou ambos. Por padrão, o dimensionamento é feito relativamente à alça no lado *oposto* do gizmo. Você pode manter a tecla Alt pressionada para executar o dimensionamento relativamente ao *centro* do cursor e manter a tecla Shift pressionada para *bloquear* a *proporção* de largura/height do cursor. |
+| **Girar** | Clique e mantenha pressionado o LMB próximo a qualquer uma das *alças quadradas* ao longo do cursor, *fora* do cursor. |
 
 +++
 
-+++Forma
-![Ferramenta Forma](vector-editing-tools.resources/2dview-vectorediting-main.png "ferramenta Forma"){width="512px"}
++++ Nó
 
+![Ferramenta Nó](vector-editing-tools.resources/2dview-vectorediting-node.png "Ferramenta Nó"){zoomable="yes"}
 
+![](vector-editing-tools.resources/2dview-vectorediting-icon-node.png) A ferramenta **Nó** (A) permite selecionar vértices individuais (isto é, nós) da forma selecionada e editar sua posição e alças, bem como adicionar e remover vértices. Depois que uma forma é selecionada, as seguintes ações podem ser executadas:
 
-A ferramenta ![](vector-editing-tools.resources/2dview-vectorediting-icons-shape.png) <b>Formas</b> (<b>M</b>) oferece um conjunto de formas primitivas, usando a cor de *preenchimento* atual, que pode ser criada e editada:
-
-* <b>Retângulo;</b>
-
-* <b>Elipse;</b>
-
-* <b>Retângulo arredondado:</b> os ângulos arredondados têm um raio bloqueado;
-
-* <b>Polígono:</b> cria um octógono.
-
-Para desenhar uma primitiva, Mantenha o <b>LMB</b> em qualquer lugar na tela por qualquer um dos seus *cantos*. Pressione <b>Alt+LMB</b> para desenhar a forma a partir do seu *centro*.
+| Ação | Descrição |
+| :-- | :-- |
+| **Adicionar vértice** | Ctrl+LMB no contorno da forma |
+| **Remover vértice** | Ctrl+LMB no vértice |
+| **Mover vértice** | Manter LMB no vértice |
+| **Mover alças de vértice** | Segure o LMB na alça |
+| **Mover a alça do vértice de forma independente** | Segure Alt+LMB na alça. Observe que os identificadores serão *desvinculados* após esse ponto até que sejam *redefinidos* |
+| **Redefinir alças** | Clique em Alt+LMB no vértice. As alças serão redefinidas para a *posição do vértice* |
+| **Mover alças de vértice de redefinição** | Mantenha Alt+LMB pressionado no vértice. Os identificadores *vinculados* serão exibidos |
 
 +++
 
-+++Caneta
-![Ferramenta Caneta](vector-editing-tools.resources/2dview-vectorediting-pen.png "Ferramenta Caneta"){width="512px"}
++++ Forma
 
+![Ferramenta Forma](vector-editing-tools.resources/2dview-vectorediting-main.png "ferramenta Forma"){zoomable="yes"}
 
+![](vector-editing-tools.resources/2dview-vectorediting-icons-shape.png) A ferramenta **Formas** (M) oferece um conjunto de formas primitivas, usando a cor de *preenchimento* atual, que pode ser criada e editada:
 
-A ferramenta ![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) <b>Caneta</b> (<b>P</b>) permite desenhar uma nova forma personalizada, usando a cor de *preenchimento* atual. Dois modos estão disponíveis:
+* Retângulo
+* Elipse
+* Retângulo arredondado: os ângulos arredondados têm um raio bloqueado.
+* Polígono: cria um octógono.
 
-No modo <b>Caminho </b>, a forma é desenhada *um vértice por vez*. Os seguintes controles estão disponíveis:
+Para desenhar uma primitiva, Mantenha o LMB em qualquer lugar na tela em qualquer um de seus *cantos*. Pressione Alt+LMB para desenhar a forma a partir do seu *centro*.
 
-Adicionar <b>entrada direta/saída direta </b>vértice: clique no LMB
++++
 
-Adicionar vértice <b>curvo para dentro/para fora</b> (*alinhado* tangentes): segure LMB e arraste
++++ Caneta
 
-Adicionar <b>curva para dentro/para fora </b>vértice (*desalinhado* tangentes)\*: segure LMB e arraste, depois segure Alt+LMB
+![Ferramenta Caneta](vector-editing-tools.resources/2dview-vectorediting-pen.png "Ferramenta Caneta"){zoomable="yes"}
 
-Adicionar <b>vértice de entrada/saída </b>\*: igual ao vértice de entrada/saída de curva (tangentes desalinhadas), mas a linha de saída precisa ser colocada* sobre o novo vértice*
+![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) A ferramenta **Caneta** (P) permite desenhar uma nova forma personalizada, usando a cor de *preenchimento* atual. Há dois modos disponíveis: **Caminho** e ****.
 
-Adicionar <b>entrada direta/saída de curva</b> vértice\*: mantenha Alt+LMB pressionado e arraste
+**CAMINHO**
 
-<b>Fechar forma</b> no *próximo* vértice: pressione Ctrl
+A forma é desenhada um vértice por vez. Os seguintes controles estão disponíveis:
 
-<b>Fechar forma</b> no *vértice* atual: pressione Enter ou clique em LMB no *primeiro vértice* da forma atual
+| Ação | Descrição |
+| :-- | :-- |
+| **Adicionar vértice de entrada direta/saída direta** | Clique em LMB |
+| **Adicionar vértice de entrada/saída de curva** (tangentes alinhadas) | Mantenha o LMB pressionado e arraste |
+| **Adicionar vértice de entrada/saída de curva** (tangentes não alinhadas) | Segure LMB e arraste e, em seguida, segure Alt+LMB |
+| **Adicionar vértice de entrada/saída reta** | Igual ao vértice curvar para dentro/curvar para fora (tangentes não alinhadas), mas a linha para fora precisa ser colocada *em cima do novo vértice* |
+| **Adicionar vértice de entrada direta/saída de curva** | Pressione Alt+LMB e arraste |
+| **Fechar forma no próximo vértice** | Pressione Ctrl |
+| **Fechar forma no vértice atual** | Pressione Enter ou clique no LMB no *primeiro vértice* da forma atual |
 
-<b>segurar o modo </b>permite desenhar formas diretamente arrastando a caneta pela tela enquanto usa o LMB.
+****
+
+Permite desenhar formas diretamente arrastando a caneta pela tela enquanto segura o LMB.
 
 Os vértices são *colocados automaticamente* ao longo do traçado para que o caminho resultante corresponda ao traçado o mais próximo possível. A forma é *fechada automaticamente* quando o traçado termina, conectando o primeiro vértice ao último no traçado.
 
 +++
 
-+++Extrusão
-![Ferramenta Extrusão](vector-editing-tools.resources/2dview-vectorediting-extrude.png "Ferramenta Extrusão"){width="512px"}
++++ Extrusão
 
+![Ferramenta Extrusão](vector-editing-tools.resources/2dview-vectorediting-extrude.png "Ferramenta Extrusão"){zoomable="yes"}
 
+![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude.png) A ferramenta **Extrusão** (E) *adiciona* uma forma de um *diâmetro de conjunto*, desenhado ao longo de um caminho usando o *modo de desenho* selecionado, e aplica o resultado na tela seguindo o *modo de mesclagem* definido na barra de ferramentas de opções.
 
-A ferramenta ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude.png) **Extrusão** (E) *adiciona* uma forma de um *diâmetro de conjunto*, desenhada ao longo de um caminho usando o *modo de desenho* selecionado, e aplica o resultado na tela seguindo o *modo de mesclagem* definido na barra de ferramentas de opções.
+Os seguintes modos de desenho estão disponíveis:
 
-Os *modos de desenho* a seguir estão disponíveis:
-
-![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-freeformpng.png) **Forma livre**: desenha a forma *diretamente ao arrastar* a caneta pela tela enquanto mantém o LMB pressionado. A forma é adicionada quando o traçado termina.
-
-![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-polygonal.png) **Poligonal**: desenha a forma *uma face por vez* clicando em LMB para adicionar um ângulo. A forma é adicionada quando a tecla Enter é pressionada.
-
-A forma desenhada pode ser controlada usando estes parâmetros:
-
-<b>Tamanho</b>: controla o diâmetro da forma radial desenhada no local do cursor.
-
-<b>Smoothness</b>: controla a quantidade pela qual a forma desenhada deve ser *suavizada e simplificada* quando adicionada ao final do traçado.
+| Modo Desenho | Descrição |
+| :-- | :-- |
+| ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-freeformpng.png) **Forma Livre** | Desenha a forma *diretamente, arrastando* a caneta pela tela enquanto mantém o LMB pressionado.<br>A forma é adicionada quando o traçado termina. |
+| ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-polygonal.png) **Poligonal** | Desenha a forma *uma face por vez* clicando em LMB para adicionar um ângulo.<br>A forma é adicionada quando a tecla Enter é pressionada.<br><br>A forma desenhada pode ser controlada usando estes parâmetros:<ul><li><b>Tamanho</b>: controla o diâmetro da forma radial desenhada no local do cursor.</li><li><b>Smoothness</b>: controla a quantidade pela qual a forma desenhada deve ser *suavizada e simplificada* quando adicionada ao final do traçado.</li></ul> |
 
 Quando o desenho é concluído, a forma é adicionada e mesclada com a forma atualmente selecionada usando um destes *modos de mesclagem* disponíveis:
 
-![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-nomerge.png) **Sem mesclagem**: a forma é desenhada *na parte superior* da forma selecionada como um *objeto separado*.
-
-![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-union.png) **União**: a forma está *adicionada* à forma selecionada.
-
-![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-subtract.png) **Subtração**: a forma está *recortada* da forma selecionada.
-
-![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-intersection.png) **Interseção**: somente as *partes sobrepostas* da forma nova e selecionada permanecem.
+| Modo de mesclagem | Descrição |
+| :-- | :-- |
+| ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-nomerge.png) **Sem mesclagem** | A forma é desenhada *na parte superior* da forma selecionada como um *objeto separado*. |
+| ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-union.png) **União** | A forma é *adicionada* à forma selecionada. |
+| ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-subtract.png) **Subtração** | A forma está *recortada* da forma selecionada. |
+| ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude-intersection.png) **Interseção** | Somente as partes *sobrepostas* da nova forma e da forma selecionada permanecem. |
 
 +++
+
 
 ## Operações de forma
 
-![Operações de forma](vector-editing-tools.resources/2dview-vectorediting-shape-operations.png "Operações de forma"){width="512px"}
+![Operações de forma](vector-editing-tools.resources/2dview-vectorediting-shape-operations.png "Operações de forma"){zoomable="yes"}
 
 Além das ferramentas listadas acima, várias operações podem ser executadas em *formas selecionadas* usando o menu contextual disponível ao clicar em RMB. Essas operações quase todas têm um atalho de teclado (entre parênteses abaixo) organizado nas seguintes categorias:
 
-+++Adição e remoção de formas
-<b>Copiar seleção</b> (Ctrl+C): *Copiar* as formas selecionadas para a área de transferência
++++ Adição e remoção de formas
 
-<b>Recortar seleção</b> (Ctrl+X): *Copiar* as formas selecionadas para a área de transferência e *remover* as formas
-
-<b>Colar</b> (Ctrl+V): cria a forma copiada atualmente na área de transferência, no *local do cursor*
-
-<b>Colar no local</b> (Ctrl+Shift+V): crie a forma copiada atualmente na área de transferência, no *local da forma copiada*
-
-<b>Excluir seleção</b> (Del): *Remover* as formas selecionadas
+| Ação | Atalho | Descrição |
+| :-- | :-- | :-- |
+| **Copiar seleção** | Ctrl + C | Copiar as formas selecionadas para a área de transferência |
+| **Recortar seleção** | Ctrl + X | Copiar as formas selecionadas para a área de transferência e *remover* as formas |
+| **Colar** | Ctrl + V | Criar a forma copiada atualmente na área de transferência, no *local do cursor* |
+| **Colar no local** | Ctrl + Shift + V | Criar a forma copiada atualmente na área de transferência, no *local da forma copiada* |
+| **Excluir seleção** | Excluir | Remover as formas selecionadas |
 
 +++
 
-+++Organização de formas
++++ Organização de formas
+
 As formas são organizadas em uma *pilha*, que define a *ordem* das formas na tela, ou seja, que está sobre a qual. Novas formas são criadas *na parte superior* da tela por padrão, e os seguintes controles permitem alterar essa organização:
 
-<b>Trazer para frente</b> (Residência): *eleva* as formas selecionadas para o *topo* da pilha de formas
-
-<b>Avançar</b> (PgUp): *eleva* as formas selecionadas até *um nível* na pilha de formas
-
-<b>Recuar</b> (PgDown): *reduz* as formas selecionadas para baixo em *um nível* na pilha de formas
-
-<b>Enviar para trás</b> (Fim): *reduz* as formas selecionadas para a *parte inferior* da pilha de formas
+| Ação | Atalho | Descrição |
+| :-- | :-- | :-- |
+| **Trazer para frente** | Início | *Eleva* as formas selecionadas para o *topo* da pilha de formas |
+| **Avançar** | Page up | *Aumenta* as formas selecionadas em *um nível* na pilha de formas |
+| **Recuar** | Page down | *Reduz* as formas selecionadas em *um nível* na pilha de formas |
+| **Enviar para o plano de fundo** | Fim | *Abaixa* as formas selecionadas para a *parte inferior* da pilha de formas |
 
 +++
 
-+++Enviar para nova imagem do SVG
-Você pode usar formas na imagem atual para criar um *novo [recurso SVG](../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)* no [pacote SBS](../../../getting-started/overview/overview.md) atual. A este respeito, estão disponíveis as seguintes ações:
++++ Enviar para nova imagem do SVG
 
-<b>Copiar seleção para o novo SVG</b>: cria um novo recurso de SVG e copia as formas selecionadas *no local* nesta nova imagem.
+Você pode usar formas na imagem atual para criar um *novo [recurso de SVG](../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)* no [pacote](../../../before-you-start/overview/overview.md) atual. A este respeito, estão disponíveis as seguintes ações:
 
-<b>Recortar seleção para novo SVG</b>: cria um novo recurso de SVG, copia as formas selecionadas *no local* nesta nova imagem e *remove*-as da *imagem atual*.
+| Ação | Descrição |
+| :-- | :-- |
+| **Copiar seleção para o novo SVG** | Cria um novo recurso de SVG e copia as formas selecionadas *no local* nesta nova imagem. |
+| **Recortar seleção para novo SVG** | Cria um novo recurso SVG, copia as formas selecionadas *no local* nesta nova imagem e *remove* delas da *imagem atual*. |
 
 +++

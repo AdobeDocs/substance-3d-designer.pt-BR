@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/best-practices/filesize-reduction-guidelines.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/best-practices/filesize-reduction-guidelines.html"
 breadcrumb-title: ""
 description: Saiba mais sobre as diretrizes para reduzir o tamanho dos arquivos de gráfico de Substance para otimizar os requisitos de desempenho e armazenamento.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Diretrizes de redução de tamanho de arquivo
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '826'
 ht-degree: 1%
@@ -25,7 +24,7 @@ O tamanho do arquivo é determinado principalmente por [bitmaps incorporados.](.
 
 >[!IMPORTANT]
 >
-> Verifique se a propriedade [Tamanho de saída](../../../../compositing-graphs/output-size/output-size.md) de todos os nós [Bitmap](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) está definida como o método de herança [&#128279;](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) ** Absoluto. Se não for esse o caso, o [recurso de bitmap](../../../../resources/bitmap-resource/bitmap-resource.md) referenciado nele será salvo na resolução padrão de 256\*256 no arquivo de ativo do Substance 3D publicado, o que* afetará a qualidade* de uma ou mais saídas.
+> Verifique se a propriedade [Tamanho de saída](../../../../compositing-graphs/output-size/output-size.md) de todos os nós [Bitmap](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) está definida como o método de herança ](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) *[* Absoluto. Se não for esse o caso, o [recurso de bitmap](../../../../resources/bitmap-resource/bitmap-resource.md) referenciado nele será salvo na resolução padrão de 256\*256 no arquivo de ativo do Substance 3D publicado, o que* afetará a qualidade* de uma ou mais saídas.
 
 ## Fatores de tamanho de arquivo
 

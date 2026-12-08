@@ -1,40 +1,38 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
-breadcrumb-title: ''
-description: Use ferramentas de pintura de bitmap no Substance 3D Designer para pintar diretamente sobre recursos de bitmap para edição de textura.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
+breadcrumb-title: ""
+description: Use ferramentas de pintura de bitmap no Substance 3D Designer para tinta diretamente em recursos de bitmap para edição de textura.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource > Bitmap painting tools
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Ferramentas de pintura de bitmap
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1964'
 ht-degree: 0%
-
 ---
-
 
 # Ferramentas de pintura de bitmap
 
-Esta página descreve as ferramentas de pintura disponíveis no painel [Exibição 2D](../../../interface/2d-view/2d-view.md) para bitmaps compatíveis.
+Esta página descreve as ferramentas de pintura disponíveis no painel [Visualização 2D](../../../interface/2d-view/2d-view.md) para bitmaps compatíveis.
 
-![Ferramentas de pintura de bitmap no Modo de Exibição 2D](bitmap-painting-tools.resources/2dview-paintingtools-main_1.png "Ferramentas de pintura de bitmap no Modo de Exibição 2D"){width="512px"}
+![Ferramentas de pintura de bitmap no Visualização 2D](bitmap-painting-tools.resources/2dview-paintingtools-main_1.png "Ferramentas de pintura de bitmap no Visualização 2D"){width="512px"}
 
 ## Visão geral
 
-O painel [Exibição 2D](../../../interface/2d-view/2d-view.md) oferece ferramentas básicas de pintura em bitmap que permitem criar ou editar imagens *manualmente* diretamente no aplicativo. Essas ferramentas são particularmente úteis, por exemplo, para pintar rapidamente *máscaras*.
+O painel [Visualização 2D](../../../interface/2d-view/2d-view.md) oferece ferramentas básicas de pintura em bitmap que permitem criar ou editar imagens *manualmente* diretamente no aplicativo. Essas ferramentas são particularmente úteis, por exemplo, para pintar rapidamente *máscaras*.
 
-As ferramentas são compatíveis com a entrada da caneta, incluindo a *pressão da caneta*. Para aproveitar as vantagens de exibições com caneta, você pode [desencaixar](../../../interface/customizing-your-wor/customizing-your-workspace.md) o painel [exibição 2D](../../../interface/2d-view/2d-view.md) e, em seguida, colocá-lo e redimensioná-lo em qualquer configuração que seja mais confortável para pintura.
+As ferramentas são compatíveis com a entrada da caneta, incluindo a *pressão da caneta*. Para aproveitar as vantagens das exibições com caneta, você pode [desencaixar](../../../interface/customizing-your-wor/customizing-your-workspace.md) o painel [Visualização 2D](../../../interface/2d-view/2d-view.md) e, em seguida, colocá-lo e redimensioná-lo em qualquer configuração que seja mais confortável para pintura.
 
-As edições podem ser *desfeitas individualmente*, e todos os outros recursos do painel Exibição 2D ainda estão *disponíveis* enquanto você edita a imagem, como o painel [Histograma](../../../interface/2d-view/2d-view.md), a [Exibição lado a lado](../../../interface/2d-view/2d-view.md) e a [Imagem de fundo](../../../interface/2d-view/2d-view.md).
+As edições podem ser *desfeitas individualmente*, e todos os outros recursos do painel Visualização 2D ainda estão *disponíveis* enquanto você edita a imagem, como o painel [Histograma](../../../interface/2d-view/2d-view.md), a [exibição lado a lado](../../../interface/2d-view/2d-view.md) e a [imagem de fundo](../../../interface/2d-view/2d-view.md).
 
 >[!IMPORTANT]
 >
-> Você pode pintar *somente* em *recursos de [bitmap](../../../resources/bitmap-resource/bitmap-resource.md) de 8 bits* que são [novos ou importados](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md).
+> Você pode tinta *somente* em *recursos de [bitmap](../../../resources/bitmap-resource/bitmap-resource.md) de 8 bits* que sejam [novos ou importados](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md).
 
 >[!WARNING]
 >
@@ -46,11 +44,11 @@ As edições podem ser *desfeitas individualmente*, e todos os outros recursos d
 
 ## Ativar as ferramentas de pintura
 
-As ferramentas de pintura serão habilitadas automaticamente no painel [exibição 2D](../../../interface/2d-view/2d-view.md) quando os seguintes critérios relativos a um bitmap forem atendidos:
+As ferramentas de pintura serão habilitadas automaticamente no painel [Visualização 2D](../../../interface/2d-view/2d-view.md) quando os seguintes critérios relativos a um bitmap forem atendidos:
 
 * O bitmap é um recurso [novo ou importado](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)
 * O bitmap tem a precisão *8 bits*
-* O bitmap é exibido no painel [exibição 2D](../../../interface/2d-view/2d-view.md)
+* O bitmap é exibido no painel [Visualização 2D](../../../interface/2d-view/2d-view.md)
 
 Os bitmaps *novos* podem ser criados das seguintes maneiras:
 
@@ -69,13 +67,13 @@ A janela <b>Novo bitmap</b> será aberta, permitindo que você defina o *nome*, 
 
 ## Barras de ferramentas
 
-As ferramentas e opções de pintura estão organizadas em *barras de ferramentas* no painel [exibição 2D](../../../interface/2d-view/2d-view.md). Essas barras de ferramentas podem ser realocadas para *qualquer lado* do painel ou como uma *barra de ferramentas flutuante*, clicando e segurando <b>LMB</b> na *alça* - exibido como uma linha tripla - e depois soltando <b>LMB</b> no local desejado.
+As ferramentas e opções de pintura estão organizadas em *barras de ferramentas* no painel [Visualização 2D](../../../interface/2d-view/2d-view.md). Essas barras de ferramentas podem ser realocadas para *qualquer lado* do painel ou como uma *barra de ferramentas flutuante*, clicando e segurando <b>LMB</b> na *alça* - exibido como uma linha tripla - e depois soltando <b>LMB</b> no local desejado.
 
-Duas barras de ferramentas são exibidas quando as ferramentas de pintura estão habilitadas: a [barra de ferramentas Seleção de ferramentas](#bitmappaintingtools-toolselectiontoolbar) e a barra de ferramentas Opções de ferramentas, que estão descritas abaixo.
+Duas barras de ferramentas são exibidas quando as ferramentas de pintura estão habilitadas: a [barra de ferramentas Seleção de ferramentas](#tool-selection-toolbar) e a barra de ferramentas Opções de ferramentas, que estão descritas abaixo.
 
 ## Barra de ferramentas de seleção de ferramentas
 
-As ferramentas de pintura podem ser encontradas na **Barra de ferramentas de seleção de ferramentas**, que está posicionada no *lado esquerdo* do painel [exibição 2D](../../../interface/2d-view/2d-view.md) por padrão. Os atalhos de teclado permitem acessar essas ferramentas rapidamente e são marcados abaixo entre parênteses após o nome da ferramenta/função:
+As ferramentas de pintura podem ser encontradas na **Barra de ferramentas de seleção de ferramentas**, posicionada no *lado esquerdo* do painel [Visualização 2D](../../../interface/2d-view/2d-view.md) por padrão. Os atalhos de teclado permitem acessar essas ferramentas rapidamente e são marcados abaixo entre parênteses após o nome da ferramenta/função:
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-primary.png)![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-secondary.png) <b>Seleção de cores</b> <b>miniaturas:</b> permitem definir uma cor *primária* e uma cor *secundária*. Clique em qualquer uma dessas miniaturas para exibir a janela do <b>Editor de cores</b> e definir uma cor. As ferramentas usarão a cor *primária*. As cores primárias e secundárias podem ser *trocadas* (<b>X</b>) a qualquer momento
 
@@ -89,7 +87,7 @@ As ferramentas de pintura podem ser encontradas na **Barra de ferramentas de sel
 
 ## Barra de ferramentas de opções de ferramentas
 
-As opções para as ferramentas disponíveis na [Barra de ferramentas de seleção de ferramentas](#bitmappaintingtools-toolselectiontoolbar) podem ser encontradas na barra de ferramentas Opções de ferramenta, que está posicionada no *lado superior* do painel [exibição 2D](../../../interface/2d-view/2d-view.md) por padrão.
+As opções para as ferramentas disponíveis na [barra de ferramentas de seleção de ferramentas](#tool-selection-toolbar) podem ser encontradas na barra de ferramentas Opções de ferramentas, que está posicionada no *lado superior* do painel [Visualização 2D](../../../interface/2d-view/2d-view.md) por padrão.
 
 <table>
 <tr style="border: 0;">
@@ -197,7 +195,7 @@ Por padrão, o padrão da forma é marcado estritamente ao longo do traçado. Co
 +++
 
 +++Cor
-A cor aplicada pelo pincel é definida pela *cor primária selecionada* - e pela <b>textura do pincel</b>, se alguma estiver aplicada atualmente. Essa cor pode ser alterada dinamicamente usando os controles nessa seção.
+A cor aplicada pelo pincel é definida pela *cor primária selecionada* - e pela <b>textura de pincel</b>, se alguma estiver aplicada atualmente. Essa cor pode ser alterada dinamicamente usando os controles nessa seção.
 
 <b>Tremulação de fluxo</b>: permite *randomizar* o fluxo por carimbo, expresso como *percentual* do fluxo máximo
 
@@ -214,11 +212,11 @@ A cor aplicada pelo pincel é definida pela *cor primária selecionada* - e pela
 +++Textura
 Você pode aplicar um *arquivo de bitmap* ao pincel e usá-lo para *carimbar* esse bitmap em vez de usar uma cor simples. A textura do pincel se comporta da seguinte maneira:
 
-<b>Arquivo de textura: </b>define o *caminho* do bitmap que deve ser usado como uma textura de pincel. Você pode selecionar o bitmap pelo navegador de arquivos do sistema usando o botão ![](bitmap-painting-tools.resources/2dview-paintingtools-brusheditor-selecttexture.png) ao lado do campo de entrada
+<b>Arquivo de Textura: </b>define o *caminho* do bitmap que deve ser usado como uma textura de pincel. Você pode selecionar o bitmap pelo navegador de arquivos do sistema usando o botão ![](bitmap-painting-tools.resources/2dview-paintingtools-brusheditor-selecttexture.png) ao lado do campo de entrada
 
-A textura *somente* substitui a cor simples básica do pincel, o que significa que *todas as propriedades do pincel listadas acima ainda podem ser usadas* e funcionam conforme descrito
+A textura *only* substitui a cor simples básica do pincel, o que significa que *todas as propriedades do pincel listadas acima ainda podem ser usadas* e funcionam conforme descrito
 
-As cores da textura são *mudadas de matiz* em direção à *cor primária definida*, o que significa que, se a cor primária definida for branca, as cores da textura poderão ser usadas como estão. Quanto mais saturada for a cor primária definida, mais as cores da textura serão alteradas em direção a ela
+As cores da textura estão *com o matiz alterado* em direção ao *conjunto de cores primárias*, o que significa que, se o conjunto de cores primárias for branco, as cores da textura poderão ser usadas como estão. Quanto mais saturada for a cor primária definida, mais as cores da textura serão matiz deslocado em direção a ela
 
 +++
 
@@ -236,7 +234,7 @@ O <b>Fluxo</b> controla a *quantidade de efeitos da ferramenta* que é aplicada 
 <tr style="border: 0;">
 <td width="100.00%" style="border: 0;" valign="top">
 
-### MODO LADO A LADO
+### MODO REVESTIMENTO
 
 As ferramentas Pincel, Carimbo e Borracha também permitem definir seus ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-tiling.png) <b>Modos de divisão em blocos gráficos</b>, que definem sua capacidade de *circular novamente* no lado oposto da imagem quando um traçado afeta uma área fora dos limites da imagem:
 

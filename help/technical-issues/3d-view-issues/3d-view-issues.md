@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: Solucione problemas de Visualização 3D no Substance 3D Designer, incluindo problemas de renderização, exibição e desempenho.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Visualização 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1723'
+source-wordcount: '1727'
 ht-degree: 0%
 ---
 
@@ -41,13 +41,13 @@ Por exemplo, usuários com uma <b>dGPU Nvidia</b> podem fazer o seguinte:
 
 >[!WARNING]
 >
-> Observe que as GPUs integradas (iGPU) *não são suportadas*. Você pode saber mais na página [Requisitos de sistema](../../getting-started/system-requirements/system-requirements.md).
+> Observe que as GPUs integradas (iGPU) *não são suportadas*. Você pode saber mais na página [Requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Baixo desempenho: Deslocamento em malhas de poli altas
 
 ![(erro)](3d-view-issues.resources/error.svg) **Problema**
 
-Ao usar os novos renderizadores 3D (Rasterizador e GPU Pathtracer), a visualização 3D pode ter baixo desempenho ao usar deslocamento em malhas de poli alto.
+Ao usar os novos renderizadores 3D (Rasterizador e rastreador de caminho de GPU), a exibição 3D pode ter baixo desempenho ao usar deslocamento em malhas de poli altas.
 
 ![(tick)](3d-view-issues.resources/check.svg) **Etapas recomendadas**
 
@@ -102,7 +102,7 @@ Versão 15.0 e superior
 
 O Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) apresentou nossos novos [renderizadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) internos, que usam tecnologias modernas e, portanto, não são compatíveis com GPUs mais antigas.
 
-As GPUs suportadas incluem a série NVIDIA RTX 20 (Turing) ou superior, de acordo com os [requisitos de sistema](../../getting-started/system-requirements/system-requirements.md) da Designer.
+As GPUs suportadas incluem a série NVIDIA RTX 20 (Turing) ou superior, de acordo com os [requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md) da Designer.
 
 Você pode continuar usando o renderizador OpenGL por padrão, usando a [nova opção nas configurações do Projeto](../../interface/preferences-window/project-settings/project-settings.md):
 
@@ -132,7 +132,7 @@ Nas versões 15.0.0 e posteriores, a mensagem “Renderizador não compatível�
 
 O Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) apresentou nossos novos [renderizadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) internos, que usam tecnologias modernas e, portanto, não são compatíveis com GPUs mais antigas.
 
-As GPUs suportadas incluem a série NVIDIA RTX 20 (Turing) ou superior, de acordo com os [requisitos de sistema](../../getting-started/system-requirements/system-requirements.md) da Designer.
+As GPUs suportadas incluem a série NVIDIA RTX 20 (Turing) ou superior, de acordo com os [requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md) da Designer.
 
 Nas configurações padrão, o Visualização 3D retornará automaticamente para o renderizador OpenGL se a opção &#39;Renderizador padrão&#39; estiver definida como &#39;Padrão (renderizador predefinido)&#39; nas [Configurações do projeto](../../interface/preferences-window/project-settings/project-settings.md).
 
@@ -165,7 +165,7 @@ Depois de trabalhar nos dados enviados para a **saída [do** do Height](../../co
 
 ![(tick)](3d-view-issues.resources/check.svg) **Etapas recomendadas**
 
-Verifique se os dados do height estão *convertidos em normais* que estão conectados à saída **Normal** [&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md).
+Verifique se os dados do height estão *convertidos em normais* que estão conectados à saída **Normal** [](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md).
 
 Ao usar a técnica de **Deslocamento de mosaico** - consulte “objeto 3D plano” acima - os objetos podem *se deformar* para seguir os dados do height, mas sua superfície *não reagirá de forma diferente à luz* até que seus *normais* também sejam modificados para levar em conta os dados do height.
 
@@ -213,13 +213,13 @@ Depois de atualizar o Designer para a versão 15.0.0, não consigo encontrar o p
 
 ![(tick)](3d-view-issues.resources/check.svg) **Etapas recomendadas**
 
-Ao usar os novos renderizadores (Rasterizador e GPU Pathtracer), o “fator de mosaico” é encontrado nas propriedades desses renderizadores. No Visualização 3D, vá para <b>Renderizador > Editar configurações</b>. A propriedade será listada na área de Propriedades.
+Ao usar os novos renderizadores (Rasterizador e rastreador de caminho de GPU), o “fator de mosaico” é encontrado nas propriedades desses renderizadores. No Visualização 3D, vá para <b>Renderizador > Editar configurações</b>. A propriedade será listada na área de Propriedades.
 
 >[!NOTE]
 >
 > O escopo do mosaico varia de acordo com o renderizador:
 > 
-> * Rasterizador/GPU Pathtracer: um valor exclusivo aplicado globalmente a toda a cena.
+> * Rasterizador/rastreador de caminho de GPU: um valor exclusivo aplicado globalmente a toda a cena.
 > * OpenGL: um valor por material.
 > * Iray: um valor por malha.
 
@@ -231,7 +231,7 @@ O sombreamento de objetos depende de seus vetores normais, tangentes e binormais
 
 Por exemplo, uma escala de 2 e uma polarização de -1 adapta o valor x de `[0, 1]` para `[-1, 1]` assim: `x * 2 - 1`.
 
-O Designer não aplica uma escala e uma polarização normais a menos que sejam especificadas por uma malha 3D. Se essas informações estiverem ausentes, um aviso será emitido no Console ao [substituir qualquer um de seus materiais](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md):
+O Designer não aplica uma escala e uma polarização normais a menos que sejam especificadas por uma malha 3D. Se essas informações estiverem ausentes, um aviso será emitido no Console ao [substituir qualquer um de seus materiais](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ O Designer não aplica uma escala e uma polarização normais a menos que sejam 
 
 Para cenas exportadas para formatos USD há algum tempo: reexporte a cena usando uma versão recente do USD, que incluirá os dados necessários. Preste atenção às propriedades relacionadas à escala normal e à polarização, se houver, que dependerá do software usado para exportar a cena.
 
-Ao [substituir um material](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), o Designer processa a malha e computa todos os dados ausentes relacionados às suas normais, tangentes e binormais. Se a escala e a polarização padrão do Designer corresponderem às necessárias para a malha, ela parecerá correta quando substituída.
+Ao [substituir um material](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), o Designer processa a malha e computa todos os dados ausentes relacionados às suas normais, tangentes e binormais. Se a escala e a polarização padrão do Designer corresponderem às necessárias para a malha, ela parecerá correta quando substituída.
 
 ## Falha ao iniciar o Visualização 3D
 
@@ -252,7 +252,7 @@ O Designer falha no momento de iniciar o Visualização 3D, ao criar um projeto,
 
 ![(tick)](3d-view-issues.resources/check.svg) **Etapas recomendadas**
 
-Primeiro, verifique se o seu sistema atende aos [requisitos de sistema](../../getting-started/system-requirements/system-requirements.md) da Designer.
+Primeiro, verifique se o seu sistema atende aos [requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md) da Designer.
 
 Em seguida, atualize seus drivers gráficos. Você pode encontrar os drivers mais recentes para sua GPU seguindo estes links: [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  | [AMD](https://www.amd.com/en/support)  | [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 

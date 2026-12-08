@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>Tecido ornamentado</h3>
-        <p>Este projeto usado em nossa <a href="../getting-started/getting-started.md"> série de tutoriais “Introdução”</a> demonstra como criar um material de malha com um padrão ornamentado usando várias técnicas.<br>O padrão é compilado em um <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">subgrafo</a>.</p>
+        <p>Este projeto usado em nossa <a href="/help/learning-tutorials/getting-started/getting-started.md"> série de tutoriais “Introdução”</a> demonstra como criar um material de malha com um padrão ornamentado usando várias técnicas.<br>O padrão é compilado em um <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">subgrafo</a>.</p>
         <p><i>Versão mínima: 13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">

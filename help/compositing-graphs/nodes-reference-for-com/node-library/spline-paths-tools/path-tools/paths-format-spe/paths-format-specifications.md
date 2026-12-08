@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
+breadcrumb-title: ""
 description: Saiba mais sobre as especificações de formato de caminhos e a estrutura de dados usada pelos nós de caminho e spline.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Format Specifications
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Especificações de formato de caminhos
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 0%
-
 ---
-
 
 # Especificações de formato de caminhos
 
@@ -49,7 +47,7 @@ Quaisquer dados em um pixel na parte &#39;superior&#39; estão semanticamente re
 >
 > Os dados de caminhos exigem uma precisão de 32 bits, e o uso de uma profundidade de bits menor produzirá resultados incorretos.
 > 
-> Portanto, certifique-se de definir o parâmetro &#39;Formato de saída&#39; dos nós que geram dados de Caminhos como &#39;Alta precisão HDR (32F)&#39;.
+> Portanto, certifique-se de definir o parâmetro &#39;Formato de saída&#39; dos nós que geram dados de Caminhos como &#39;HDR High Precision (32F)&#39;.
 
 Seja `*uv\_pos*` um endereço 2D (como *$pos*) de um pixel da parte &#39;superior&#39;.
 
@@ -58,7 +56,7 @@ No restante deste documento:
 * <b>top[uv\_pos].XYZW</b> se referirá aos 4 flutuadores armazenados no pixel da parte superior.\
   top[uv\_pos] == amostra\_cor(caminhos, uv\_pos)
 * <b>bottom[uv\_pos].XYZW</b> se refere aos 4 flutuantes armazenados no pixel correspondente da parte inferior.\
-  inferior[uv\_pos] == amostra\_cor(caminhos, uv\_pos + Flutuante2(0, 0.5))
+  inferior[uv\_pos] == amostra\_cor(caminhos, uv\_pos + Precisão decimal2(0, 0.5))
 
 top[uv\_pos] e bottom[uv\_pos] juntos estão formando uma unidade semântica U[uv\_pos] do documento, composta de 8 flutuações.
 
@@ -77,7 +75,7 @@ Se alguns caminhos estiverem vazios, eles ainda contam aqui. Portanto, você pod
 
 O tamanho do pixel deste documento (ou seja, exatamente `Float2(1,1) / $size`).
 
-Isso é útil ao ler os Caminhos de um [processador de pixels](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) ou de um [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), por exemplo, cujo Tamanho de Saída é diferente.
+Isso é útil ao ler os Caminhos de um [Processador de pixels](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) ou de um [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), por exemplo, cujo Tamanho de Saída é diferente.
 
 <b>W</b>
 
@@ -90,11 +88,11 @@ Isso é útil ao ler os Caminhos de um [processador de pixels](../../../../../..
 
 O endereço do último vértice definido neste documento. É útil acrescentar novos dados.
 
-Pode, portanto, ser qualquer endereço que seja maior (em ordem de linha de varredura) do que o endereço do último vértice. Ele deve estar no intervalo &rbrack;0, 1[×]0,.5&lbrack;
+Pode, portanto, ser qualquer endereço que seja maior (em ordem de linha de varredura) do que o endereço do último vértice. Ele deve estar no intervalo ]0, 1[×]0,.5[
 
 <b>ZW</b>
 
-Sem uso, deve ser Float2(0, 1)
+Sem uso, deve ser Precisão decimal2(0, 1)
 
 +++
 
@@ -201,7 +199,7 @@ se |top[vert\_addr].W| = 1, then bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_
 
 Para criar seus próprios nós de processamento de caminhos, você tem várias ferramentas.
 
-O básico é fornecido pelos nós [Processador de Vértice de Caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) e [Processador de Vértice de Caminhos Simples](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md), que podem ser usados basicamente da mesma maneira que um [Processador de Pixels](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md).
+O básico é fornecido pelos nós [Processador de Vértice de Caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) e [Processador de Vértice de Caminhos Simples](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md), que podem ser usados basicamente da mesma maneira que um [Processador de pixels](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md).
 
 Se você precisar de recursos além do que os nós do Processador de Vértice de Caminhos oferecem (mais texturas de entrada ou mais vértices anteriores ou seguintes), copiar a implementação deste gráfico pode ser um bom ponto de partida (pressupondo que você substitua o nó <b>Get(”%perVertex”)</b> por seu processamento personalizado).
 
@@ -211,7 +209,7 @@ Mas no caso de você querer fazer algo mais estranho do que aplicar uma função
 
 Na pasta `Read`, você pode encontrar várias delas, úteis para coletar informações sobre os Caminhos:
 
-Alguns podem fornecer informações sobre um determinado pixel. Todos eles usam o valor de amostra Float4 na parte \*top\* como entrada. Se você observar a implementação deles, eles são super simples. Seu objetivo é transmitir mais significado do que apenas nós atômicos:
+Alguns podem fornecer informações sobre um determinado pixel. Todos eles usam o valor amostrado de Precisão decimal 4 na parte \*top\* como entrada. Se você observar a implementação deles, eles são super simples. Seu objetivo é transmitir mais significado do que apenas nós atômicos:
 
 +++is_header
 Verifique se o valor de amostra atual é um cabeçalho de caminho ou um cabeçalho de documento.
@@ -261,19 +259,19 @@ Você provavelmente não deseja usar isso diretamente, mas sim usar uma das fun�
 +++
 
 +++sample_next, sample_prev
-Dado o valor de amostra da parte superior `*sampled*` e sua posição `*sampled\_position*`, retorna o próximo valor de amostra da parte superior do vértice (respectivamente, anterior) e define uma variável Float2 `*next\_sampled\_pos*` para a posição (na parte superior) desse vizinho (ou seja, &lt;valor retornado> = SampleColor(next\_sampl\_pos, image0)). `*input0PixSize*`deve ser igual ao tamanho de pixel do caminho (top[(0,0)].YZ).
+Dado o valor de amostra da parte superior `*sampled*` e sua posição `*sampled\_position*`, retorna o próximo valor de amostra da parte superior do vértice (ou anterior) e define uma variável Precisão decimal2 `*next\_sampled\_pos*` para a posição (na parte superior) desse vizinho (ou seja, &lt;valor retornado> = SampleColor(next\_sampl\_pos, image0)). `*input0PixSize*`deve ser igual ao tamanho de pixel do caminho (top[(0,0)].YZ).
 
 Se o pixel atual (`*sampled*`) for um vértice <b>Início</b>, a *amostra\_prev* retornará o próximo irmão deste vértice; da mesma forma, se for um vértice <b>Fim</b>, a *amostra\_próximo* retornará o próximo irmão deste vértice (ou seja, talvez não seja o que você deseja). Consulte `*sample\_next\_advanced*` e `*sample\_prev\_advanced*` abaixo para resolver isso.
 
 Observe que, para simplificar, presume-se que as informações de caminhos sejam armazenadas em input0!</b> <b>Além disso, diferentemente do que o documento da função indica, não é necessário pré-declarar `*next\_sampled\_pos*`. `*[out]next\_sampled\_pos*` é um parâmetro fictício para lembrá-lo de que este segundo “valor de retorno” existe.
 
-Você pode verificar o `*paths\_trace*` [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), no parâmetro Iterations do 3º nó Iterar, para obter um exemplo de como usá-lo.
+Você pode verificar o `*paths\_trace*` [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), no parâmetro Iteração do 3º nó Iterado, para obter um exemplo de como usá-lo.
 
 ![Caso de uso mínimo de sample_next](paths-format-specifications.resources/paths-spec_fxmap-sample-next_02.png "Caso de uso mínimo de sample_next")
 
 
 
-![Caso de uso sample_next em Caminhos de Visualização (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Caso de uso sample_next em Caminhos de Visualização (path_trace)")
+![Caso de uso de sample_next na visualização de Caminhos (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Caso de uso de sample_next na visualização de Caminhos (path_trace)")
 
 
 
@@ -286,7 +284,7 @@ O objetivo é trabalhar em caminhos fechados. Para caminhos abertos, o vértice 
 
 ### Funções de &#39;gravação&#39;
 
-Na pasta `Write`, você encontrará pequenos auxiliares que compilam um Float4 pronto para ser gravado <b> por um [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)</b>.
+Na pasta `Write`, você encontrará pequenos auxiliares que criam um Precisão decimal4 pronto para ser gravado <b> por um [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)</b>.
 
 Na verdade, o [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) multiplica RGB por Alpha antes de desenhar, portanto, os valores reais não são pré-multiplicados para compensar isso. Se você quiser usar essas funções, por exemplo, em um [Processador de pixels](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md), recomendamos que você mesmo aplique a pré-multiplicação novamente ou que escreva uma versão personalizada (mais otimizada para seu caso de uso e mais fácil de usar).
 
@@ -312,29 +310,29 @@ Sobre o *mid\_vertex* e o parâmetro *hasTrivialLinks*: idealmente, você deve d
 
 +++
 
-Não há construtor de parte inferior para cabeçalhos de caminho nem vértices: ambos codificam dois links para a parte superior, então esta função seria essencialmente um construtor de vetor Float4 de dois Float2. Não se esqueça de dividir XYZ por W se você estiver escrevendo usando um [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) (W sendo o Y de um endereço, ele nunca deve ser nulo).
+Não há construtor de parte inferior para cabeçalhos de caminho nem vértices: ambos codificam dois links para a parte superior, então esta função seria essencialmente um construtor Vetor flutuante4 de duas Precisões decimais 2. Não se esqueça de dividir XYZ por W se você estiver escrevendo usando um [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) (W sendo o Y de um endereço, ele nunca deve ser nulo).
 
 Você encontrará um exemplo pertinente de como usar essas funções no pacote <b>*paths\_polygon.sbs* </b>que hospeda o nó [Polígono de Caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md).
 
 ### Métodos de processamento de caminhos
 
-Você provavelmente usará um Processador de Pixel ou um Mapa de Fx para implementar seu processamento personalizado, cada um dos quais tem sua força e fraquezas:
+Você provavelmente usará um Processador de pixels ou um Mapa de Fax para implementar seu processamento personalizado, cada um dos quais tem sua força e fraquezas:
 
 +++FX-Map
 A solução baseada em [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) geralmente será preferida ao executar operações de alto nível que exijam um conhecimento global de todo o caminho (ou caminhos) ou cumulativo (por exemplo, recompactação de vértices após dizimação ou mosaico). Também é a abordagem mais fácil, portanto, se você estiver fazendo um processamento personalizado pela primeira vez, talvez queira usar um Fx-Map, apesar dele *pode ser mais lento*.
 
 Você precisa estar familiarizado com o Fx-Map em primeiro lugar. Se não for esse o caso, verifique a [documentação específica](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md).
 
-Recomendamos que você observe a implementação de [Caminhos de visualização](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) em <b>*caminhos\_trace.sbs*</b> e [Polígono dos caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) em <b>*caminhos\_polygon.sbs*</b> para ter uma ideia sobre como ler e gravar (respectivamente) o caminho usando um Fx-Map.
+Recomendamos que você examine a implementação da [visualização de caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) em <b>*caminhos\_trace.sbs*</b> e no [Polígono dos caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) em <b>*caminhos\_polygon.sbs*</b> para ter uma ideia sobre como ler e gravar o caminho (respectivamente) usando um Fx-Map.
 
 +++
 
 +++Processador de pixels
-A solução [Processador de pixels](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) será adequada se você precisar apenas de informações “locais”. Aqui, queremos dizer “local” não espacialmente (a distância entre os elementos), mas sim topologicamente (vértices ligados entre si). É assim que o Vertex Processor é implementado. O Processador de Pixels é geralmente mais rápido do que o Fx-Map para este tipo de operação, já que cada função de pixel é avaliada em paralelo, enquanto apenas uma quantidade limitada de dados é acessada. Porém, o esforço de implementação pode ser muito mais importante, pois você só pode modificar o pixel atual.
+A solução [Processador de pixels](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) será adequada se você precisar apenas de informações “locais”. Aqui, queremos dizer “local” não espacialmente (a distância entre os elementos), mas sim topologicamente (vértices ligados entre si). É assim que o Vertex Processor é implementado. O Processador de pixels é geralmente mais rápido do que o Fx-Map para este tipo de operação, já que cada função de pixel é avaliada em paralelo, enquanto apenas uma quantidade limitada de dados é acessada. Porém, o esforço de implementação pode ser muito mais importante, pois você só pode modificar o pixel atual.
 
 Não entraremos em detalhes, pois há muito a dizer dependendo do caso de uso específico, mas a primeira coisa a fazer é verificar onde você está:
 
-Você está na parte superior ($pos.y &lt; 0,5) ou inferior ($pos.y > 0,5)? Recomendamos que você lembre-se de que em uma variável dedicada (por exemplo, `*isTop*`), e que crie uma `*vert.addr*` Flutuante2, esses valores são `*$pos*` para a parte superior e `$pos - (0,0.5)` para a parte inferior.
+Você está na parte superior ($pos.y &lt; 0,5) ou inferior ($pos.y > 0,5)? Recomendamos que você lembre que em uma variável dedicada (por exemplo, `*isTop*`) e que crie uma Precisão decimal `*vert.addr*` esse valor é `*$pos*` para a parte superior e `$pos - (0,0.5)` para a parte inferior.
 
 O que está em *vert.addr*? Faça uma amostra e verifique se há algo (W != 0) e, se houver, o que exatamente. Um cabeçalho (W = 0.0625) (verifique com `*Read/is\_header*`) ou um vértice (verifique com `Read/is\_vertex`)? Se for um cabeçalho, será o cabeçalho do documento ou um cabeçalho de Caminho? (Você pode usar `*Read/current\_pixel\_is\_document\_header*` para verificar isso.) Use uma ou várias das funções auxiliares para coincidir com o que é interessante para você.
 

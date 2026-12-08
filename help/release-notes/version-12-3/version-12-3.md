@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/release-notes/version-12-3.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-12-3.html"
+breadcrumb-title: ""
 description: Consulte as notas de versão do Substance 3D Designer versão 12.3 para saber mais sobre novos recursos, aprimoramentos e correções de erros.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 12.3
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Versão 12.3
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: ba25885fb45039d7cbdc79af4792a1fa0f83564a
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1098'
 ht-degree: 0%
-
 ---
-
 
 # Versão 12.3
 
@@ -57,13 +55,13 @@ Graças a subgrafos e parâmetros expostos, você pode criar ativos complexos e 
 
   ![](version-12-3.resources/visibleif.gif){width="600px"}
 
-* <b>Novos nós dedicados à edição em curva\
-  </b>Esta versão traz alguns novos nós dedicados à edição de curva: a <b>curva reversa</b> troca as duas extremidades de uma curva, a <b>subdivisão de curva</b> adiciona mais vértices em segmentos de acordo com dois métodos, a <b>curva de suavização </b>suaviza todos os ângulos em uma curva 2D e finalmente a <b>curva de deslocamento</b> infla ou esvazia uma curva 2D, conforme mostrado abaixo.<b>
+* <b>Novos nós dedicados à edição em curva</b>
+Esta versão traz alguns novos nós dedicados à edição de curva: a <b>curva reversa</b> troca as duas extremidades de uma curva, a <b>subdivisão de curva</b> adiciona mais vértices em segmentos de acordo com dois métodos, a <b>curva de suavização </b>suaviza todos os ângulos em uma curva 2D e finalmente a <b>curva de deslocamento</b> infla ou esvazia uma curva 2D, conforme mostrado abaixo.<b>
 
-  </b>
+
 
   ![](version-12-3.resources/curve-offset-4.gif){width="600px"}
-* <b>Nova janela de gráfico </b>\
+* <b>Nova janela de gráfico</b>\
   A janela <b>Novo gráfico de modelo do Substance</b> agora também está disponível para gráficos de modelo do Substance. Você pode adicionar seus próprios modelos ou selecionar um padrão e, em seguida, inserir diretamente o nome do gráfico e selecionar o pacote ao qual o gráfico será adicionado.
 
   ![](version-12-3.resources/image2022-10-5-15-25-42.png){width="600px"}
@@ -116,14 +114,14 @@ Esses dois painéis também podem ser acessados no menu Ajuda.
 * [Substance model] Adicione a ação “Open Reference” no menu contextual de um nó de instância
 * [Modelo Substance] Adicione uma ação “View in 3DView” no menu contextual de nós que podem ser enviados para o 3DView
 * [Substance model] Exibe automaticamente as propriedades de um nó após a exposição
-* [Substance model] Criar janela &#39;Novo gráfico de modelo de Substance&#39; com lista de modelos
-* [UI] Melhorar a consistência das opções de salvamento de imagem na exibição 2D e na exibição 3D
+* [Substance model] Criar janela &#39;Novo gráfico de modelo do Substance&#39; com a lista de modelos
+* [UI] Melhorar a consistência das opções de salvamento de imagem no Visualização 2D e no Visualização 3D
 * [UI] Renomear “Link > Malha 3D” para “Link > Cena 3D” no menu contextual do Explorer
 * [UI] Redefinir layout agora se aplica a todas as janelas flutuantes
-* [UI] Usar o rótulo “Exibir saídas na visualização 3D” em menus contextuais para gráficos
-* [Library] Suporte a gráficos de modelos de Substance não atômicos
+* [UI] Usar o rótulo “Exibir saídas no Visualização 3D” em menus contextuais para gráficos
+* [Biblioteca] Oferecer suporte a gráficos de modelos não atômicos do Substance
 * [SBSAR] A descrição das saídas do gráfico de suporte no SBSAR
-* [Shader] Define o valor padrão do Fator de mosaico como 1 para todos os sombreadores
+* [Sombreador] Defina o valor padrão do Fator de mosaico como 1 para todos os sombreadores
 * [IU] Expor widget de 2 botões para parâmetros booleanos
 * [Engine] Atualização para a versão 8.6.4
 * [Steam] Compilação otimizada para o chipset Apple Silicon (Apple M1 / M2)
@@ -131,7 +129,7 @@ Esses dois painéis também podem ser acessados no menu Ajuda.
 **Corrigido:**
 
 * [UI] Resolver problemas de dimensionamento para telas de alto DPI
-* [UI] modelo &#39;$(udim)&#39; ausente da lista na janela de criação
+* [UI] modelo &#39;$(udim)&#39; ausente da lista na janela de fça bake
 * [UI] Falha ao exibir o menu Nó na borda direita da tela (somente macOS)
 * [UI] O botão de extensão no menu Visualização 3D não está visível
 * [IU] O menu de extensão da barra de ferramentas de gráfico está incompleto

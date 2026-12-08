@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Trabalhar com o Função SDF
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '2573'
 ht-degree: 0%
@@ -271,7 +270,7 @@ Em seguida, é possível colar a função copiada do nó do visualizador 3D ness
 Certifique-se de ajustar o parâmetro **Tamanho do quadro delimitador SDF** para corresponder ao [quadro delimitador](#the-bounding-frame) que você estava usando no nó do visualizador 3D e certifique-se de que a forma foi desenhada corretamente.
 
 ![trabalhando-com-sdf-shape-splatter-v2.png](working-with-sdf-functions.resources/working-with-sdf-shape-splatter-v2.png)\
-*respingo de forma v2 com um **tipo de forma**&#x200B;definido como `SDF function`. Observe que o **tamanho do quadro delimitador do SDF**&#x200B;foi ajustado para se ajustar à forma.*
+*respingo de forma v2 com um **tipo de forma**definido como `SDF function`. Observe que o **tamanho do quadro delimitador do SDF**foi ajustado para se ajustar à forma.*
 
 >[!TIP]
 > 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
 breadcrumb-title: ""
 description: Saiba como expor parâmetros em gráficos de composição do Substance 3D Designer para tornar materiais personalizáveis e reutilizáveis.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Exposição de um parâmetro
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 4%
@@ -20,7 +20,7 @@ ht-degree: 4%
 
 A exposição de parâmetros é uma das ferramentas mais poderosas e é essencial para abrir seus gráficos para outros aplicativos, como Substance 3D Painter, Substance 3D Sampler e integrações Substance para o Maya e 3DS Max.
 
-Esta página explica todos os conceitos necessários para começar a expor. É recomendável [que você saiba primeiro o que é uma Instância de Gráfico](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)antes de continuar nesta página. Também é bom ter uma ideia da[diferença entre Publish e Exportação, bem como dos tipos de arquivo envolvidos.](../../../getting-started/overview/overview.md)
+Esta página explica todos os conceitos necessários para começar a expor. É recomendável [que você saiba primeiro o que é uma Instância de Gráfico](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)antes de continuar nesta página. Também é bom ter uma ideia da[diferença entre Publish e Exportação, bem como dos tipos de arquivo envolvidos.](../../../before-you-start/overview/overview.md)
 
 ![Exposição de parâmetros simplificada](exposing-a-parameter.resources/parameters-5.png "Exposição de parâmetros simplificada")
 
@@ -102,7 +102,7 @@ Existem algumas limitações ligadas aos parâmetros de exposição, conforme li
 | --- | --- |
 | [Degradê](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md), [Editor De Curvas](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md), [Fonte](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md), [Histograma De Níveis](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | Requer widgets que não estão disponíveis para os parâmetros criados pelo usuário. |
 
-Outra limitação significativa está relacionada a [parâmetros estáticos](../../../glossary/glossary.md). Não é possível alterá-los em um [ativo publicado do Substance 3D (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
+Outra limitação significativa está relacionada a [parâmetros estáticos](../../../learning-tutorials/essentials/glossary/glossary.md#s). Não é possível alterá-los em um [ativo publicado do Substance 3D (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
 
 Parâmetros estáticos - em oposição aos parâmetros dinâmicos - *não podem ser editados dinamicamente* depois que o gráfico foi *cozido* - isto é, processado para executar seu algoritmo de forma rápida e eficiente. A cozinha ocorre no Designer sempre que o gráfico é *editado* ou *publicado*.
 

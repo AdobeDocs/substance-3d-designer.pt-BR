@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
 breadcrumb-title: ""
 description: Use o nó Mapa de gradiente para mapear valores em tons de cinza para cores usando rampas de gradiente para colorir e aplicar efeitos.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Mapa de gradiente
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -62,20 +61,17 @@ Essa janela oferece controles para editar o gradiente de referência usado pelo 
 
 Ele pode ser aberto a partir das <b>Propriedades</b> do nó do Mapa de gradiente das seguintes maneiras:
 
-* Clique no LMB no botão <b>Editor de Degradê</b>;
-* Clique duas vezes em LMB em um fixar na barra de gradientes. O fixar clicado será então selecionado automaticamente no Editor de Gradiente para que você possa editar seus valores diretamente.
+* Clique no LMB no botão <b>Editor de gradiente</b>;
+* Clique duas vezes em LMB em um fixar na barra de gradientes. O fixar clicado será então selecionado automaticamente no Editor de gradiente para que você possa editar seus valores diretamente.
 
-![Editor de gradiente](gradient-map.resources/image2017-2-17-16-13-5.png "Editor de gradiente")
+![Editor de gradiente](gradient-map.resources/gradient_editor.png "Editor de gradiente")
 
 ### Edição dos fixares de gradiente
 
 As cores e suas posições ao longo do gradiente são controladas por fixares colocados ao longo da barra de gradientes.
 
-Cada fixar define uma cor em sua posição ao longo do gradiente.
-
+Cada fixar define uma cor em sua posição ao longo do gradiente.\
 As partes do gradiente antes e depois do primeiro e do último fixares são definidas com as cores dessas fixares, respectivamente.
-
-![Editor de gradiente - Exibição de gradiente](gradient-map.resources/image2017-2-17-17-27-46.png "Editor de gradiente - Exibição de gradiente")
 
 Os seguintes controles estão disponíveis para editar fixares:
 
@@ -92,7 +88,7 @@ O novo fixar será definido para a cor do gradiente nessa posição.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de Degradê - Adicionar fixar](gradient-map.resources/move-pin.gif "Editor de Degradê - Adicionar fixar")
+![Editor de gradiente - Adicionar fixar](gradient-map.resources/insertpin.gif "Editor de gradiente - Adicionar fixar")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ Segure o LMB e arraste os fixares selecionados ao longo da barra de gradientes p
 
 Você também pode definir a posição de um fixar com um valor numérico selecionando-o e usando o parâmetro <b>Posição</b>. A posição é um valor no intervalo [0;1] em que 0 é o início do gradiente e 1 é o seu fim.
 
-![Editor de gradiente - parâmetro de posição de Fixar](gradient-map.resources/image2015-8-27-13-56-2.png "Editor de gradiente - parâmetro de posição de Fixar")
+![Editor de gradiente - parâmetro de posição do Fixar](gradient-map.resources/pinposition.png "Editor de gradiente - parâmetro de posição do Fixar")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de Degradê - Mover fixar](gradient-map.resources/movepin2.gif "Editor de Degradê - Mover fixar")
+![Editor de gradiente - Mover fixar](gradient-map.resources/movepin.gif "Editor de gradiente - Mover fixar")
 
 </td>
 </tr>
@@ -135,7 +131,7 @@ Selecione os fixares e pressione Delete ou arraste os fixares para fora da barra
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de Degradê - Excluir fixar](gradient-map.resources/removepin.gif "Editor de Degradê - Excluir fixar")
+![Editor de gradiente - Excluir fixar](gradient-map.resources/removepin.gif "Editor de gradiente - Excluir fixar")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ Espelha as posições dos fixares selecionados no gradiente.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de gradiente: inverter posições](gradient-map.resources/invert.gif "Editor de gradiente: inverter posições")
+![Editor de gradiente - Inverter posições](gradient-map.resources/invert.gif "Editor de gradiente - Inverter posições")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ Remove todos os fixares da barra de gradientes.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de gradiente - Limpar tudo](gradient-map.resources/remove.gif "Editor de gradiente - Limpar tudo")
+![Editor de gradiente - Limpar tudo](gradient-map.resources/clearall.gif "Editor de gradiente - Limpar tudo")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ Esse botão remove a saturação das cores definidas nos fixares selecionados.
 ### Modos de interpolação
 
 Após a configuração dos fixares, é possível controlar como as cores fazem a transição de um fixar para o outro usando os modos de interpolação disponíveis:
+
+![Editor de gradiente - Modos de interpolação](gradient-map.resources/interpolationmodes.gif "Editor de gradiente - Modos de interpolação")
 
 +++Linear
 O modo de interpolação padrão: aplica uma interpolação linear simples entre cada fixar, para que o gradiente progrida uniformemente.
@@ -215,9 +213,9 @@ Isso resulta em etapas rígidas entre as cores, e apenas as cores definidas pelo
 
 +++
 
-### seletor de cores
+### Seletor de cores
 
-![Editor de gradiente - Seletor de cores](gradient-map.resources/image2017-2-17-18-21-29.png "Editor de gradiente - Seletor de cores")
+![Editor de gradiente - Seletor de cores](gradient-map.resources/colorpicker.png "Editor de gradiente - Seletor de cores")
 
 O Seletor de cores permite definir uma cor de várias maneiras:
 
@@ -251,7 +249,7 @@ O Seletor de cores permite definir uma cor de várias maneiras:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Seletor de cores - controles deslizantes RGB, HSV e Alpha](gradient-map.resources/image2017-2-17-18-31-41.png "Seletor de cores - controles deslizantes RGB, HSV e Alpha")
+  ![Seletor de cores - controles deslizantes RGB, HSV e Alpha](gradient-map.resources/sliders.png "Seletor de cores - controles deslizantes RGB, HSV e Alpha")
 
   </td>
   </tr>
@@ -268,7 +266,7 @@ O Seletor de cores permite definir uma cor de várias maneiras:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Seletor de Cores - Escolher na tela](gradient-map.resources/pick.gif "Seletor de Cores - Escolher na tela")
+  ![Seletor de cores - Escolher na tela](gradient-map.resources/pick.gif "Seletor de cores - Escolher na tela")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ A metade inferior exibe a cor usada anteriormente. Clique duas vezes no LMB para
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![Seletor de cores - Reverter cor](gradient-map.resources/image2015-8-27-14-40-39.png "Seletor de cores - Reverter cor")
+![Seletor de cores - Reverter cor](gradient-map.resources/revertcolor.png "Seletor de cores - Reverter cor")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ Além disso, os seguintes recursos estão disponíveis abaixo da miniatura de co
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Seletor de Cores - Botões](gradient-map.resources/invert2.gif "Seletor de Cores - Botões")
+![Seletor de cores - Botões](gradient-map.resources/colorthumb_buttons.gif "Seletor de cores - Botões")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ Além disso, os seguintes recursos estão disponíveis abaixo da miniatura de co
 
 O Conta-gotas de gradiente é um dos recursos mais úteis que esse nó oferece, pois você pode criar gradientes complexos apenas desenhando uma linha em uma imagem de referência.
 
-![Editor de Degradê - Seletor de Degradê](gradient-map.resources/pickgradient.gif "Editor de Degradê - Seletor de Degradê")
+![Editor de gradiente - Seletor de gradiente](gradient-map.resources/gradient_eyedropper.gif "Editor de gradiente - Seletor de gradiente")
 
 O controle deslizante <b>Precisão</b> ajudará você a ajustar o gradiente recém-criado aumentando ou diminuindo o número de teclas: quanto mais baixos forem os valores, mais preciso será o gradiente que corresponderá aos valores escolhidos.
 

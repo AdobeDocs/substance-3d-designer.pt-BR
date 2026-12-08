@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
+breadcrumb-title: ""
 description: Use ferramentas de alinhamento de nó para organizar e alinhar nós na visualização de gráfico para gráficos mais claros e legíveis.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The graph view > Node alignment tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Ferramentas de alinhamento de nó
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: a43ec663c271976e3f472d62026083a04333a401
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '519'
 ht-degree: 1%
-
 ---
-
 
 # Ferramentas de alinhamento de nó
 
@@ -46,26 +44,23 @@ Os nós podem ser alinhados horizontal e verticalmente, com três modos para cad
 
 <b>![](node-alignment-tools.resources/node-alignment-h-right.png) Direita:</b> Alinhe o lado direito dos nós selecionados ao lado direito do nó mais à direita.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nó: esquerda](node-alignment-tools.resources/node-alignment-left.gif "Ferramentas de alinhamento de nó: esquerda"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nó: esquerda](node-alignment-tools.resources/node-alignment-left.gif "Ferramentas de alinhamento de nó: esquerda"){zoomable="yes"}\
 *Esquerda*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nó: centralizar](node-alignment-tools.resources/node-alignment-center.gif "Ferramentas de alinhamento de nó: centralizar"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nó: centralizar](node-alignment-tools.resources/node-alignment-center.gif "Ferramentas de alinhamento de nó: centralizar"){zoomable="yes"}\
 *Centro*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nó: direita](node-alignment-tools.resources/node-alignment-right.gif "Ferramentas de alinhamento de nó: direita"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nó: direita](node-alignment-tools.resources/node-alignment-right.gif "Ferramentas de alinhamento de nó: direita"){zoomable="yes"}\
 *Direita*
 
 </td>
@@ -80,26 +75,23 @@ Os nós podem ser alinhados horizontal e verticalmente, com três modos para cad
 
 <b>![](node-alignment-tools.resources/node-alignment-v-bottom.png) Inferior:</b> Alinhe o lado inferior dos nós selecionados ao lado inferior do nó mais inferior.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nó: superior](node-alignment-tools.resources/node-alignment-top.gif "Ferramentas de alinhamento de nó: superior"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nó: superior](node-alignment-tools.resources/node-alignment-top.gif "Ferramentas de alinhamento de nó: superior"){zoomable="yes"}\
 *Superior*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nó: intermediárias](node-alignment-tools.resources/node-alignment-middle.gif "Ferramentas de alinhamento de nó: intermediárias"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nó: intermediárias](node-alignment-tools.resources/node-alignment-middle.gif "Ferramentas de alinhamento de nó: intermediárias"){zoomable="yes"}\
 *Meio*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nós: parte inferior](node-alignment-tools.resources/node-alignment-bottom.gif "Ferramentas de alinhamento de nós: parte inferior"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nós: parte inferior](node-alignment-tools.resources/node-alignment-bottom.gif "Ferramentas de alinhamento de nós: parte inferior"){zoomable="yes"}\
 *Inferior*
 
 </td>
@@ -112,7 +104,7 @@ A <b>opção ![](node-alignment-tools.resources/node-alignment-stack.png)Empilha
 
 Quando ativado, os nós serão movidos o mais longe possível para a posição de referência até que colidam com outro nó na seleção. Isso os empilha efetivamente no eixo selecionado com uma margem de uma célula de grade média entre cada nó.
 
-![Ferramentas de alinhamento de nó: empilhamento](node-alignment-tools.resources/node-alignment-stacking.gif "Ferramentas de alinhamento de nó: empilhamento"){zoomable="yes"}
+![Ferramentas de alinhamento de nó: empilhamento](node-alignment-tools.resources/node-alignment-stacking.gif "Ferramentas de alinhamento de nó: empilhamento"){width="80%" zoomable="yes"}
 
 ## Distribuições
 
@@ -128,35 +120,33 @@ Quando vários nós têm seus centros perfeitamente alinhados no eixo selecionad
 
 Observe que quando o tamanho total dos nós selecionados é maior que o espaço disponível no eixo selecionado, pode ocorrer sobreposição.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nó: distribuição horizontal](node-alignment-tools.resources/node-alignment-distribute-h.gif "Ferramentas de alinhamento de nó: distribuição horizontal"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nó: distribuição horizontal](node-alignment-tools.resources/node-distribution-h.gif "Ferramentas de alinhamento de nó: distribuição horizontal"){zoomable="yes"}\
 *Horizontalmente*
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Ferramentas de alinhamento de nó: distribuição vertical](node-alignment-tools.resources/node-alignment-distribute-v.gif "Ferramentas de alinhamento de nó: distribuição vertical"){zoomable="yes"}
-
+![Ferramentas de alinhamento de nó: distribuição vertical](node-alignment-tools.resources/node-distribution-v.gif "Ferramentas de alinhamento de nó: distribuição vertical"){zoomable="yes"}\
 *Verticalmente*
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ## Ajuste de grade
 
 A ação <b>Encaixar (S) ![](node-alignment-tools.resources/node-alignment-snap.png)</b> move cada nó selecionado para que o canto superior esquerdo fique no ponto mais próximo da grade média.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Ferramentas de alinhamento de nó: ajuste de grade](node-alignment-tools.resources/node-alignment-snapping.gif "Ferramentas de alinhamento de nó: ajuste de grade"){zoomable="yes"}
 

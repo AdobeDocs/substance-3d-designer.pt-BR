@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Saiba como trabalhar com caminhos e ferramentas de linha flexível para criar padrões processuais e formas orgânicas em seus gráficos.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Trabalhar com Ferramentas de linha flexível de caminho
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ Cada um pode criar formas fechadas ou abertas.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Saída do nó
 
@@ -43,7 +42,7 @@ Os nós geram imagens que carregam <b>dados codificados</b> representando caminh
 Por exemplo, a imagem à direita representa a saída de imagem por um nó [Polígono de caminhos](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Saída do polígono dos caminhos](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "Saída do polígono dos caminhos")
 
@@ -57,7 +56,7 @@ Portanto, as imagens que produzem não são diretamente utilizáveis como um ele
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### interação com o Visualização 2D
 
@@ -66,7 +65,7 @@ Um número significativo de nós no conjunto de ferramentas oferece a capacidade
 Por exemplo, os nós de geração de spline, como [Spline (Cúbico)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) ou [Spline (Quadrático Polar)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md), permitem mover os pontos de controle das splines. Para caminhos, o [Transformo Quad no Caminho](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) tem controles semelhantes quando selecionado.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Cúbico de spline em Visualização 2D](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "Cúbico de spline em Visualização 2D")
 
@@ -108,7 +107,7 @@ Processamento mais complexo pode ser feito em cada ponto de um caminho com a aju
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Nó de visualização de caminhos
 
@@ -118,7 +117,7 @@ Este nó não tem saídas. Clique duas vezes no LMB no nó para exibir a visuali
 Caminhos separados têm uma cor única na visualização para diferenciar cada caminho com facilidade.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Nó de visualização de caminhos](working-with-path-and-spline-tools.resources/paths_preview_node.png "Nó de visualização de caminhos")
 

@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
+breadcrumb-title: ""
 description: Acesse os nós de filtro no Substance 3D Designer para aplicar efeitos, ajustes, transformas e operações de processamento ao textura.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Filtros
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 6c55ac0f1f6da5bc5683a34a4eca174f978eac64
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '185'
+source-wordcount: '169'
 ht-degree: 1%
-
 ---
-
 
 # Filtros
 
@@ -41,6 +39,8 @@ Os filtros são uma das categorias principais mais usadas. Além da categoria [N
 * [Transformas](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/transforms.md)\
   Operações avançadas (matemáticas) de transformação de espaço 2D.
 
->[!NOTE]
->
-> Um arquivo de projeto que demonstra uma configuração simples para um filtro *personalizado* está disponível na seção [Gráficos de composição de Substance de amostra](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) desta documentação.
+## Projeto de amostra para filtros personalizados
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

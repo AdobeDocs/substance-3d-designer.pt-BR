@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
 breadcrumb-title: ""
 description: Use o nó SVG para importar e renderizar gráficos vetoriais SVG como texturas para criar elementos gráficos escalonáveis.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ Você pode criar o nó do zero ou soltar um arquivo de SVG na visualização Gr�
 |  |  |
 | --- | --- |
 | <b>Modo de cores</b> *Booleano* | Determina o tipo de saída do nó, para retornar em cor ou em escala de cinza. |
-| <b>Cor do plano de fundo</b> *Cores/Tons de Cinza* | Define a cor de fundo da imagem de saída para usar em áreas não cobertas por uma forma vetorial.   *É substituído pela entrada &#39;[Background](#inputs)&#39; quando essa entrada está conectada.* |
+| <b>Cor do plano de fundo</b> *Cores/Tons de Cinza* | Define a cor de fundo da imagem de saída para usar em áreas não cobertas por uma forma vetorial.   *É substituído pela entrada &#39;[Background](#input-connectors)&#39; quando essa entrada está conectada.* |
 | <b>Caminho do recurso PKG</b> *Cadeia de Caracteres* | Caminho para o [recurso SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) que está sendo referenciado pelo nó.   É recomendável não digitar manualmente, mas copiar um recurso do explorador e colá-lo no campo de texto de parâmetro ou arrastar e soltar um recurso de bitmap diretamente do [Explorador](../../../../interface/the-explorer-window/the-explorer-window.md) para o nó SVG no gráfico. |
 
 ## Ferramentas de edição de vetor

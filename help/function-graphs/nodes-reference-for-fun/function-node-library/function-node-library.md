@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
 breadcrumb-title: ""
 description: Acesse gráficos de funções de Substance pré-fabricadas como nós de instância para acelerar o fluxo de trabalho e aprimorar os recursos.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Biblioteca de nós de função
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -22,17 +22,15 @@ Além dos [nós atômicos](../../../function-graphs/nodes-reference-for-fun/atom
 
 Essas ferramentas são organizadas em várias categorias:
 
-<a name="sdf-functions"></a>
-
 ## Funções SDF
 
 Estes nós permitem criar Funções SDF que podem ser usadas para gerar formas 3D nos nós [respingo de forma v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) e [visualizador 3d](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md), usando seus parâmetros de **Função SDF** dedicados.
 
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -148,14 +146,14 @@ Estes nós permitem criar Funções SDF que podem ser usadas para gerar formas 3
 [Definir aspereza](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
-
-<a name="comparison"></a>
 
 ## Comparação
 
@@ -177,8 +175,6 @@ Diferente de float4
 
 </td>
 <td style="border: 0;" valign="top">
-
-<a name="conversion"></a>
 
 ## Conversão
 
@@ -209,15 +205,11 @@ Gira para graus
 </td>
 <td style="border: 0;" valign="top">
 
-<a name="constant"></a>
-
 ## Constante
 
 2 Pi
 
 Pi
-
-<a name="parity"></a>
 
 ## Paridade
 
@@ -228,14 +220,14 @@ Contagem ímpar
 Teste de paridade
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="maths"></a>
-
 ## Matemáticas
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -312,14 +304,14 @@ Etapa
 Truncar flutuação
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="color"></a>
-
 ## Cor
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -398,14 +390,14 @@ Agx tonemapper (aprox)
 Hejl tonemapper
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="transformation"></a>
+<td style="border: 0;" valign="top">
 
 ## Transformação
 
@@ -430,13 +422,11 @@ Matriz de escala
 Matriz de blocos
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="random"></a>
+<td style="border: 0;" valign="top">
 
 ## Aleatória
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -463,29 +453,29 @@ Aleatório global
 
 Distribuição normal
 
-Uniforme aleatório &lbrack;-1, 1&lbrack;
+Uniforme aleatório [-1, 1[
 
-Uniforme aleatório &lbrack;a, b&lbrack;
+Uniforme aleatório [a, b[
 
-Flutuação uniforme aleatória2 &lbrack;a, b&lbrack;
+Flutuação uniforme aleatória2 [a, b[
 
-Flutuação uniforme aleatória3 &lbrack;a, b&lbrack;
+Flutuação uniforme aleatória3 [a, b[
 
-Flutuação uniforme aleatória4 &lbrack;a, b&lbrack;
-
-</td>
-</tr>
-</table>
+Flutuação uniforme aleatória4 [a, b[
 
 </td>
 </tr>
 </table>
 
-<table>
+</td>
+<td style="border: 0;" valign="top">
+</td>
+</tr>
+</table>
+
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="easings"></a>
+<td style="border: 0;" valign="top">
 
 ## Atenuações
 
@@ -532,13 +522,11 @@ Afastar o pincel
 Afastar seno
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="various"></a>
+<td style="border: 0;" valign="top">
 
 ## Vários
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -603,6 +591,8 @@ Alternar entradas inteiras4 8
 </tr>
 </table>
 
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>

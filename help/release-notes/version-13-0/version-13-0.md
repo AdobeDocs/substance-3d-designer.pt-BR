@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/release-notes/version-13-0.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-13-0.html"
 breadcrumb-title: ""
 description: Consulte as notas de versão do Substance 3D Designer versão 13.0 para saber mais sobre novos nós, Substance Engine 9.0 e nós do portal.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versão 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
@@ -35,7 +35,7 @@ Esta versão 13.0 traz muito conteúdo novo. Você encontrará principalmente du
 * As [Ferramentas de linha flexível](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md) são uma coleção de nós para gerar e ajustar splines, bem como usá-las para mapear, espalhar ou deformar imagens.
 * As [ferramentas de caminho](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md) são outro conjunto de nós para extrair, na forma de uma lista de segmentos, contornos de uma máscara e depois editá-los e aprimorá-los.
 
-Todos esses nós oferecerão muitas possibilidades e terão, com certeza, muitas aplicações criativas. Confira a seção sobre [trabalhando com Caminhos e Ferramentas de linha flexível](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) para obter um tour pelos conceitos importantes a serem compreendidos para se familiarizar com esse conjunto de ferramentas.
+Todos esses nós oferecerão muitas possibilidades e terão, com certeza, muitas aplicações criativas. Confira a seção sobre [trabalhando com Caminhos e Ferramentas de linha flexível](../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) para obter um tour pelos conceitos importantes a serem compreendidos para se familiarizar com esse conjunto de ferramentas.
 
 ![Material que usa splines](version-13-0.resources/Splines.png "Material que usa splines")
 

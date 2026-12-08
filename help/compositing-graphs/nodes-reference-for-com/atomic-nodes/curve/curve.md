@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: Use o nó Curva para ajustar os valores de textura usando curvas personalizáveis para um controle preciso de cor e brilho.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Curva
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 2%
 ---
 
@@ -79,31 +78,29 @@ Para obter resultados precisos, os nós curvos oferecem modos diferentes para ca
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png) Redefina o modo de ponto para o valor padrão.
+![](curve.resources/reset.png){width="20px"} Redefina o modo de ponto para o valor padrão.
 
-![](curve.resources/image2017-2-17-14-12-6.png) Bloqueie/desbloqueie os 2 manipuladores de bézier para que o usuário possa movê-los juntos ou independentemente.
+![](curve.resources/lock.png){width="20px"} Bloqueie/desbloqueie os 2 manipuladores de bézier para que o usuário possa movê-los juntos ou independentemente.
 
-![](curve.resources/image2017-2-17-14-14-0.png) Ambos os lados do ponto são controlados por um manipulador de Bezier.
+![](curve.resources/bezier_both.png){width="20px"} Ambos os lados do ponto são controlados por um manipulador de Bezier.
 
-![](curve.resources/image2017-2-17-14-16-22.png) O lado direito do ponto é controlado por um manipulador de Bezier enquanto o lado esquerdo permanece plano.
+![](curve.resources/bezier_r.png){width="20px"} O lado direito do ponto é controlado por um manipulador de Bezier enquanto o lado esquerdo permanece plano.
 
-![](curve.resources/image2017-2-17-14-18-25.png) O lado esquerdo do ponto é controlado por um manipulador de Bezier enquanto o lado direito permanece plano.
+![](curve.resources/bezier_l.png){width="20px"} O lado esquerdo do ponto é controlado por um manipulador de Bezier enquanto o lado direito permanece plano.
 
-![](curve.resources/image2017-2-17-14-19-32.png) Os lados do ponto permanecem planos
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"} Os lados do ponto permanecem planos
 
 ### Mostrar histograma de entrada
 
-Você pode mostrar/ocultar o histograma de sua entrada apenas clicando em ![](curve.resources/image2017-2-17-14-50-13.png)
+Você pode mostrar/ocultar o histograma de sua entrada clicando em ![](curve.resources/histogram.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### Controle de cada canal individualmente (entrada de cores)
 
@@ -118,44 +115,26 @@ Basta selecionar a curva que deseja ajustar na lista suspensa localizada na part
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-No modo de curva de RGB, você pode ocultar/mostrar as curvas de canais individuais pressionando/despressionando ![](curve.resources/image2017-2-17-14-55-0.png):
+No modo de curva de RGB, você pode alternar as curvas de canais individuais clicando em ![](curve.resources/channels.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### Alinhamento, espelhamento e inversão
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 Se você clicar com o botão direito do mouse na vista de curva, irá obter mais algumas opções.
 
-<b>Alinhar parte superior:</b> alinhe os pontos selecionados horizontalmente com o mais alto.
-
-<b>Alinhar ao meio:</b> alinhe os pontos selecionados horizontalmente ao height médio da seleção.
-
-<b>Alinhar abaixo:</b> alinhe os pontos selecionados horizontalmente com o mais baixo.
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>Distribuir horizontalmente/verticalmente:</b> Distribuir os pontos no eixo selecionado
-
-<b>Virar horizontalmente/verticalmente:</b> vire os pontos selecionados de acordo com o eixo selecionado.
-
-<b>Espelhar horizontalmente/verticalmente:</b> espelha a curva inteira, de acordo com o eixo selecionado
+* **Alinhar parte superior:** alinhe os pontos selecionados horizontalmente com o mais alto.
+* **Alinhar ao meio:** alinhe os pontos selecionados horizontalmente ao height médio da seleção.
+* **Alinhar abaixo:** alinhe os pontos selecionados horizontalmente com o mais baixo.
+* **Distribuir horizontalmente/verticalmente:** Distribuir os pontos no eixo selecionado
+* **Virar horizontalmente/verticalmente:** vire os pontos selecionados de acordo com o eixo selecionado.
+* **Espelhar horizontalmente/verticalmente:** espelha a curva inteira, de acordo com o eixo selecionado
 
 ### Atalhos de teclado
 
@@ -170,7 +149,7 @@ Desenhe uma caixa de seleção.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ Restringir o movimento nos eixos X ou Y.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ Quebre temporariamente as alças para movê-las de forma independente.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### Ajustar o enquadramento da curva
 
 Ao ajustar os manipuladores, você pode estar no caso em que um manipulador está passando sobre a visualização da curva.
 
-Nesse caso, você pode usar o botão ![](curve.resources/image2017-2-20-19-11-53.png) para ajustar o tamanho ao conteúdo.
+Nesse caso, você pode usar o botão ![](curve.resources/fit.png){width="20px"} para ajustar o tamanho ao conteúdo.
 
-O botão ![](curve.resources/image2017-2-20-19-12-45.png) redefine o nível de zoom como 1
+O botão ![](curve.resources/frame.png){width="20px"} redefine o nível de zoom como 1.
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## Conectores de entrada
 

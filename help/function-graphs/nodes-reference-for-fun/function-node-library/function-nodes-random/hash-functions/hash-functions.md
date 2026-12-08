@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
+breadcrumb-title: ""
 description: Use funções hash em gráficos de função para gerar valores aleatórios determinísticos com base em coordenadas de entrada.
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Function node library > Random > Hash
@@ -8,28 +8,26 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Funções de hash
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 1%
-
+source-wordcount: '156'
+ht-degree: 2%
 ---
-
 
 # Funções de hash
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Nó de hash: ícone](hash-functions.resources/hash-icon.png "Nó de hash: ícone"){width="200px"}
 
 <b>Em:</b> Funções > Aleatório
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrição
 
@@ -45,7 +43,7 @@ Quando um nó Hash gera um valor de vários componentes, cada componente tem um 
 
 Versões disponíveis, com seu tipo de entrada e tipo de saída:
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -72,20 +70,21 @@ Versões disponíveis, com seu tipo de entrada e tipo de saída:
 
 ## Conectores de entrada
 
-|  |  |
-| --- | --- |
-| <b>Entrada</b> | O valor usado como uma semente para calcular a saída pseudo-aleatória. |
+| Nome | Descrição |
+| :-- | :-- |
+| **Entrada** | O valor usado como uma semente para calcular a saída pseudo-aleatória. |
 
 ## Exemplos
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
 ![Exemplo de hash 14](hash-functions.resources/hash14-example.png "Exemplo de hash 14"){zoomable="yes"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
+
 
 ![Exemplo de hash 32](hash-functions.resources/hash32-example.png "Exemplo de hash 32"){zoomable="yes"}
 

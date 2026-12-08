@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/customizing-your-workspace.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/customizing-your-workspace.html"
+breadcrumb-title: ""
 description: Saiba como personalizar seu espaço de trabalho no Substance 3D Designer para otimizar suas preferências de fluxo de trabalho e layout.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Customizing your workspace
@@ -8,27 +8,25 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Personalizar sua área de trabalho
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '820'
 ht-degree: 0%
-
 ---
-
 
 # Personalizar sua área de trabalho
 
 Esta página apresenta as maneiras de organizar os painéis na interface de usuário do [Adobe Substance 3D Designer](https://www.adobe.com/br/products/substance3d-designer.html) e aproveitar seus recursos para aprimorar seus fluxos de trabalho.
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
-
 ## Menu Janelas
 
 Esse menu permite gerenciar os principais elementos da interface do usuário do Designer. Cada opção está descrita na seção <b>Windows</b> de [esta página](../the-main-toolbar/the-main-toolbar.md) sobre a barra de ferramentas principal. Aqui, forneceremos conceitos adicionais relacionados a este menu.
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70.00%" style="border: 0;" valign="top">
 
 ### Exibir/ocultar uma exibição
 
@@ -44,27 +42,31 @@ As opções <b>Novo Explorer</b>, <b>Nova exibição 3D</b> e <b>Nova exibição
 * Se as docas vazias *não* estiverem disponíveis, uma *nova doca* será criada para manter a nova exibição
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![Menu do Windows](customizing-your-workspace.resources/windows-menu-1.png "Menu do Windows")
+![Menu do Windows](customizing-your-workspace.resources/windows-menu-1.png "Menu do Windows"){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-## Redimensionando encaixes
++++ Redimensionando encaixes
 
 As docas podem ser redimensionadas movendo qualquer uma de suas bordas. Outras docking stations serão redimensionadas dinamicamente para se ajustarem.
 
 ![Redimensionando docas](customizing-your-workspace.resources/interface-customisation-resize.gif "Redimensionando docas")
 
-## Movendo docas
++++
+
++++ Movendo docas
 
 Qualquer encaixe pode ser movido pela janela principal usando sua *barra de título*. Dependendo do local para o qual o encaixe é movido, ele será redimensionado para se ajustar.
 
 ![Movendo docas](customizing-your-workspace.resources/interface-customisation-move.gif "Movendo docas")
 
-## Tabulação de encaixes
++++
+
++++ Tabulação de encaixes
 
 As docas podem ser empilhadas em tabulações. Isso é útil para salvar o espaço na tela ou agregar exibições que se relacionam entre si de alguma forma.
 
@@ -72,7 +74,9 @@ Você pode tabular encaixes movendo um encaixe usando sua barra de título *sobr
 
 ![Docas de tabulação](customizing-your-workspace.resources/interface-customisation-tab.gif "Docas de tabulação")
 
-## Desencaixando
++++
+
++++ Desencaixando
 
 Um encaixe pode ser desencaixado em uma *janela flutuante*, que pode ser redimensionada e movida para fora da janela principal, inclusive para outro monitor.
 
@@ -81,9 +85,12 @@ Isso pode ser feito de duas maneiras:
 * Movendo o encaixe usando sua *barra de título* e colocando-o *fora da janela principal* ou em uma área da janela principal que *não é um encaixe*. Você pode reencaixar este encaixe movendo-o em outro encaixe *na janela principal* ou clicando no botão <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Reencaixar</b>;
 * Clique no botão <b>![](customizing-your-workspace.resources/dock-icons-undock.png) Desencaixar</b>. Um encaixe desencaixado com este método pode *apenas* ser reencaixado clicando no botão <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Reencaixar</b>.
 
+
 ![Desencaixando](customizing-your-workspace.resources/interface-customisation-undock.gif "Desencaixando")
 
-## Maximização de encaixes
++++
+
++++ Maximização de encaixes
 
 Qualquer encaixe pode ser maximizado para se ajustar à área ou à sua *janela pai*:
 
@@ -116,7 +123,9 @@ As docking stations maximizadas podem ser minimizadas no tamanho e local em que 
 
 ![Maximizando encaixes](customizing-your-workspace.resources/interface-customisation-maximise.gif "Maximizando encaixes")
 
-## Fixação de encaixes
++++
+
++++ Fixação de encaixes
 
 Fixar um encaixe *evita que ele seja populado* com outro conteúdo ou uma exibição diferente.
 
@@ -134,7 +143,9 @@ A fixação de encaixes proporciona os seguintes recursos:
 
 ![Fixando docas](customizing-your-workspace.resources/interface-customisation-pin.gif "Fixando docas")
 
-## Fechando docas
++++
+
++++ Fechando docas
 
 Qualquer encaixe pode ser fechado clicando no botão ![](customizing-your-workspace.resources/dock-icons-close.png) <b>Fechar</b>.
 
@@ -145,3 +156,5 @@ Toda a interface de usuário pode ser redefinida para seu layout padrão abrindo
 Seu estado de exibição também será redefinido, o que significa que as docas fechadas podem ser *reabertas* (por exemplo, exibição 3D) e as docas exibidas podem ser *fechadas* (por exemplo, Console, Gerenciador de dependências, docas criadas por plug-ins).
 
 ![Redefinir layout](customizing-your-workspace.resources/interface-customisation-reset.gif "Redefinir layout")
+
++++

@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-warp.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-warp.html"
+breadcrumb-title: ""
 description: Use o nó Distorção de caminhos para distorcer texturas ao longo de curvas de caminho para criar padrões curvos e orgânicos.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Warp
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Distorção de caminhos
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '215'
 ht-degree: 2%
-
 ---
-
 
 # Distorção de caminhos
 
@@ -54,7 +52,7 @@ Deforme os Caminhos de entrada de acordo com a <b>Entrada de gradiente</b>. (Mes
 
 |  |  |
 |:---|:---|
-| <b>Caminhos</b> <i>Cor</i> | Os caminhos transformados. Você pode usar [Visualizar Caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para ter uma ideia do que o resultado representa, usar outro nó de processamento de Caminhos ou inseri-lo em um [Caminhos para Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para processá-lo posteriormente como Splines. |
+| <b>Caminhos</b> <i>Cor</i> | Os caminhos transformados. Você pode usar a [visualização de caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para ter uma ideia do que o resultado representa, usar outro nó de processamento de Caminhos ou inseri-lo em um [Caminho para Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para processá-lo posteriormente como Splines. |
 
 <a name="parameters"></a>
 
@@ -62,7 +60,7 @@ Deforme os Caminhos de entrada de acordo com a <b>Entrada de gradiente</b>. (Mes
 
 |  |  |
 |:---|:---|
-| <b>Intensidade</b> <i>Flutuante</i> | O parâmetro <b>Intensidade</b> define a intensidade da distorção. |
+| <b>Intensidade</b> <i>Precisão decimal</i> | O parâmetro <b>Intensidade</b> define a intensidade da distorção. |
 | <b>Número de etapas</b> <i>Inteiro</i> | Use um valor mais alto para distorcer os caminhos de entrada em vários incrementos pequenos.<br>Isso pode impedir que o caminho se cruze, especialmente ao usar valores altos de <b>Intensidade</b>. |
 
 ## Exemplos

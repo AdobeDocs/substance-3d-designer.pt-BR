@@ -1,24 +1,24 @@
 ---
 title: Definir aspereza
 description: Defina a aspereza do material de uma cena de SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '84'
-ht-degree: 2%
+source-wordcount: '86'
+ht-degree: 4%
 ---
 
 # Definir aspereza
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Definir ícone de aspereza](set-roughness.png "Definir aspereza")
 
-<b>Em:</b> Funções 3D > Material
+**Em:** Funções 3D > Material
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrição
 
@@ -32,14 +32,14 @@ Este valor pode ser recuperado para todas as formas de SDF espalhadas na saída 
 
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
+| Nome | Descrição |
 | --- | --- |
-| <b>Cena SDF</b> *Precisão decimal* | A cena do SDF de entrada. |
-| <b>Aspereza</b> *Precisão decimal* | O valor de aspereza a ser definido. |
+| **Cena SDF** *Precisão decimal* | A cena do SDF de entrada. |
+| **Aspereza** *Precisão decimal* | O valor de aspereza a ser definido. |
 
 
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/getting-started/activation-and-licenses.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/activation-and-licenses.html"
 breadcrumb-title: ""
 description: Saiba como ativar e gerenciar licenças do Substance 3D Designer para acessar todos os recursos e capacidades.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Ativação e licenças
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 0%
@@ -23,7 +22,7 @@ O processo de ativação depende de onde você adquiriu ou tem acesso ao Designe
 
 | Edição | Processo de ativação |
 |:-----------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Creative Cloud para desktop (CCD) | Instale o produto pelo aplicativo da CCD e inicie-o. Acesse estas páginas se você tiver problemas com sua licença: [Os aplicativos não serão iniciados devido a um erro de assinatura](https://helpx.adobe.com/br/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) / [Ajuda para conta, planos e faturamento](https://helpx.adobe.com/br/account/individual.html) |
+| Creative Cloud para desktop (CCD) | Instale o produto pelo aplicativo da CCD e inicie-o. Acesse estas páginas se você tiver problemas com sua licença: [Os aplicativos não serão iniciados devido a um erro de assinatura](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) / [Ajuda para conta, planos e faturamento](https://helpx.adobe.com/account/individual.html) |
 | Vapor | Inicie o produto diretamente da biblioteca do Steam. |
 | Substance (autônomo) | Consulte o processo de ativação descrito abaixo. |
 

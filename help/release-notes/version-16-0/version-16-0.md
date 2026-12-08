@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versão 16.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '2246'
 ht-degree: 0%
@@ -115,7 +115,7 @@ O [respingo de forma v2 para máscara](../../compositing-graphs/nodes-reference-
             <p>Os <b>parafusos enferrujados</b> <a href="../../compositing-graphs/creating-compositing-gra/material-samples/material-samples.md">amostra de material</a> estão disponíveis para pular a família de nós Shape splatter v2 e seus recursos.</p><p>O gráfico é organizado e anotado para guiá-lo através de sua estrutura, configurações de nó e técnicas.</p><p>Ele também é <i>totalmente editável</i>. Portanto, pode ser usado como uma sandbox para obter uma compreensão mais prática do conjunto de ferramentas Shape splatter v2. Você pode criar quantos gráficos de amostra quiser, portanto, fique à vontade para brincar.</p>
         </td>
         <td style="border: none; width: 20%; vertical-align: top; text-align: right">
-            <img src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Recurso de quadro delimitador do nó do visualizador 3D, para Função SDF." />
+            <img src="../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Recurso de quadro delimitador do nó do visualizador 3D, para Função SDF." />
         </td>
     </tr>
 </table>
@@ -144,9 +144,9 @@ As Funções SDF envolvem uma [nova família de nós](../../function-graphs/node
 
 >[!INFO]
 > 
-> Vá para a página [Trabalhando com o Função SDF](../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md) para começar a trabalhar com esses nós.
+> Vá para a página [Trabalhando com o Função SDF](../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md) para começar a trabalhar com esses nós.
 
-<img style="display: block; margin: auto" src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="Função SDF nós" />
+<img style="display: block; margin: auto" src="../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="Função SDF nós" />
 
 Nós leves com ícones claros e legíveis tornam a criação de Funções SDF 3D mais fácil do que você pode pensar, especialmente com esta próxima adição ao conjunto de ferramentas...
 

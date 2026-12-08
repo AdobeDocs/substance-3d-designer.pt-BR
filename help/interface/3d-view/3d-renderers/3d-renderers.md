@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/3d-view/3d-renderers.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/3d-renderers.html"
+breadcrumb-title: ""
 description: Escolha entre os renderizadores rasterizador e pathtracer na visualização 3D para obter diferentes qualidade e desempenho de visualização.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > 3D renderers
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Renderizadores 3D
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1632'
+source-wordcount: '1638'
 ht-degree: 7%
-
 ---
-
 
 # Renderizadores 3D
 
-A visualização 3D oferece quatro renderizadores:
+O Visualização 3D oferece quatro renderizadores:
 
-* Duas versões do renderizador 3D interno Adobe: o Rasterizador para visualização em tempo real com suporte para sombras e o GPU Pathtracer para renderização precisa de sombras, reflexos, propriedades de material complexas e muito mais.
+* Duas versões do renderizador 3D interno Adobe: o Rasterizador para visualização em tempo real com suporte para sombras e o rastreador de caminho de GPU para renderização precisa de sombras, reflexos, propriedades de material complexas e muito mais.
 * Dois renderizadores de terceiros obsoletos: OpenGL e NVIDIA&#39;s Iray.
 
 >[!NOTE]
@@ -33,7 +31,7 @@ A visualização 3D oferece quatro renderizadores:
 > 
 > Você pode encontrar drivers aqui: [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us) [AMD](https://www.amd.com/en/support) [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
-+++ Comparação entre Rasterizador / GPU pathtracer
++++ Comparação de rastreador de caminho de Rasterizador / GPU
 
 <table>
   <tr>
@@ -43,16 +41,16 @@ A visualização 3D oferece quatro renderizadores:
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathtracer-2">
-      <br><i>GPU Pathtracer</i>
+      <br><i>Rastreador de caminho de GPU</i>
     </td>
   </tr>
 </table>
 
 +++
 
-O renderizador Adobe 3D foi criado inteiramente para suportar tecnologias modernas, como a linguagem de sombreamento [MaterialX](https://materialx.org/) e a descrição de cena do [USD](https://openusd.org/release/index.html), e está pronto para oferecer consistência visual total em todo o ecossistema Substance 3D.
+O renderizador Adobe 3D foi criado inteiramente para suportar tecnologias modernas, como a linguagem de sombreamento [MaterialX](https://materialx.org/) e a descrição de cena [USD](https://openusd.org/release/index.html), e está pronto para oferecer consistência visual total em todo o ecossistema Substance 3D.
 
-Graças à sua dependência do USD, ele pode aproveitar o [plug-in USDFileFormat](https://github.com/adobe/USD-Fileformat-plugins) do Adobe para importar muitos formatos de cena 3D, como FBX e GLTF, e renderizar essas cenas completamente, incluindo materiais, texturas, câmeras e luzes.
+Graças à sua confiança no USD, ele pode aproveitar o [plug-in AdobeFileFormat](https://github.com/adobe/USD-Fileformat-plugins) para importar muitos formatos de cena 3D, como FBX e GLTF, e renderizar essas cenas completamente, incluindo materiais, texturas, câmeras e luzes.
 
 +++ Importação de cena: Rasterizador vs. OpenGL
 
@@ -106,8 +104,8 @@ Graças à sua dependência do USD, ele pode aproveitar o [plug-in USDFileFormat
 |                               |                                                                                                                                                              |
 |-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Booleano **Habilitado** | Alterna o plano do solo na cena renderizada. |
-| **Height** flutuante | Controla o deslocamento do height do plano do solo.   Se for criado, espera-se que o valor tenha a polarização apropriada inserida, com base na escala da cena. |
-| **Intensidade da sombra** flutuante | Quando as sombras estão ativadas, controla a opacidade das sombras projetadas no plano do solo, de 0,0 (sem sombras) a 1,0 (sombras completas). |
+| Precisão decimal **Height** | Controla o deslocamento do height do plano do solo.   Se for criado, espera-se que o valor tenha o viés apropriado feito bake, com base na escala da cena. |
+| Precisão decimal de **Intensidade da sombra** | Quando as sombras estão ativadas, controla a opacidade das sombras projetadas no plano do solo, de 0,0 (sem sombras) a 1,0 (sombras completas). |
 
 +++
 
@@ -115,7 +113,7 @@ Graças à sua dependência do USD, ele pode aproveitar o [plug-in USDFileFormat
 
 <a name="gpu-pathtracer"></a>
 
-## Rastreador de caminho da GPU
+## Rastreador de caminho por GPU
 
 +++ Parâmetros
 
@@ -125,9 +123,9 @@ Graças à sua dependência do USD, ele pode aproveitar o [plug-in USDFileFormat
 | **Habilitar deslocamento** Booleano | Especifica se o deslocamento deve ser habilitado. |
 | **Precisão decimal de limite de Deslocamento** | Configura um limite para habilitar/desabilitar a tesselação da GPU. |
 | **Habilitar remoção de face de fundo** booleano | Um valor verdadeiro permitirá a remoção de malhas triangulares que têm normais que estão voltadas para longe da câmera. Um valor false desabilitará a remoção de face de fundo. |
-| **Tipo de ciclo de pixels** Inteiro | Especifica a técnica a ser usada para diminuir a resolução de computação para renderização interativa:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Sem ciclo:</i> desabilita o ciclo de pixels e computa cada amostra de pixel completa.</li> <li data-preserve-html="true"><i>Ideal para dispositivos:</i> seleciona a resolução de ciclos de pixel ideal com base no dispositivo usado para renderização.</li> <li data-preserve-html="true"><i>4x4:</i> Amostra 1/16 dos pixels por passagem de ciclo.</li> <li data-preserve-html="true"><i>8x8:</i> Amostra 1/64 dos pixels por passagem de ciclo.</li><li data-preserve-html="true"><i>Ruído azul:</i> faz a amostragem adaptativamente de um número de pixels e os divide para atingir uma taxa de quadros de objetivo.</li> </ul> |
+| **Tipo de ciclo de pixels** Inteiro | Especifica a técnica a ser usada para diminuir a resolução de computação para renderização interativa:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Sem ciclo:</i> desabilita o ciclo de pixels e computa cada amostra de pixel completa.</li> <li data-preserve-html="true"><i>Ideal para dispositivos:</i> seleciona a resolução de ciclos de pixel ideal com base no dispositivo usado para renderização.</li> <li data-preserve-html="true"><i>4x4:</i> Amostra 1/16 dos pixels por passagem de ciclo.</li> <li data-preserve-html="true"><i>8x8:</i> Amostra 1/64 dos pixels por passagem de ciclo.</li><li data-preserve-html="true"><i>Ruído azul:</i> faz a amostragem adaptativamente de um número de pixels e os divide para atingir uma taxa de quadro de objetivo.</li> </ul> |
 | **Modo de diagnóstico** Inteiro | Determina o modo de diagnóstico a ser renderizado. |
-| **Exibir plano de fundo através da transmissão** Booleano | Um valor verdadeiro permite que a imagem de fundo seja vista através de objetos transmissivos ou refrativos.   Quando for falso, objetos transmissivos mostrarão a imagem refratada do ambiente da cena. |
+| **Exibir plano de fundo através da transmissão** Booleano | Um valor verdadeiro permite que a imagem de fundo seja vista através de objetos de transmissivo ou refrativos.   Quando for falso, os objetos de transmissivo mostrarão a imagem refratada do ambiente da cena. |
 
 +++
 
@@ -136,16 +134,16 @@ Graças à sua dependência do USD, ele pode aproveitar o [plug-in USDFileFormat
 |                                    |                                                                                                                                                                  |
 |------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Booleano **Habilitado** | Alterna o plano do solo na cena renderizada. |
-| **Height** flutuante | Controla o deslocamento do height do plano do solo.   Se for criado, espera-se que o valor tenha a polarização apropriada inserida, com base na escala da cena. |
-| **Intensidade da sombra** flutuante | Quando as sombras estão ativadas, controla a opacidade das sombras projetadas no plano do solo, de 0,0 (sem sombras) a 1,0 (sombras completas). |
+| Precisão decimal **Height** | Controla o deslocamento do height do plano do solo.   Se for criado, espera-se que o valor tenha o viés apropriado feito bake, com base na escala da cena. |
+| Precisão decimal de **Intensidade da sombra** | Quando as sombras estão ativadas, controla a opacidade das sombras projetadas no plano do solo, de 0,0 (sem sombras) a 1,0 (sombras completas). |
 | **Habilitar luzes locais** booleano | Controla se a iluminação direta das luzes locais contribui para os detectores de sombra. |
 | **Habilitar reflexos** booleano | Controla a visibilidade de todos os reflexos no plano do solo. |
-| **Opacidade dos reflexos** flutuante | Quando os reflexos estão ativados, controla a opacidade dos reflexos, entre 0,0 (nenhum reflexo) e 1,0 (reflexos completos). |
-| **Aspereza de reflexos** flutuante | Quando os reflexos estão ativados, controla a aspereza do material do plano do solo que contribui para os reflexos, de 0,0 (totalmente brilhante) a 1,0 (totalmente áspero). |
+| **Precisão decimal de opacidade de reflexos** | Quando os reflexos estão ativados, controla a opacidade dos reflexos, entre 0,0 (nenhum reflexo) e 1,0 (reflexos completos). |
+| **Precisão decimal de aspereza de reflexos** | Quando os reflexos estão ativados, controla a aspereza do material do plano do solo que contribui para os reflexos, de 0,0 (totalmente brilhante) a 1,0 (totalmente áspero). |
 
 +++
 
-![GPU pathtracer - Exemplo 1](3d-renderers.resources/3dRendererPathtracer.jpg "GPU pathtracer - Exemplo 1"){zoomable="yes"}
+![Rastreador de caminho de GPU - Exemplo 1](3d-renderers.resources/3dRendererPathtracer.jpg "Rastreador de caminho de GPU - Exemplo 1"){zoomable="yes"}
 
 <a name="opengl"></a>
 
@@ -178,13 +176,13 @@ Duas técnicas estão disponíveis para visualizar o height:
 
 <b>Tesselação + Deslocamento</b> - Subdivide a geometria e desloca os vértices ao longo de suas normais.
 
-O Material Padrão da Adobe está documentado em detalhes nesta [seção](https://experienceleague.adobe.com/pt-br/docs/substance-3d/general-knowledge/asm/adobe-standard-material) de nossa documentação.
+O Adobe Standard Material está documentado detalhadamente nesta [seção](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material) de nossa documentação.
 
 +++
 
 +++ AxF SVBRDF
 
-Um sombreador dedicado para visualizar materiais extraídos de arquivos [AxF](../../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md) e usando a representação <b>SVBRDF</b>.
+Um sombreador dedicado à visualização de materiais extraídos de arquivos [AxF](../../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md) e usando a representação <b>SVBRDF</b>.
 
 Duas técnicas estão disponíveis para visualizar o height:
 
@@ -198,7 +196,7 @@ Este sombreador é atualmente um *trabalho em andamento* e fornece uma visão ge
 
 +++ Blinn
 
-“Antiga - geração”, sombreador correto não PBR. Usa os canais Difuso, Specular e Textura reluzente ao lado dos canais padrão como Opacidade, Height e Normal.
+“Antiga - geração”, sombreador correto não-PBR. Usa canais de Difusão, Specular e Textura reluzente ao lado de canais padrão como Opacidade, Height e Normal.
 
 Duas técnicas estão disponíveis para visualizar o height:
 
@@ -210,7 +208,7 @@ Duas técnicas estão disponíveis para visualizar o height:
 
 +++ Lambert
 
-Sombreador de iluminação lambert muito simples, só oferece suporte para canal Difuso. Usa o antigo sistema de luzes de ponto, não é compatível com iluminação de imagem HDR.
+Sombreador de iluminação lambert muito simples, só suporta canal de Difusão. Usa o sistema antigo de luzes de ponto, não suporta a iluminação de imagem HDR.
 
 +++
 
@@ -238,7 +236,7 @@ A visualização é fixada a [0, 1]. Por conseguinte, não é possível obter um
 
 +++ Aspereza metálica
 
-Material PBR padrão para o modelo Aspereza metálica. Usa os canais de Cor base, Metálico e Aspereza.
+Material PBR padrão para o modelo de Aspereza metálica. Usa canais de Cor de base, Metálico e Aspereza.
 
 Duas técnicas estão disponíveis para visualizar o height:
 
@@ -248,9 +246,9 @@ Duas técnicas estão disponíveis para visualizar o height:
 
 +++
 
-+++ Aspereza metálica - Revestida
++++ Aspereza metálica - Revestido
 
-Material PBR revestido para o modelo Aspereza metálica. Usa cor base, canais metálicos e de aspereza, bem como canais extras de “Revestimento”.
+Material PBR revestido para o modelo de Aspereza metálica. Usa canais de Cor de base, metálicos e de aspereza, bem como canais extras de “Revestimento”.
 
 Duas técnicas estão disponíveis para visualizar o height:
 
@@ -260,9 +258,9 @@ Duas técnicas estão disponíveis para visualizar o height:
 
 +++
 
-+++ Aspereza metálica - SSS
++++ ASPEREZA METÁLICA - SSS
 
-Material PBR de dispersão de subsuperfície para o modelo Aspereza metálica. Usa cor base, canais Metálicos e de Aspereza, bem como canal de Dispersão extra.
+Material PBR de dispersão de subsuperfície para o modelo de Aspereza metálica. Usa canais de Cor de base, Metálico e Aspereza, bem como canal de Dispersão extra.
 
 Duas técnicas estão disponíveis para visualizar o height:
 
@@ -274,7 +272,7 @@ Duas técnicas estão disponíveis para visualizar o height:
 
 +++ brilho do specular
 
-Material PBR padrão para o modelo de brilho de Specular. Usa canais Difusos, de Specular e Textura reluzente.
+Material PBR padrão para o modelo de brilho de Specular. Usa canais de Difusão, Specular e Textura reluzente.
 
 Duas técnicas estão disponíveis para visualizar o height:
 

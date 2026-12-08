@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Versão 16.1
 description: Consulte as notas de versão do Substance 3D Designer versão 16.1 para saber mais sobre novos recursos, aprimoramentos e correções de erros.
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 Esta versão 16.1 traz um design de gráfico totalmente novo para melhor legibilidade, uma exportação de MaterialX nativo para usar seus materiais em qualquer pipeline compatível e a importação de arquivos do Illustrator para reutilizar sua arte vetorial diretamente em seus gráficos. Ela também apresenta novas opções de redimensionamento para bitmaps.
 
-*Data de lançamento: 20 de novembro*
+*Data de lançamento: 8 de dezembro de 2026*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Banner da versão 16.1 do Substance 3D Designer" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -185,7 +184,7 @@ Os ícones gráficos agora são gerados com nossos novos [renderizadores 3D](../
 
 ### 16.1.0
 
-*(Lançado Em 20 De novembro)*
+*(Lançado Em 8 De dezembro De 2026)*
 
 ### Adicionado
 
@@ -194,6 +193,7 @@ Os ícones gráficos agora são gerados com nossos novos [renderizadores 3D](../
 * [Visualização 3D] Renomear &#39;GPU Pathtracer&#39; como &#39;GPU path tracer&#39;
 * [Bitmap] Adiciona opções de redimensionamento ao nó Bitmap (modo de redimensionamento, alinhamento, cor de preenchimento)
 * [Bitmap] Atualizar descrições de parâmetros de nó de Bitmap
+* [Engine] Atualização para a versão 9.7.0
 * [Exportar] Exportar gráficos de Substance como MaterialX
 * [Exportar] Ocultar a caixa de combinação do espaço de cores
 * [Exportar] Renomear a guia “Lote” para “textura em lote”
@@ -223,7 +223,7 @@ Os ícones gráficos agora são gerados com nossos novos [renderizadores 3D](../
 * [Propriedades] Gerar ícones de gráfico com o novo renderizador de Visualização 3D
 * [Propriedades] Renomeie o atributo de espaço da cor &#39;NormalXYZ&#39; para &#39;DirectX/OpenGL&#39;
 * [Pesquisar] Tornar as ferramentas de pesquisa sempre visíveis no gráfico
-* [SVG] Adicionar vocabulário cosmético da caneta de construção e modificadores de forma e caminho de refatoração
+* [SVG] Feedback do cursor para o cursor de transformação
 * [SVG] Gerador de caminho aprimorado
 * [SVG] Gerador de forma aprimorado
 * [SVG] Suporte total para bloquear a taxa de proporção das formas
@@ -252,6 +252,7 @@ Os ícones gráficos agora são gerados com nossos novos [renderizadores 3D](../
 * [Importar] As miniaturas não são centralizadas na caixa de diálogo “Selecionar imagens” (somente no macOS)
 * [Library] Falha aleatória quando as miniaturas do gráfico são computadas
 * [PSD] Arquivos com extensão .PSD (maiúsculas) não são importados como .psd
+* [Recursos] Vincular um pacote como um recurso também vincula seu conteúdo
 * [Pesquisar] Corrigir problemas de pesquisa difusa
 * [SVG] A visualização do desenho de forma e caminho ignora as cores atuais de preenchimento e traçado
 * [UI] A caixa de diálogo “Gerenciador de plug-ins” não tem barra de título e não pode ser movida (somente macOS)
