@@ -109,7 +109,7 @@ Finalmente, você pode substituir qualquer valor de um determinado atributo defi
 
 ## Atributos de integração
 
-As entradas não são enviadas diretamente ao Visualização 3D, mas seus Atributos de Uso são usados pelo [Substance 3D Painter](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/home) para preencher automaticamente slots com certos mapas (usados principalmente com [Filtros](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/filter)).
+As entradas não são enviadas diretamente ao Visualização 3D, mas seus Atributos de Uso são usados pelo [Substance 3D Painter](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/home) para preencher automaticamente slots com certos mapas (usados principalmente com [Filtros](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/filter)).
 
 Além disso, os atributos de Uso também são usados com os [Modos de Criação de Link](../../../../interface/the-graph-view/link-creation-modes/link-creation-modes.md), para corresponder aos slots de entrada e saída corretos.
 

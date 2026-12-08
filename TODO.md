@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X] Entenda como podemos testar páginas em tempo real sem sermos públicos ou incluídos em ToC:
   - Página: adicionar `hold: true` ao assunto principal
   - ToC: adicionar marca `{hide-from-toc}` em itens ToC
-- [X] Explorar as opções de filtragem para a lista de amostras: microsite? ([Exemplo](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
+- [X] Explorar as opções de filtragem para a lista de amostras: microsite? ([Exemplo](https://experienceleague.adobe.com/pt-br/tools/campaign-error-codes))
   - Avalie se há uma biblioteca no aplicativo
 - [ ] Automatizar criação de item de amostra
   - [ ] Assimilar metadados de arquivo (JSON, YAML, ...) —> Usar informações de SBS (use atributos de gráfico + metadados, se presentes)

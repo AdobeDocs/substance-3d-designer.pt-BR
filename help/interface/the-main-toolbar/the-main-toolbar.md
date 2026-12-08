@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: Saiba mais sobre a barra de ferramentas principal do Substance 3D Designer para acessar ferramentas e comandos comuns para o seu fluxo de trabalho.
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ A barra de ferramentas principal do Designer na parte superior da janela princip
 | **Entrar/Sair** \* | Permite que você entre/saia de sua conta Adobe. |
 | **Tela inicial** | Exibe a caixa de diálogo [Tela inicial](../../interface/home-screen/home-screen.md). |
 | **Novidades** | Exibe uma tela, que destaca os recursos adicionados à versão mais recente do Designer |
-| **Tela de boas-vindas** \* | Exibe uma tela que orienta novos usuários pelo propósito do Designer e seu lugar no [ecossistema Substance 3D](https://helpx.adobe.com/substance-3d.html) |
+| **Tela de boas-vindas** \* | Exibe uma tela que orienta novos usuários pelo propósito do Designer e seu lugar no [ecossistema Substance 3D](https://helpx.adobe.com/br/substance-3d.html) |
 | **Parceiros** | Permite acessar as isenções de responsabilidade e avisos de integrações de terceiros de nossos parceiros no Designer. |
 | **Sobre o Substance 3D Designer** | Exibe informações sobre o aplicativo e seus componentes, como o número da versão. |
 
-\*: Essas opções estão disponíveis somente na versão do Designer instalada por meio da [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud), que requer uma [assinatura do Substance 3D](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).
+\*: Essas opções estão disponíveis somente na versão do Designer instalada por meio da [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud), que requer uma [assinatura do Substance 3D](https://www.adobe.com/br/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).

@@ -74,7 +74,7 @@ Veja abaixo uma lista da GPU compatível com o aplicativo:
 >
 > **TDR (somente Windows)**
 >
-> Para obter a melhor estabilidade geral ao realizar cálculos pesados na GPU, por exemplo, renderizar gráficos complexos, renderizar na exibição 3D, exportar uma cena da exibição 3D etc., é altamente recomendável verificar se os valores de **Detecção e recuperação de tempo limite (TDR)** correspondem às recomendações nesta [página](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) da nossa documentação.
+> Para obter a melhor estabilidade geral ao realizar cálculos pesados na GPU, por exemplo, renderizar gráficos complexos, renderizar na exibição 3D, exportar uma cena da exibição 3D etc., é altamente recomendável verificar se os valores de **Detecção e recuperação de tempo limite (TDR)** correspondem às recomendações nesta [página](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) da nossa documentação.
 
 ## Configurações sem suporte
 
@@ -104,7 +104,7 @@ Veja abaixo uma lista da GPU compatível com o aplicativo:
 
 Veja abaixo uma lista das versões mínimas de driver de GPU necessárias para que o aplicativo seja executado sem problemas. Esta lista está sujeita a alterações à medida que novas versões são lançadas.
 
-Para baixar novos drivers, consulte: [A GPU tem drivers desatualizados](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers).
+Para baixar novos drivers, consulte: [A GPU tem drivers desatualizados](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers).
 
 | SO | NVIDIA | AMD | Intel |
 | --- | --- | --- | --- |
@@ -121,7 +121,7 @@ Para ativar o Rastreamento de raios do GPU via Optix ou DXR, os drivers recomend
 
 **DXR** requer a seguinte configuração mínima:
 
-* **Windows 10** versão 1809, consulte [esta página](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) para obter mais informações
+* **Windows 10** versão 1809, consulte [esta página](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/features/gpu-raytracing) para obter mais informações
 * **GPU com arquitetura Pascal** (Nvidia GeForce 10XX)
 
 >[!TIP]
@@ -130,7 +130,7 @@ Para ativar o Rastreamento de raios do GPU via Optix ou DXR, os drivers recomend
 
 ## Usando tablets
 
-Os usuários do tablet no **Windows** devem aplicar as configurações descritas na página a seguir para obter a experiência mais confiável: [Configurar canetas e tablets](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets).
+Os usuários do tablet no **Windows** devem aplicar as configurações descritas na página a seguir para obter a experiência mais confiável: [Configurar canetas e tablets](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets).
 
 ## Idiomas
 
