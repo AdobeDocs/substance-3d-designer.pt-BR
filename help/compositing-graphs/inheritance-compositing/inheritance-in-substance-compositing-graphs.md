@@ -250,7 +250,7 @@ As letras representam *conjuntos separados* de parâmetros Base e devem ajudar a
 ## Projeto de amostra
 
 <table style="border: 0">
-{{amostra-herança}}
+{{sample-inheritance}}
 </table>
 
 ## Solução de problemas de herança
