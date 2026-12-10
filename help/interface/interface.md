@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/interface.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba mais sobre a interface da área de trabalho do Substance 3D Designer, incluindo visualizações, painéis e opções de personalização.
 helpx_creative_field: ""
 helpx_description: Designer > Workspace
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Espaço de trabalho
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 65a0ec6dc38e7595406c0c531be72ad1670dfb86
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 68f4e265ed6bfff47965698b9cee1dfe444bc5b6
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '528'
 ht-degree: 1%
-
 ---
-
 
 # Espaço de trabalho
 
@@ -24,35 +22,7 @@ O espaço de trabalho é dividido em áreas separadas chamadas <b>docks</b>, que
 
 Este é o layout de encaixe padrão do Designer:
 
-![Janela principal do Substance 3D Designer](interface.resources/interface-overview.jpg "janela principal do Substance 3D Designer")
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-Barra de ferramentas e menu principal do <b>1</b>
-
-Explorador de <b>2</b>
-
-Exibição de gráfico <b>3</b>
-
-</td>
-<td style="border: 0;" valign="top">
-
-Propriedades de <b>4</b>
-
-Visualização 2D <b>5</b>
-
-</td>
-<td style="border: 0;" valign="top">
-
-Visualização 3D <b>6</b>
-
-Biblioteca do <b>7</b>
-
-</td>
-</tr>
-</table>
+![Janela principal do Substance 3D Designer](interface.resources/interface-main-window.jpg "janela principal do Substance 3D Designer")
 
 >[!NOTE]
 >
@@ -60,7 +30,7 @@ Biblioteca do <b>7</b>
 > 
 > O Designer adquire a escala específica de elementos da interface do usuário *do sistema operacional*. Portanto, qualquer ajuste no dimensionamento da interface de usuário deve ser feito nas configurações de exibição do SO.
 > 
-> Para garantir que as configurações de exibição sejam aplicadas corretamente no Designer, *saia* da sessão de usuário do sistema operacional e entre novamente após alterar essas configurações.
+> Para sistemas Windows: para garantir que as configurações de exibição sejam aplicadas corretamente no Designer, *saia* da sessão de usuário do sistema operacional e entre novamente após alterar essas configurações.
 
 <table>
 <tr style="border: 0;">
@@ -73,7 +43,7 @@ A barra de ferramentas principal permite acessar menus extras, como a[janela Pre
 </td>
 <td style="border: 0;" valign="top">
 
-![Menu principal e barra de ferramentas](interface.resources/mainmenu-1.png "Menu principal e barra de ferramentas")
+![Menu principal e barra de ferramentas](interface.resources/interface-main-toolbar.png "Menu principal e barra de ferramentas")
 
 </td>
 </tr>
@@ -85,38 +55,100 @@ A barra de ferramentas principal permite acessar menus extras, como a[janela Pre
 * <b>Janelas:</b> permite que você oculte ou mostre qualquer uma das janelas (algumas estão ocultas por padrão) e permite que você redefina o layout da janela de volta ao padrão.
 * <b>Ajuda: </b>Fornece acesso a informações adicionais e recursos online, como o Instituto Substance ou este site de documentação.
 
+## Menu principal e barra de ferramentas
+
+![Menu principal e barra de ferramentas](interface.resources/interface-main-toolbar.png "Menu principal e barra de ferramentas")
+
+A barra de ferramentas principal é o ponto de acesso para vários recursos, configurações e informações, como as [Preferências](../interface/preferences-window/preferences-window.md).
+
+Ele também oferece alguns botões para funções básicas:
+* Criar um novo gráfico de Substance
+* Carregar um pacote
+* Salvar todos os pacotes
+* Desfazer e refazer ações com pilhas de histórico suspensas
+
+>[!NOTE]
+>
+>No **macOS**, o menu principal é movido para a barra de menus do macOS.
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
 ## Explorer
 
-[A janela do Explorer](the-explorer-window/the-explorer-window.md) é a principal maneira de interagir com qualquer tipo de arquivo e recurso. Ele fornece mais opções do que o menu Arquivo na barra de ferramentas principal. Aqui é onde o início e o fim de cada sessão de trabalho.
+![Explorador](interface.resources/interface-explorer.png "Explorador"){zoomable="yes"}
 
-![Explorador](interface.resources/explorer-4.png "Explorador")
+A janela do Explorer é a principal maneira de gerenciar [pacotes](../before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md) e seus [recursos](../resources/resources.md). É aqui que começam e terminam todas as sessões de trabalho.
 
-## Exibição de gráfico
+[Saiba mais →](the-explorer-window/the-explorer-window.md)
 
-[O Dock do modo de exibição Gráfico](../interface/the-graph-view/the-graph-view.md) é a janela mais importante do Substance 3D Designer. Ele exibe as redes nodais de qualquer tipo de gráfico disponível no Designer ([gráficos de Substance](../compositing-graphs/substance-compositing-graphs.md), [gráficos de funções de Substance](../function-graphs/function-graphs.md), [gráficos de FX-Map](../function-graphs/fxmaps/fxmaps.md)) e permite que você os crie e edite.
-
-![Exibição de gráfico](interface.resources/graph-6.png "Exibição de gráfico")
-
-## Propriedades
-
-O [Encaixe de propriedades](properties/properties.md) é a janela mais técnica. É sempre sensível ao contexto e apresentará controles deslizantes, listas suspensas e outros elementos que alteram o comportamento de um recurso ou nó selecionado.
-
-![Propriedades](interface.resources/properties-15.jpg "Propriedades")
-
-## Visualização 2D
-
-[O Modo de Exibição 2D](../interface/2d-view/2d-view.md) é a ferramenta de visualização mais simples. Ele funciona em conjunto com o Gráfico: clicar duas vezes em qualquer Nó na Visualização do gráfico exibirá o resultado visual na Visualização 2D.
-
-![Exibição 2D](interface.resources/2d-view-1.jpg "Exibição 2D")
-
-## Visualização 3D
-
-[A Exibição 3D](../interface/3d-view/3d-view.md) é a janela de visualização mais interativa e avançada. Diferentemente da visualização 2D, ela usa vários mapas de saída diferentes para renderizar um material completo. Isso significa que todos os canais são representados, como Basecolor, Normal e Aspereza.
-
-![Exibição 3D](interface.resources/3dview-3.jpg "Exibição 3D")
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ## Biblioteca
 
-[O Dock da biblioteca](../interface/the-library/the-library.md) fornece acesso a todo o conteúdo incluído na biblioteca do Designer por padrão, bem como ao seu [conteúdo personalizado](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+![Biblioteca](interface.resources/interface-library.png "Biblioteca"){zoomable="yes"}
 
-![Biblioteca](interface.resources/library-3.jpg "Biblioteca")
+O Dock da biblioteca fornece acesso a todo o conteúdo incluído na biblioteca do Designer por padrão, bem como ao seu [conteúdo personalizado](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+
+[Saiba mais →](the-library/the-library.md)
+
+</td>
+</tr>
+</table>
+
+
+## Exibição de gráfico
+
+O encaixe da Exibição de gráfico é a janela mais importante do Substance 3D Designer. Ele exibe as redes nodais de qualquer tipo de gráfico disponível no Designer ([gráficos de Substance](../compositing-graphs/substance-compositing-graphs.md), [gráficos de funções de Substance](../function-graphs/function-graphs.md), [gráficos de FX-Map](../function-graphs/fxmaps/fxmaps.md)) e permite que você os crie e edite.
+
+[Saiba mais →](the-graph-view/the-graph-view.md)
+
+![Exibição de gráfico](interface.resources/interface-graph-view.png "Exibição de gráfico")
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+## Visualização 2D
+
+O Visualização 2D é uma viewport para visualizar a saída de nós e recursos de bitmap. Ele oferece vários modos de visualização e ferramentas de inspeção.
+
+[Saiba mais →](2d-view/2d-view.md)
+
+![Visualização 2D](interface.resources/interface-2d-view.png "Visualização 2D"){zoomable="yes"}
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+## Visualização 3D
+
+A visualização 3D hospeda uma visualização de uma cena 3D para visualizar materiais, com ambientes intercambiáveis para diferentes condições de iluminação. Ele apresenta nossos renderizadores 3D internos.
+
+[Saiba mais →](3d-view/3d-view.md)
+
+![Visualização 3D](interface.resources/interface-3d-view.png "Visualização 3D"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+## Propriedades
+
+O Dock de Propriedades é uma lista contextual de atributos, parâmetros ajustáveis e dados brutos para inspecionar e editar as propriedades de conteúdo no Explorer, na visualização de Gráfico e na visualização 3D.
+
+[Saiba mais →](properties/properties.md)
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![Propriedades](interface.resources/interface-properties.png "Propriedades"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

@@ -1,35 +1,40 @@
 ---
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+source-git-commit: cf20f309f28927258bf28a9cef3123650eb55c4a
 workflow-type: tm+mt
-source-wordcount: '638'
+source-wordcount: '795'
 ht-degree: 0%
 ---
 # AGENTS.md
 
-Este arquivo fornece orientação para agentes de IA e assistentes de código (GitHub Copilot, Claude etc.) ao trabalhar com código neste repositório.
+Esse arquivo é a fonte compartilhada de orientação do repositório para agentes do AI e assistentes de código.
 
-&#x200B;# Documentação do Substance 3D Designer
+## Documentação do Substance 3D Designer
 
-Esse repositório contém a documentação do Substance 3D Designer. Não há código de aplicativo, etapa de compilação ou conjunto de testes — o repositório *é* o conteúdo, escrito em Markdown e publicado no [Adobe Experience League](https://experienceleague.adobe.com/docs/substance3d-designer.html?lang=en).
+Este repositório contém a documentação do Substance 3D Designer, escrita em Markdown e publicada no [Adobe Experience League](https://experienceleague.adobe.com/docs/substance3d-designer.html?lang=en). Não há etapa de compilação do aplicativo. Pequenos utilitários de autoria Python e seus testes de unidade estão incluídos junto com o conteúdo.
 
-&#x200B;# Estrutura do repositório
+## Estrutura do repositório
 
-* `help/` — todo o conteúdo da documentação, organizado para espelhar o sumário.
-* `help/guide/TOC.md` — o sumário. Cada entrada é um link relativo (com raiz em `/help/...`) para o arquivo Markdown de uma página. `TOC.md` também transporta metadados de árvore de páginas (`user-guide-title`, `breadcrumb-title`, `nudge`, âncoras de seção como `{#section-id}`).
-* `help/assets/` — pasta de imagem compartilhada herdada. A mídia específica da página agora reside em uma pasta irmã `<md-file-name>.resources/` por página (consulte a convenção de pasta/sumário abaixo). Apenas algumas imagens restantes não referenciadas por nenhuma página ainda estão aqui. Coloque novas imagens na pasta `.resources` da página de uso, não aqui.
-* `help/glossary/glossary.md` — uma única página de glossário grande, organizada em ordem alfabética com extensões de âncora (`<span id="term"></span>`) usadas para vinculação cruzada via fragmentos `#term`.
+* `help/` — páginas de documentação, inclusões reutilizáveis e mídia.
+* `help/guide/TOC.md` — o sumário. As entradas de página usam links relativos à raiz do repositório (`/help/...`); as entradas de agrupamento podem ser rótulos simples com âncoras de seção. `TOC.md` também transporta metadados de árvore de páginas (`user-guide-title`, `breadcrumb-title`, `nudge`).
+* `help/assets/` — ativos compartilhados, incluindo ícones e modelos, além de imagens legadas. Coloque uma nova mídia específica da página na pasta `.resources` da página de uso, não aqui; preserve ativos compartilhados e suas referências.
+* `help/learning-tutorials/essentials/glossary/glossary.md` — o glossário, organizado em ordem alfabética com âncoras de título de letra, como `#a` e `#m`.
+* `help/_includes/snippets.md` — snippets reutilizáveis, incluindo exemplos de linhas de catálogo referenciadas com `{{sample-<slug>}}`.
 * `metadata.md` — assunto principal no nível do repositório (nuvem/solução/IDs de produto, `git-repo` etc.) herdado por cada `TOC.md`. Edite isso apenas para alterações de metadados em todo o repositório; os metadados específicos da página pertencem ao próprio tema principal da página.
 * `redirects.csv`, `linkcheckexclude.json`, `markdownlint_custom.json`, `pipeline.opts` — configuração de publicação de pipeline (redirecionamentos, exceções de verificação de link, substituições de regra de link, opções de pipeline).
+* `.agents/skills/` — habilidades de criação de repositório local para páginas de Markdown de Experience League e referência de nó.
+* `scripts/generate-sample.py` — Utilitário Python que adiciona ou substitui um trecho de amostra, insere sua referência de catálogo e copia seu download e ilustração na pasta de recursos do catálogo.
+* `tests/test_generate_sample.py` — testes de unidade para o gerador de amostra.
 * `fix-image-names.py` — utilitário único que renomeia `help/assets` imagens com sufixos entre parênteses (por exemplo, `foo(1).png` → `foo_1.png`) e regrava cada referência de Markdown para corresponder. Não faz parte de nenhum fluxo de trabalho regular; execute manualmente somente quando esses nomes de arquivo reaparecerem.
 
 ## Convenção de pasta/sumário
 
-Para cada entrada em `help/guide/TOC.md`:
-* Há uma pasta correspondente em `help/`, seguindo o mesmo aninhamento do sumário.
-* Essa pasta contém um arquivo Markdown, nomeado como a versão de caso kebab do título da página.
-* Se a página tiver mídia personalizada (imagens, GIF, vídeos), ela estará em uma subpasta irmã chamada `<md-file-name>.resources`.
+Siga o layout de pasta da seção existente em vez de derivar caminhos de rótulos de sumário. Alguns diretórios existentes usam nomes abreviados ou históricos, e algumas páginas ficam diretamente dentro de uma pasta de seções.
 
-Ao adicionar ou mover uma página, atualize `TOC.md` e o layout da pasta juntos. Eles devem permanecer sincronizados.
+* As novas páginas autônomas normalmente usam `<page-name>/<page-name>.md`, com nomes de caixa alta/baixa do kebab.
+* As páginas de referência de nó usam a convenção de pasta por nó mais restrita descrita abaixo.
+* Mídias específicas de página (imagens, GIF, vídeos) estão ao lado do arquivo Markdown no `<md-file-name>.resources/`.
+
+Ao adicionar ou mover uma página navegável, atualize `help/guide/TOC.md` e os links internos afetados juntos. Inclusões reutilizáveis não são páginas de navegação. Marque `redirects.csv` ao alterar o caminho de uma página publicada existente.
 
 ## Páginas de referência do nó
 
@@ -37,7 +42,7 @@ As árvores de biblioteca de nós (por exemplo, `help/compositing-graphs/nodes-r
 
 ## Assunto frontal da página
 
-As páginas de conteúdo normal usam um bloco de front matter como:
+Preserve a frente das páginas existentes, a menos que a tarefa exija uma alteração de metadados. Páginas mais novas podem usar somente `title` e `description`; muitas páginas de conteúdo regular retêm este bloco herdado:
 
 ```yaml
 ---
@@ -57,20 +62,23 @@ user-guide-title: ""
 
 Mantenha o `description` preciso e conciso. Ele é usado para fragmentos de SEO/pesquisa.
 
-&#x200B;# Regras de criação de conteúdo
+## Regras de criação de conteúdo
 
 * O inglês é a fonte da verdade; todas as outras línguas são traduzidas a partir dele.
 * Todos os links para outras páginas de documentação devem ser links **relativos**; todos os links para recursos externos devem ser links **absolutos**.
-* O conteúdo é escrito em Markdown com a variante GitHub com extensões personalizadas de Experience League/pegadinhas, documentado [aqui](https://experienceleague.adobe.com/pt-br/docs/contributor/contributor-guide/writing-essentials/markdown). Use a habilidade `write-experience-league-markdown` (se houver) para os detalhes.
+* O conteúdo é escrito em Markdown com a variante GitHub com extensões personalizadas de Experience League/pegadinhas, documentado [aqui](https://experienceleague.adobe.com/pt-br/docs/contributor/contributor-guide/writing-essentials/markdown). Ler `.agents/skills/write-experience-league-markdown/SKILL.md` antes de editar páginas em `help/`; também ler `.agents/skills/generate-node-documentation/SKILL.md` para alterações de referência de nó.
 * Cada alteração enviada passa por verificações de linha automatizadas e validação de link no IC (veja abaixo) — verifique `markdownlint_custom.json` e `linkcheckexclude.json` antes de assumir que uma regra se aplica ou que um link precisa de correção.
 
-&#x200B;# Validação/CI
+## Validação/CI
 
-* O `.github/workflows/validate-articles.yml` é executado em PRs e envia por push para `main` (e por meio de um comentário de PR do `retest`), chamando o fluxo de trabalho reutilizável do `Adobe-Enterprise-Docs/workflows` compartilhado para lint Markdown e validar links. Não há script equivalente local neste repositório — o IC é a fonte confiável para aprovação/reprovação.
+* `.github/workflows/validate-articles.yml` é executado em PRs direcionadas a `main`, envios por push para `main`, expedição manual e comentários de PR contendo `retest`, chamando o fluxo de trabalho reutilizável compartilhado `Adobe-Enterprise-Docs/workflows` para lint Markdown e validar links. Não há um script equivalente local para a validação de publicação neste repositório — o IC é a fonte confiável para essas verificações.
+* Para alterações no gerador de amostra, execute `python3 -m unittest discover -s tests -p 'test_generate_sample.py'` a partir da raiz do repositório. O gerador e seus testes requerem PyYAML (`import yaml`); não há manifesto de dependência. Esses testes são separados do fluxo de trabalho de validação do artigo.
 * `.github/workflows/mirror.yml` espelha `main` para o repositório público no push; é infraestrutura, não algo que as alterações de conteúdo precisam tocar.
 * O `markdownlint_custom.json` estende o conjunto de regras `markdownlint.json` compartilhado e desabilita várias regras (MD005, MD007, MD018, MD032, MD033, MD034, MD037, MD040) que entram em conflito com as extensões de Markdown personalizadas do Experience League (por exemplo, HTML embutido, ênfase não padrão). Não “corrija” o conteúdo para atender a essas regras desativadas.
 * `linkcheckexclude.json` lista branca de padrões de links (atualmente `example.com`/`example-end.com`) que o verificador de links deve ignorar.
 
-&#x200B;# Convenções de trabalho
+## Convenções de trabalho
 
 * Esta é uma documentação pesada de notas de versão — as notas de versão ficam em tempo real em `help/release-notes/`, uma pasta por versão (por exemplo, `version-16-0`), mais as páginas de agregação `all-changes` e `old-versions`. Siga a pasta da versão existente como um modelo ao adicionar uma nova versão.
+* Para adicionar uma amostra com o utilitário, execute `python3 scripts/generate-sample.py <sample.yml>`. O YAML requer campos de cadeia de caracteres não vazios `Title`, `File` (`.sbs` ou `.zip`), `Description`, `Illustration` (`.png`, `.jpg` ou `.jpeg`) e `Minimum version` (`<int>.<int>.<int>`). Os caminhos de ativos são resolvidos em relação ao arquivo YAML. O utilitário avisa antes de substituir amostras ou ativos existentes.
+* Mantenha definições de amostra em `help/_includes/snippets.md`, referências em `help/learning-tutorials/all-samples/all-samples.md` e ativos em seu diretório `all-samples.resources/` sincronizados. Preservar o marcador de inserção `<!-- sample-item -->`.

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/substance-3d-designer/mdl-graphs/substance-compositing-graphs-and-mdl-materials.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba como gráficos de composição de Substance e materiais MDL funcionam juntos no Substance 3D Designer para a criação de materiais.
 helpx_creative_field: ""
 helpx_description: Designer > MDL graphs > Substance graphs and MDL materials
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Gráficos de Substance e materiais MDL
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '713'
 ht-degree: 1%
-
 ---
-
 
 # Gráficos de Substance e materiais MDL
 
@@ -52,7 +50,7 @@ Instâncias de gráfico de Substance podem ser colocadas diretamente em gráfico
 
 
 
-Instância do *[gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) do [arquivo do Substance 3D](../../getting-started/overview/overview.md) (SBS) no gráfico MDL*
+Instância do *[gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) do [arquivo do Substance 3D](../../before-you-start/overview/overview.md) (SBS) no gráfico MDL*
 
 +++
 
@@ -61,7 +59,7 @@ Instância do *[gráfico de Substance](../../compositing-graphs/substance-compos
 
 
 
-Instância do *[gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) do [ativo do Substance 3D](../../getting-started/overview/overview.md) (SBSAR) no gráfico MDL*
+Instância do *[gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) do [ativo do Substance 3D](../../before-you-start/overview/overview.md) (SBSAR) no gráfico MDL*
 
 +++
 

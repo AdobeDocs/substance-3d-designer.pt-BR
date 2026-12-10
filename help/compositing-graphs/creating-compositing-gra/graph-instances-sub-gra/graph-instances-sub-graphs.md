@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Instâncias e subgrafos do gráfico
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '579'
 ht-degree: 0%
 ---
 
@@ -29,10 +29,6 @@ O uso de ocorrências torna um gráfico reutilizável muitas vezes em um ou mais
 <b>Dividir gráficos em vários subgrafos</b> permite trabalhar *muito* de forma mais eficiente<b>.</b>
 
 Toda vez que estiver duplicando uma cadeia de nós no Designer, você provavelmente poderia dividir essa cadeia em um subgrafo para facilitar a reutilização e a atualização.
-
->[!NOTE]
->
-> Um arquivo de projeto que demonstra uma configuração simples de um subgráfico para um filtro *personalizado* está disponível na seção [Gráficos de Substance de exemplo](../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) desta documentação.
 
 ### Como criar uma instância de gráfico?
 
@@ -60,7 +56,7 @@ Observe que, embora os conceitos de ocorrência de gráfico e subgrafo também s
 
 ### É possível inspecionar o gráfico de origem de uma instância do gráfico?
 
-![(tick)](graph-instances-sub-graphs.resources/check.svg) Sim, e *somente* para instâncias de gráficos carregados de um **arquivo Substance 3D (SBS)**. Estes nós de instância têm um rótulo *vermelho-escuro*.\
+![(tick)](graph-instances-sub-graphs.resources/check.svg) Sim, e *somente* para instâncias de gráficos carregados de um **arquivo do Substance 3D (SBS)**. Estes nós de instância têm um rótulo *vermelho-escuro*.\
 Clique com o botão direito do mouse no nó para abrir seu menu contextual e selecione a opção **Abrir referência**.
 
 >[!NOTE]
@@ -75,3 +71,9 @@ Clique com o botão direito do mouse no nó para abrir seu menu contextual e sel
 > **Nós atômicos**
 > 
 > Os nós *atômicos* são implementados diretamente por meio do código no mecanismo de Substance e são *não* instâncias de gráficos, portanto, o nome atômico: eles são os *menores blocos de criação* para *todos* os outros nós em [gráficos de Substance](../../../compositing-graphs/substance-compositing-graphs.md).
+
+### Projeto de amostra
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

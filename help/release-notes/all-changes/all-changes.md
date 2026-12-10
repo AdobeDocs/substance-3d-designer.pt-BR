@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Todas as alterações
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 323708f930162cdc9f1a8df90f191e447e888797
+source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
 workflow-type: tm+mt
-source-wordcount: '32210'
+source-wordcount: '32856'
 ht-degree: 0%
 ---
 
@@ -20,9 +20,86 @@ ht-degree: 0%
 
 ## Versão 16
 
+### 16.1.0
+
+*(Lançado Em 8 De dezembro De 2026)*
+
+**Adicionado:**
+
+* [Visualização 3D] Mantenha a cena sob o cursor do mouse ao deslocar a câmera
+* [Visualização 3D] Carregar arquivos de cena com materiais de OpenPBR em vez de ASM
+* [Visualização 3D] Renomear &#39;GPU Pathtracer&#39; como &#39;GPU path tracer&#39;
+* [Bitmap] Adiciona opções de redimensionamento ao nó Bitmap (modo de redimensionamento, alinhamento, cor de preenchimento)
+* [Bitmap] Atualizar descrições de parâmetros de nó de Bitmap
+* [Engine] Atualização para a versão 9.7.0
+* [Exportar] Exportar gráficos de Substance como MaterialX
+* [Exportar] Ocultar a caixa de combinação do espaço de cores
+* [Exportar] Renomear a guia “Lote” para “textura em lote”
+* [Exportar] Renomear a guia “Do gráfico” para “Textura”
+* [Gráfico] Modernizar a aparência e as interações dos gráficos
+* [Graph] Atualizar aparência do gráfico de Substance
+* [Gráfico] Atualizar a aparência do gráfico da função
+* [Graph] Atualizar a aparência do gráfico FX-Map
+* [Gráfico] Adicionar nós no local do cursor ao usar atalhos
+* [Gráfico] Permitir o uso de uma cor aleatória (matiz) ao criar quadros
+* [Gráfico] Exibir cor completa do estado do item quando o zoom estiver reduzido
+* [Gráfico] Exibir nós em foco sobre os outros
+* [Gráfico] Não inclua quadros nas caixas de seleção ao manter a tecla Alt pressionada
+* [Gráfico] Realçar itens ao passar o mouse
+* [Gráfico] Ignorar conexões selecionadas ao enquadrar objetos com a tecla “F”
+* [Gráfico] Barra de pesquisa sempre visível no canto superior direito
+* [Gráfico] Ativar a opção de informações do gráfico “Exibir nomes de conectores” para gráficos FX-Map
+* [Importar] Importe arquivos .ai do Illustrator e rasterize pranchetas em nós Bitmap
+* [Importar] Usar o formato de nó ao renderizar uma prancheta do Illustrator
+* [Importar] Tornar os recursos de bitmap de vinculação consistentes na interface do usuário
+* [Importar] Estender a configuração “Mostrar camadas em documentos do Photoshop” para pranchetas do Illustrator
+* [Importar] Aprimorar o layout do Explorer para recursos pai/filho (camadas do Photoshop, pranchetas do Illustrator)
+* [Importar] Recarregar automaticamente os recursos de camadas do Photoshop e da prancheta do Illustrator quando o arquivo de origem é alterado
+* [Parâmetros] Permitir botões lado a lado para parâmetros enum
+* [Player] Suporte aos recursos do Illustrator
+* [Propriedades] Adicionar uma dica de ferramenta ao ícone do gráfico para uma visualização maior
+* [Propriedades] Gerar ícones de gráfico com o novo renderizador de Visualização 3D
+* [Propriedades] Renomeie o atributo de espaço da cor &#39;NormalXYZ&#39; para &#39;DirectX/OpenGL&#39;
+* [Pesquisar] Tornar as ferramentas de pesquisa sempre visíveis no gráfico
+* [SVG] Feedback do cursor para o cursor de transformação
+* [SVG] Gerador de caminho aprimorado
+* [SVG] Gerador de forma aprimorado
+* [SVG] Suporte total para bloquear a taxa de proporção das formas
+* [ThirdParty] Atualização para o Qt 6.8.9
+* [Exportação USD] Use a origem do textura para nomear texturas exportadas em vez de um nome genérico
+
+**Corrigido:**
+
+* [Visualização 2D] A opção “Manter zoom” não foi restaurada corretamente
+* [Visualização 2D] Falha ao alternar UDIMs para conjunto de bitmaps indisponível
+* [Visualização 3D] Os valores 0 e 1 de “Refinar nível” produzem resultados idênticos
+* [Visualização 3D] Falha ao fechar o Designer
+* [Visualização 3D] As cenas exportadas de GLB/GLTF estão corrompidas
+* [Visualização 3D] Os recursos criados a partir de “Criar recurso 3D da cena atual” não são colocados em &#39;&lt;pkg>/Resources&#39;
+* [Visualização 3D] O visor é desenhado com lixo de memória durante a inicialização em um caso específico
+* [Acessibilidade] Mensagem de status não anunciada automaticamente na caixa de diálogo Exportar saídas (somente Windows)
+* [Acessibilidade] O botão de menu ao lado de “Padrão” não tem um rótulo na caixa de diálogo Exportar saídas (somente Windows)
+* [Content] Extrusão na Altura: o parâmetro &#39;Normal format&#39; tem um tipo de editor incorreto
+* [Falha] Falha na inicialização ao importar módulos internos Python (somente Windows)
+* [Engine] Nó de Combinar: a máscara de HDR é fixa nos mecanismos de GPU com área de corte editada
+* [Explorer] &#39;New &lt;resource>&#39; cria o recurso em &#39;Resources&#39; independentemente da pasta clicada
+* [Exportar] A caixa de diálogo “Exportar saídas” exibe a mensagem “Falha no carregamento” quando aberta
+* [Graph] Resultado incorreto no nó Bitmap com potência de dois recursos quando o método de redimensionamento é &#39;Nearest&#39;
+* [Gráfico] Desfazer a renomeação pode acionar a caixa de diálogo de caminho de atualização na instância fantasma
+* [I/O] Não há miniaturas para arquivos .webp e .surface na caixa de diálogo “Selecionar imagens”
+* [Importar] As miniaturas não são centralizadas na caixa de diálogo “Selecionar imagens” (somente no macOS)
+* [Library] Falha aleatória quando as miniaturas do gráfico são computadas
+* [PSD] Arquivos com extensão .PSD (maiúsculas) não são importados como .psd
+* [Recursos] Vincular um pacote como um recurso também vincula seu conteúdo
+* [Pesquisar] Corrigir problemas de pesquisa difusa
+* [SVG] A visualização do desenho de forma e caminho ignora as cores atuais de preenchimento e traçado
+* [UI] A caixa de diálogo “Gerenciador de plug-ins” não tem barra de título e não pode ser movida (somente macOS)
+* [UI] As teclas de curva travam ao editar no contexto
+
+
 ### 16.0.7
 
-*(Lançado em 8 de outubro de 2026)*
+*(Lançado Em 8 De outubro De 2026)*
 
 **Adicionado:**
 
@@ -41,7 +118,7 @@ ht-degree: 0%
 
 ### 16.0.6
 
-*(Lançado em 4 de setembro de 2026)*
+*(Lançado Em 4 De setembro De 2026)*
 
 **Corrigido:**
 
@@ -53,7 +130,7 @@ ht-degree: 0%
 
 ### 16.0.5
 
-*(Lançado em 26 de agosto de 2026)*
+*(Lançado Em 26 De agosto De 2026)*
 
 **Adicionado:**
 
@@ -127,7 +204,7 @@ ht-degree: 0%
 
 **Corrigido:**
 
-* [Visualização 3D] Vazamento de VRAM no rastreador de caminho de GPU quando o deslocamento está habilitado
+* [Visualização 3D] Vazamento de VRAM no GPU Pathtracer quando o deslocamento está ativado
 * [Visualização 3D] O thread principal permanece ocupado quando o Visualização 3D existe
 * [Visualização 3D]&#x200B;[OpenPBR] OpenGL: os widgets de &#39;Peso&#39; parecem estar bloqueados, mas aceitam valores fora do intervalo
 * [Falha] Falha ao mover a entrada referenciada em mais de um local por vez
@@ -3849,7 +3926,7 @@ ht-degree: 0%
 * [Explorer] O pacote está marcado como a ser salvo logo após ser aberto
 * [Visualização 3D] O reflexo da Difusão IBL é muito forte
 * [Visualização 3D] Falha ao arrastar e soltar imagem de 8 bits do explorador para o Visualização 3D
-* O aplicativo trava desde 1º de janeiro de 2016
+* O aplicativo trava desde 1 de janeiro de 2016
 
 ### 5.3.3
 

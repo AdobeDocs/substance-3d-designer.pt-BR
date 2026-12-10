@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Pós-efeitos
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '726'
+source-wordcount: '727'
 ht-degree: 4%
 ---
 
@@ -22,9 +22,9 @@ ht-degree: 4%
 
 Nas propriedades da câmera, você pode ativar os pós-efeitos para aprimorar as renderizações ou verificar as propriedades específicas do material.
 
-Esses efeitos são desenvolvidos internamente e estão disponíveis somente para o Rasterizador e os [renderizadores](../../../../interface/3d-view/3d-renderers/3d-renderers.md) de GPU Pathtracer.
+Esses efeitos são desenvolvidos internamente e estão disponíveis somente para o Rasterizador e o rastreador de caminho de GPU [renderizadores](../../../../interface/3d-view/3d-renderers/3d-renderers.md).
 
-Qualquer pós-efeito habilitado no momento de salvar [recursos de cena 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) ou [arquivos de estado de cena](../../../../working-with-3d-scenes/working-with-3d-scenes.md) será salvo como parte do estado de cena.
+Qualquer pós-efeito habilitado no momento de salvar [recursos de cena 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) ou [arquivos de estado de cena](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) será salvo como parte do estado de cena.
 
 ## Mapeamento de tons
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Gerenciar parâmetros
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
 source-wordcount: '709'
 ht-degree: 3%
@@ -20,7 +20,7 @@ ht-degree: 3%
 
 Quando você precisar controlar parâmetros de alguma forma que não seja ajustá-los diretamente, o Designer oferece várias ações úteis para:
 
-* [Copiar e colar](#copy-paste-parameters) os valores de todos os parâmetros de um nó
+* [Copiar e colar](#copy-and-paste-parameters) os valores de todos os parâmetros de um nó
 * Salve os valores ou todos os parâmetros de um nó em um [arquivo de predefinição](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md), a ser reutilizado posteriormente
 * [Exponha os parâmetros](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) dos nós para torná-los acessíveis e vinculá-los
 * [Ocultar ou mostrar parâmetros](../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md) de acordo com os valores de outros parâmetros
@@ -53,7 +53,7 @@ Quando as propriedades de um nó são exibidas no Dock Propriedades, os parâmet
 As ações neste menu afetarão *todos* os parâmetros listados nesta seção:
 
 * <b>Expor parâmetros:</b> abre a caixa de diálogo &#39;Parâmetros de exposição em lote&#39;. Para cada parâmetro exposto, a ação cria uma nova entrada de gráfico e define automaticamente uma função usando essa entrada de gráfico. Saiba mais sobre como expor parâmetros em [esta página dedicada](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
-* <b>Copiar parâmetros:</b> Consulte a seção [Copiar e colar parâmetros](#copy-paste-parameters) abaixo.
+* <b>Copiar parâmetros:</b> Consulte a seção [Copiar e colar parâmetros](#copy-and-paste-parameters) abaixo.
 * <b>Colar parâmetros:</b> Consulte a seção [Copiar e colar parâmetros](../../compositing-graphs/manage-parameters/manage-parameters.md) abaixo.
 * <b>Salvar parâmetros como um arquivo de predefinição:</b> Saiba mais sobre predefinições de parâmetro em [esta página dedicada](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
 * <b>Aplicar parâmetros de um arquivo de predefinição:</b> Saiba mais sobre predefinições de parâmetro em [esta página dedicada](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
@@ -139,7 +139,7 @@ Alguns recursos não estão disponíveis para alguns [nós atômicos](../../comp
 
 Estas ações...
 
-* [Copiar/colar parâmetros](#copy-paste-parameters)
+* [Copiar/colar parâmetros](#copy-and-paste-parameters)
 * [Salvar/aplicar arquivo de predefinição](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)
 
 ...não estão disponíveis para estes nós atômicos:

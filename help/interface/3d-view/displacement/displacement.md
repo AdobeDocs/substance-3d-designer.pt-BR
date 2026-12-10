@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Visualização 3D - pop-up de Deslocamento
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '501'
 ht-degree: 2%
 ---
 
@@ -67,7 +67,7 @@ por malha ou por material.
 
 ### Por malha
 
-Ao usar o renderizador [Rasterizador](../3d-renderers/3d-renderers.md#rasterizer) ou o renderizador [GPU Pathtracer](../3d-renderers/3d-renderers.md#gpu-pathtracer), cada objeto de Malha na cena tem um *objeto separado*
+Ao usar o renderizador do [Rasterizador](../3d-renderers/3d-renderers.md#rasterizer) ou do [rastreador de caminho de GPU](../3d-renderers/3d-renderers.md#gpu-path-tracer), cada objeto de Malha na cena tem um *objeto separado*
 valor de subdivisão.
 
 A subdivisão é contextual: é otimizada de tal forma que apenas a superfície com um *valor de height não uniforme* ou
@@ -93,7 +93,7 @@ height valor ou textura.
 Você pode visualizar o resultado do mosaico verificando o **wireframe** da malha.<br>
 As etapas para exibir o wireframe de cada renderizador estão descritas abaixo:
 
-### Rasterizador/GPU Pathtracer
+### Rasterizador/rastreador de caminho de GPU
 
 Use o <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="22" /> **Configurações do renderizador**
  , em seguida, na área Propriedades, vá para **Configurações de renderização > Modo de diagnóstico** e selecione o **Wireframe

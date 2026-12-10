@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Ferramentas de caminho
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '135'
 ht-degree: 1%
@@ -26,7 +26,7 @@ Confira este tutorial para começar:
 
 >[!TIP]
 >
-> Recomendamos aprender sobre [como trabalhar com Caminho e Ferramentas de linha flexível](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) para aproveitar ao máximo o conjunto de ferramentas.
+> Recomendamos aprender sobre [como trabalhar com Caminho e Ferramentas de linha flexível](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) para aproveitar ao máximo o conjunto de ferramentas.
 > 
 > Para usuários avançados, a [Especificação de formato de caminhos](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md) explica como os dados dos caminhos são codificados em imagens coloridas e fornece dicas para manipular esses dados diretamente.
 
@@ -40,7 +40,7 @@ Confira este tutorial para começar:
 
 [Polígono dos caminhos](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
 
-[Visualizar demarcadores](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+[Visualização de caminhos](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
 
 [Distorção de caminhos](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
 

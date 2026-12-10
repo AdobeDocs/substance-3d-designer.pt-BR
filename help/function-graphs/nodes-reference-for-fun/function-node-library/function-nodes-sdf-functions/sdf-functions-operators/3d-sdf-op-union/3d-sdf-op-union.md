@@ -1,24 +1,24 @@
 ---
 title: União
 description: Designer > Gráficos de composição de Substance > Referência de nós para gráficos de composição de Substance > Biblioteca de nós > Função SDF > Operador > União
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 5%
+source-wordcount: '69'
+ht-degree: 8%
 ---
 
 # União
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Ícone de União](./3d-sdf-op-union.png "União")
 
-<b>Entrada:</b> Função SDF > Operador
+**Entrada:** Função SDF > Operador
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrição
 
@@ -28,15 +28,13 @@ Retorna os volumes adicionados de duas formas SDF.
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../working-with-sdf-functions.md)
+> Para saber mais sobre conceitos e fluxos de trabalho que envolvem Funções SDF, acesse a página dedicada: [Trabalhando com Funções SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
+| Nome | Descrição |
 | :--- | :--- |
-| <b>SDF 1</b> *Precisão decimal* | A primeira forma SDF. |
-| <b>SDF 2</b> *Precisão decimal* | A segunda forma SDF. |
+| **SDF 1** *Precisão decimal* | A primeira forma SDF. |
+| **SDF 2** *Precisão decimal* | A segunda forma SDF. |

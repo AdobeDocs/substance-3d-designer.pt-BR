@@ -2,10 +2,10 @@
 name: write-experience-league-markdown
 description: |
   Regras de sintaxe, extensões personalizadas e especificações para escrever o conteúdo de Markdown publicado no Adobe Experience League. Use essa habilidade sempre que criar ou editar qualquer página sob ajuda/neste repositório (ou qualquer outro repositório de conteúdo de Experience League): títulos, links, imagens, tabelas, blocos de nota/alerta, tags UICONTROL/DNL, incorporações de vídeo, âncoras e armadilhas de renderização conhecidas. Fonte: https://experienceleague.adobe.com/pt-br/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Gravando Markdown de Experience League
@@ -49,10 +49,9 @@ estilo de marcador em vez de introduzir um diferente.
 arquivo de destino `.md`: `[Overview](../../overview.md)`.
 * As referências externas devem ser URLs **absolutas**.
 * Ancora nos títulos/intervalos de outra página: anexar `#anchor-id`, por exemplo.
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * As âncoras na página são declaradas como um título (com espaçador automático) ou um
-`<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) explícito imediatamente antes do termo —
-consulte `help/glossary/glossary.md` para saber o padrão usado em todo este repositório.
+`<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) explícito imediatamente antes do termo.
 * As âncoras de seção `TOC.md` usam a sintaxe `{#section-id}` após um cabeçalho/lista
 rótulo, por exemplo, `Getting started{#getting-started}`.
 

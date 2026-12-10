@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Níveis
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 3%
 ---
 
@@ -58,14 +57,14 @@ O nó oferece duas interfaces para ajustar seus valores: histograma e controles 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-O botão amarelo realçado alterna a interface entre os controles deslizantes (inferiores) de valor do histograma (superior)
+O botão com quadro alterna a interface entre os controles deslizantes (inferiores) de valor do histograma (superior).
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ Confira esta visão geral em vídeo do nó Níveis e seu editor de histograma:
 
 Na barra de cabeçalho &#39;Parâmetros específicos&#39;, você pode encontrar botões para acessar funções convenientes do histograma:
 
-![Ações rápidas do nó de níveis](levels.resources/levels-2.png "Ações rápidas do nó de níveis")
+![Ações rápidas do nó de níveis](levels.resources/specific_params.png "Ações rápidas do nó de níveis")
 
 <b>1 - Inverter:</b> alterna os valores dos parâmetros &#39;Nível para baixo&#39; e &#39;Nível da saída do realce&#39;.
 
@@ -100,7 +99,7 @@ Na barra de cabeçalho &#39;Parâmetros específicos&#39;, você pode encontrar 
 
 O editor de histograma é destinado a ajustes visuais rápidos em que valores precisos não são realmente necessários e a exposição de parâmetros não é importante. Geralmente, é a maneira mais rápida e fácil de trabalhar com Níveis.
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 Dependendo do tipo de entrada (Cor ou Tons de cinza), é possível usar a lista suspensa acima do Histograma para escolher o canal que será modificado.
 

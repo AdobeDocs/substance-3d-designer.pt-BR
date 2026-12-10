@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versão 14.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
@@ -129,11 +129,11 @@ Descombinar normal
 
 ## Melhorias na qualidade de vida
 
-* <b>Os desempenhos </b>e a <b>capacidade de resposta</b> ao trabalhar em projetos grandes foram aprimorados. Por exemplo, a remoção de nós pode ser até 75 vezes mais rápida. O tempo de [cozimento](../../glossary/glossary.md) também foi reduzido para gráficos que fazem referência várias vezes ao mesmo bitmap.
-* <b>Parâmetros herdados</b>: quando um parâmetro é [herdado](../../glossary/glossary.md), em vez de mostrar o valor padrão, agora exibimos o herdado para que você saiba o valor usado atualmente. Saiba mais sobre herança em [esta página dedicada da nossa documentação](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
+* <b>Os desempenhos </b>e a <b>capacidade de resposta</b> ao trabalhar em projetos grandes foram aprimorados. Por exemplo, a remoção de nós pode ser até 75 vezes mais rápida. O tempo de [cozimento](../../learning-tutorials/essentials/glossary/glossary.md#c) também foi reduzido para gráficos que fazem referência várias vezes ao mesmo bitmap.
+* <b>Parâmetros herdados</b>: quando um parâmetro é [herdado](../../learning-tutorials/essentials/glossary/glossary.md#i), em vez de mostrar o valor padrão, agora exibimos o herdado para que você saiba o valor usado atualmente. Saiba mais sobre herança em [esta página dedicada da nossa documentação](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
 * O <b>suporte a trackpad</b> no MacOS foi totalmente reformulado para ser mais natural e estar em conformidade com outros softwares. Mover os nós além das bordas da [Exibição de gráfico](../../interface/the-graph-view/the-graph-view.md) também foi repensado para ser mais suave e consistente em todos os sistemas operacionais.
 
-* <b>Visualização 2D: </b>quando a exibição lado a lado está habilitada no [Visualização 2D](../../interface/2d-view/2d-view.md), agora você pode obter valores mesmo para pixels que não estão no bloco original: ajuda muito verificar a [amostragem](../../glossary/glossary.md) e as transições de valor entre os blocos.
+* <b>Visualização 2D: </b>quando a exibição lado a lado está habilitada no [Visualização 2D](../../interface/2d-view/2d-view.md), agora você pode obter valores mesmo para pixels que não estão no bloco original: ajuda muito verificar a [amostragem](../../learning-tutorials/essentials/glossary/glossary.md#t) e as transições de valor entre os blocos.
 
 ![exibição 2d](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -170,7 +170,7 @@ Todos os anos, a [Plataforma de Referência VFX](https://vfxplatform.com/) publi
 
 Observe que essas atualizações têm duas consequências principais:
 
-* <b>Os requisitos do Linux</b> foram alterados e o Designer agora exige o RHEL versão 8 ou 9 (não há mais suporte para CentOS). Todos os detalhes podem ser encontrados na página [Requisitos de sistema](../../getting-started/system-requirements/system-requirements.md).
+* <b>Os requisitos do Linux</b> foram alterados e o Designer agora exige o RHEL versão 8 ou 9 (não há mais suporte para CentOS). Todos os detalhes podem ser encontrados na página [Requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md).
 * <b>Os plug-ins para o Designer precisam ser atualizados </b>pois algumas funções foram descontinuadas no Qt6. Você encontrará todas as informações necessárias para atualizar seus plug-ins no [fórum da comunidade](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559).
 
 ## Notas de versão

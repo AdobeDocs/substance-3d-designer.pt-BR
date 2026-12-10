@@ -10,7 +10,7 @@ helpx_tags: ""
 title: AxF (Appearance eXchange Format)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '2140'
 ht-degree: 0%
@@ -25,24 +25,24 @@ ht-degree: 0%
 [![Ícone de arquivo AxF](axf-appearance-exchange-format.resources/axf-file-icon.png)](https://www.xrite.com/axf)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 O Substance 3D Designer oferece suporte ao formato de aparência do eXchange do [X-Rite.](https://www.xrite.com/axf) Os criadores do formato o descrevem da seguinte maneira:
 
-Os arquivos AxF são usados para capturar, armazenar, editar e comunicar características complexas de materiais em todo o fluxo de trabalho de design digital. O AxF fornece uma maneira padrão de armazenar e compartilhar todos os dados relevantes de aparência - cor, textura, brilho, refração, translucidez, efeitos especiais (brilhos) e propriedades de reflexão - nos aplicativos de renderização de última geração, de PLM (Product Lifecycle Management, gerenciamento do ciclo de vida dos produtos) e CAD (Computer-Aided Design, design auxiliado por computador).
+Os arquivos AxF são usados para capturar, armazenar, editar e comunicar características complexas de materiais em todo o fluxo de trabalho de design digital. O AxF fornece uma maneira padrão de armazenar e compartilhar todos os dados relevantes de aparência - cor, textura, brilho, refração, translucidez, efeitos especiais (brilhos) e propriedades de reflexão - nos aplicativos de renderização de última geração, CAD (Product Lifecycle Management, gerenciamento do ciclo de vida dos produtos) e CAD (Computer-Aided Design, design auxiliado por computador).
 
 </td>
 </tr>
 </table>
 
-Em termos simples, os arquivos AxF hospedam uma série de texturas extraídas pelo hardware de scanner TAC7 da X-Rite, juntamente com metadados que descrevem propriedades adicionais do material. Isso significa que um AxF é mais do que apenas dados de textura: ele também carrega propriedades de sombreamento.
+Em termos simples, os arquivos AxF hospedam uma série de texturas extraídas pelo hardware do scanner TAC7 da X-Rite, juntamente com metadados que descrevem propriedades adicionais do material. Isso significa que um AxF é mais do que apenas dados de textura: ele também carrega propriedades de sombreamento.
 
-Os arquivos AxF *não* foram importados como um pacote [recurso](../../resources/resources.md). Em vez disso, o [processo de importação](#import) envolve a extração de texturas e metadados do arquivo AxF e, em seguida, o uso deles para preparar gráficos criados a partir de [modelos dedicados](#graph-templates).
+Os arquivos AxF *não* foram importados como um pacote [recurso](../../resources/resources.md). Em vez disso, o [processo de importação](#importing-axf-files) envolve a extração de texturas e metadados do arquivo AxF e, em seguida, o uso deles para preparar gráficos criados a partir de [modelos dedicados](#graph-templates).
 
 Os modelos disponíveis se destinam a dois fluxos de trabalho do AxF:
 
 * <b>Convertendo</b> um material SVBRDF em um arquivo AxF em um material PBR;
-* <b>Editando</b> um material SVBRDF no local e [exportando-o](#export) para um arquivo AxF existente como uma nova camada.
+* <b>Editando</b> um material SVBRDF no local e [exportando-o](#exporting-axf-files) para um arquivo AxF existente como uma nova camada.
 
 >[!NOTE]
 >
@@ -50,7 +50,7 @@ Os modelos disponíveis se destinam a dois fluxos de trabalho do AxF:
 > 
 > Somente materiais que usam um modelo <b>SVBRDF</b> (BRDF com variação espacial) podem ser *totalmente* carregados e editados no Designer.
 > 
-> Os materiais que usam o modelo <b>EP-SVBRDF</b> (Preservação de Energia SVBRDF) podem ser carregados, mas somente os recursos existentes no modelo SVBRDF podem ser editados e visualizados. Não há suporte para recursos exclusivos para EP-SVBRDF.
+> Os materiais que usam o modelo <b>EP-SVBRDF</b> (preservação de energia SVBRDF) podem ser carregados, mas somente os recursos existentes no modelo SVBRDF podem ser editados e visualizados. Recursos exclusivos para EP-SVBRDF não são suportados.
 > 
 > Outros modelos não são compatíveis.
 
@@ -84,7 +84,7 @@ O <b>Cabeçalho</b> exibe o nome do material detectado no arquivo AxF, bem como 
 
 A seção <b>Modelos</b> permite configurar o modelo de [gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) para começar a trabalhar no material. Consulte a seção [Modelos de gráfico](#graph-templates) abaixo para saber mais sobre esses modelos e como configurá-los.
 
-<b>Texturas</b> lista todas as texturas extraídas do arquivo AxF envolvido no material detectado. Para cada textura, o nome, a resolução nativa, o formato de dados e o tamanho físico são exibidos.
+O <b>Textura</b> lista todas as texturas extraídas do arquivo AxF envolvido no material detectado. Para cada textura, o nome, a resolução nativa, o formato de dados e o tamanho físico são exibidos.
 
 Os <b>Metadados</b> e as <b>Propriedades</b> listam os dados extraídos do material no arquivo AxF. Elas têm um impacto sobre como algumas propriedades de modelos de gráfico de Substance são configuradas (consulte a seção [Modelos de gráfico](#graph-templates) abaixo).
 
@@ -103,7 +103,7 @@ Uma pasta <b>Recursos</b> hospeda uma *subpasta* para cada material importado do
 Cada subpasta inclui outra subpasta que contém as *texturas* extraídas do arquivo AxF desse material. Esta última subpasta foi nomeada em homenagem à *representação* do material usada pelas texturas (atualmente apenas <b>SVBRDF</b>).
 
 Um gráfico para cada modelo configurado na seção <b>Modelos</b> da caixa de diálogo de importação.\
-No caso de [gráficos de Substance](../../compositing-graphs/substance-compositing-graphs.md), eles são pré-configurados com as texturas e os dados extraídos do arquivo AxF, bem como suas configurações de modelo selecionadas (consulte a seção Modelos de gráfico abaixo).
+No caso de [gráficos de Substance](../../compositing-graphs/substance-compositing-graphs.md), eles são pré-configurados com as texturas e os dados extraídos do arquivo AxF, bem como as configurações de modelo selecionadas (consulte a seção Modelos de gráfico abaixo).
 
 </td>
 <td style="border: 0;" valign="top">
@@ -141,8 +141,8 @@ Clique no botão <b>Adicionar modelo</b> e selecione o tipo de gráfico desejado
 
 Dois tipos de modelos de gráficos de Substance estão disponíveis:
 
-Os modelos <b>AxF para aspereza metálica</b> e <b>AxF para Specular brilhante</b> são *conversão* e permitem mapear materiais AxF para modelos PBR padrão.\
-Eles podem ser usados com os sombreadores de exibição 3D padrão e combinados com outros materiais PBR produzidos no Designer, no [Sampler](https://www.adobe.com/br/products/substance3d-sampler.html) ou adquiridos na nossa biblioteca de [Ativos 3D](https://substance3d.adobe.com/assets/).
+Os modelos <b>AxF para Aspereza metálica</b> e <b>AxF para brilho de Specular</b> são *conversão* e permitem mapear materiais AxF para modelos PBR padrão.\
+Eles podem ser usados com os Visualização 3D padrão e combinados com outros materiais PBR produzidos no Designer, no [Sampler](https://www.adobe.com/br/products/substance3d-sampler.html) ou adquiridos na nossa biblioteca de [Ativos 3D](https://substance3d.adobe.com/assets/).
 
 O <b>AxF para AxF</b> é um modelo de *passagem* que permite editar os materiais do AxF no local e exportar essas alterações como novas camadas em arquivos AxF existentes. Consulte Exportar arquivos AxF abaixo para saber mais.
 
@@ -177,9 +177,9 @@ Os *metadados* extraídos do material no arquivo AxF são copiados na propriedad
 >
 > Os valores padrão dos parâmetros do gráfico não devem ser modificados após essa configuração inicial.
 > 
-> Eles especificam as propriedades de sombreamento que são essenciais para interpretar corretamente os valores nas texturas.
+> Eles especificam as propriedades do sombreamento que são essenciais para interpretar os valores nas texturas corretamente.
 > 
-> Portanto, alterar essas configurações resultará em renderização incorreta ao visualizar o material na [Exibição 3D](../../interface/3d-view/3d-view.md).
+> Portanto, alterar essas configurações resultará em renderização incorreta ao visualizar o material no [Visualização 3D](../../interface/3d-view/3d-view.md).
 
 </td>
 <td style="border: 0;" valign="top">
@@ -198,7 +198,7 @@ Com a capacidade de exportar saídas de gráfico para arquivos AxF, um fluxo de 
 
 1. Importar arquivo AxF
 1. Usar o modelo de gráfico de Substance &#39;AxF para AxF&#39;
-1. Edite as texturas extraídas usando os recursos e nós disponíveis nos gráficos de Substance
+1. Editar as texturas extraídas usando os recursos e nós disponíveis nos gráficos de Substance
 1. Exportar as saídas do gráfico para o mesmo arquivo AxF
 
 A propriedade <b>Tamanho físico</b> do gráfico é usada para definir o atributo <b>Tamanho físico</b> das texturas atualizadas no arquivo AxF editado.
@@ -211,7 +211,7 @@ A propriedade <b>Tamanho físico</b> do gráfico é usada para definir o atribut
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40.00%" style="border: 0;" valign="top">
 
 ### Caixa de diálogo Exportar
 
@@ -220,9 +220,9 @@ A caixa de diálogo de exportação do <b>AxF</b> está disponível na caixa de 
 Na barra de ferramentas do [Modo de Exibição de Gráfico](../../interface/the-graph-view/the-graph-view.md), abra o menu ![](axf-appearance-exchange-format.resources/tools.jpg) <b>Ferramentas</b> e selecione a opção <b>Exportar saídas...</b> para exibir a caixa de diálogo e selecione a guia <b>AxF</b>.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60.00%" style="border: 0;" valign="top">
 
-![AxF: opção Exportar na barra de ferramentas Exibição de gráfico](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: opção Exportar na barra de ferramentas Exibição de gráfico")
+![AxF: opção Exportar na barra de ferramentas Exibição de gráfico](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: opção Exportar na barra de ferramentas Exibição de gráfico"){zoomable="yes"}
 
 </td>
 </tr>
@@ -252,7 +252,7 @@ O resultado é exibido como uma mensagem ao lado da barra de progresso na barra 
 
 ### Mapear saídas para recursos do AxF
 
-Ao exportar para um arquivo AxF existente, seus recursos são atualizados usando as saídas do gráfico. O Designer corresponde o identificador de recurso aos nós [Saída](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) que têm o mesmo identificador que um <b>Uso</b>.
+Ao exportar para um arquivo AxF existente, seus recursos são atualizados usando as saídas do gráfico. O Designer corresponde o identificador de recursos aos nós [Saída](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) que têm o mesmo identificador que um <b>Uso</b>.
 
 Além disso, a propriedade *Grupo</b> da saída <b>deve* ser definida como &#39;AxF&#39; para que seja listada na caixa de diálogo de exportação do AxF (veja acima).
 
@@ -263,7 +263,7 @@ Os recursos podem ser texturas (ou seja, bitmaps) ou uniformes (ou seja, valores
 O número de canais é especificado de forma diferente dependendo do tipo de dados fornecidos para o nó Saída:
 
 * <b>Bitmap (Textura):</b> a propriedade [Componentes](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) é usada para especificar o número de canais, onde R é um canal, RG são dois canais e assim por diante. A propriedade é usada para permitir que o Designer saiba quais canais RGBA do bitmap de cor devem ser codificados no recurso.
-* <b>Valor (Uniforme):</b> o número de componentes do valor vetorial é usado para especificar o número de canais, onde [Flutuante](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) é um canal, [Flutuante2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) são dois canais e assim por diante.
+* <b>Valor (Uniforme):</b> o número de componentes do valor vetorial é usado para especificar o número de canais, onde [Precisão decimal](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) é um canal, [Precisão decimal 2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) são dois canais e assim por diante.
 
 >[!IMPORTANT]
 >
@@ -272,16 +272,16 @@ O número de canais é especificado de forma diferente dependendo do tipo de dad
 > 
 > Por exemplo, para um recurso do Lóbulo de Specular usando dois canais (Vermelho para Aspereza do Specular e Verde para Anisotropia do Specular), defina a propriedade Componentes como &#39;RG&#39;.
 
-## Visualização de arquivos AxF na Visualização 3D
+## Visualização de arquivos AxF no Visualização 3D
 
-O método para renderizar materiais SVBRDF do AxF na [Exibição 3D](../../interface/3d-view/3d-view.md) depende da [configuração de importação](#import).
+O método para renderizar materiais do SVBRDF AxF no [Visualização 3D](../../interface/3d-view/3d-view.md) depende da [configuração de importação](#importing-axf-files).
 
 +++Converter em PBR
 
 Se você deseja converter um material SVBRDF em um arquivo AxF em um material PBR padrão, sua configuração de importação provavelmente envolverá um [modelo de conversão de gráfico de Substance](#graph-templates).
 
-Nesse caso, você deve usar o **renderizador OpenGL** na Visualização 3D e selecionar o <code>AxF SVBRF</code> sombreador.\
-Em seguida, você pode arrastar e soltar o gráfico de Substance configurado na caixa de diálogo de importação para conectar suas saídas ao sombreador.
+Nesse caso, use o **renderizador OpenGL** no Visualização 3D e selecione o <code>AxF SVBRF</code> sombreador.\
+Em seguida, você pode arrastar e soltar o gráfico de Substance configurado na caixa de diálogo de importação, para conectar suas saídas ao sombreador.
 
 ![AxF: Visualização para conversão](axf-appearance-exchange-format.resources/axf-view-for-convert.gif "AxF: Visualização para conversão")
 

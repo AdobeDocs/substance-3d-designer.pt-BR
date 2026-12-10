@@ -1,61 +1,59 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/bakers.html"
-breadcrumb-title: ''
-description: Saiba como usar os padeiros do Substance 3D Designer para computar informações baseadas em malha em arquivos de textura.
+breadcrumb-title: ""
+description: Saiba como usar o Substance 3D Designer baker para calcular informações baseadas em malha em arquivos de textura.
 helpx_creative_field: ""
 helpx_description: Designer > Bakers
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Baking
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '597'
 ht-degree: 0%
-
 ---
-
 
 # Baking
 
-Preparação refere-se à ação de **transferência de informações baseadas em malha para texturas**. Essas informações são lidas por sombreadores e/ou filtros de Substance para gerar efeitos ou texturas mais avançados.
+Fazendo bake refere-se à ação de **transferência de informações baseadas em malha para o textura**. Essas informações são lidas por sombreadores e/ou filtros de Substance para gerar efeitos ou texturas mais avançados.
 
 >[!NOTE]
 >
-> Para saber mais sobre panificação, consulte a [Documentação de panificação](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/home).
+> Para saber mais sobre como fazer bake, confira a [Documentação de Faz bake](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/home).
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
-A janela de cozimento pode ser acessada por meio do arquivo de malha na janela do [Explorer](../interface/the-explorer-window/the-explorer-window.md). Clique com o botão direito do mouse no nome da malha e escolha “**Informações do modelo de cozimento**” para abrir a janela de cozimento.
+A janela de fça bake pode ser acessada pelo arquivo de malha na janela do [Explorer](../interface/the-explorer-window/the-explorer-window.md). Clique com o botão direito do mouse no nome da malha e escolha “**Fazer bake Informações do Modelo**” para abrir a janela de fça bake.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![&#x200B; opção&#39;Informações do modo de cozimento&#39; no menu contextual do recurso de cena 3D](bakers.resources/sd-mesh-right-click.png " opção&#39;Informações do modo de cozimento&#39; no menu contextual do recurso de cena 3D")
+![&#x200B; opção&#39;Informações do modo de Faço bake&#39; no menu contextual do recurso de cena 3D](bakers.resources/sd-mesh-right-click.png " opção&#39;Informações do modo de Faço bake&#39; no menu contextual do recurso de cena 3D")
 
 </td>
 </tr>
 </table>
 
-![Janela de cozimento](bakers.resources/sd-window-overview.png "Janela de cozimento")
+![Fazendo bake janela](bakers.resources/sd-window-overview.png "Fazendo bake janela")
 
 ## Visão geral
 
-A janela de cozedura de é dividida em vários painéis que são descritos abaixo.
+A janela de fça bake do é dividida em vários painéis que são descritos abaixo.
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-### Elementos para assar
+### Elementos a serem feitos bake
 
-Este painel controla qual parte da malha de baixo-poli será usada para realizar a cozedura.
+Esse painel controla qual parte da malha de baixo polígono será usada para executar o fça bake.
 
-Ela lista a geometria encontrada dentro do arquivo de malha de baixo polígono. Por padrão, a lista é baseada nos materiais individuais encontrados no arquivo, mas pode ser alterada para submalhas quando relevante. Você pode desmarcar os elementos que devem ser ignorados durante o processo de cozimento.
+Ela lista a geometria encontrada dentro do arquivo de malha de baixo polígono. Por padrão, a lista é baseada nos materiais individuais encontrados no arquivo, mas pode ser alterada para submalhas quando relevante. Você pode desmarcar os elementos que devem ser ignorados durante o processo de fça bake.
 
 </td>
 <td style="border: 0;" valign="top">
@@ -72,7 +70,7 @@ Ela lista a geometria encontrada dentro do arquivo de malha de baixo polígono. 
 
 ### Saída
 
-Esse painel controla onde a textura assada será localizada.
+Esse painel controla onde a textura feita bake será localizada.
 
 </td>
 <td style="border: 0;" valign="top">
@@ -85,7 +83,7 @@ Esse painel controla onde a textura assada será localizada.
 
 | *Parâmetro* | *Descrição* |
 | --- | --- |
-| **Método** | Controla como as texturas assadas serão armazenadas com o pacote de Substance.Valores possíveis:<ul data-preserve-html="true"><li data-preserve-html="true"><strong>Incorporada</strong>: a textura cozida é armazenada em uma subpasta próxima ao pacote de Substance com nome específico.</li><li data-preserve-html="true"><strong>Vinculado</strong> (padrão): a textura feita bake é armazenada na pasta definida e referenciada no Substance empacotado.</li></ul> |
+| **Método** | Controla como as texturas feitas bake serão armazenadas com o pacote Substance.Valores possíveis:<ul data-preserve-html="true"><li data-preserve-html="true"><strong>Incorporada</strong>: a textura feita bake é armazenada em uma subpasta ao lado do pacote de Substance com nome específico.</li><li data-preserve-html="true"><strong>Vinculado</strong> (padrão): a textura feita bake é armazenada na pasta definida e referenciada no Substance empacotado.</li></ul> |
 | **Pasta** | Local das texturas feitas bake quando salvas. Clique no botão de três pontos para abrir uma caixa de diálogo de arquivo e escolher a pasta de exportação. Uma marca de seleção estará visível à direita para indicar se a pasta realmente existe ou não. |
 | **Nome** | Convenção de nomenclatura das texturas feitas bake. Clique no botão de três pontos para abrir um menu suspenso e inserir outros espaços reservados (nome do banco, personalizado, material, malha). |
 | **Amostra** | Simule um nome de arquivo para testar a convenção de nomenclatura. |
@@ -112,10 +110,10 @@ A **lista de renderização de Baker** é onde você pode escolher qual textura 
 * **Movendo um baker para o topo:** selecione o baker na lista e clique no botão “Puxar para o topo”.
 * **Movendo um baker para baixo:** selecione o baker na lista e clique no botão “Empurrar para baixo”.
 
-Cada baker no herda por padrão os Valores padrão (veja acima). O tamanho (resolução), por exemplo, pode ser substituído clicando na célula na linha do padeiro. Isso é verdadeiro para as outras configurações na linha.
+Cada baker no herda por padrão os Valores padrão (veja acima). O tamanho (resolução), por exemplo, pode ser substituído clicando-se na célula na linha da baker. Isso é verdadeiro para as outras configurações na linha.
 
-Ao clicar em um padeiro na lista, a visualização Parâmetros Baker atualizará com seus parâmetros específicos.
+Ao clicar em um baker na lista, a visualização Parâmetros do Baker será atualizada com seus parâmetros específicos.
 
-Para saber mais sobre os parâmetros específicos, consulte: [Configurações de preparadores](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/bakers-settings/bakers-settings).
+Para saber mais sobre os parâmetros específicos, consulte: [Configurações de Baker](https://experienceleague.adobe.com/pt-br/docs/substance-3d/bakers/bakers-settings/bakers-settings).
 
-![Lista de renderização de preparadores](bakers.resources/sd-baker-list.png "Lista de renderização de preparadores")
+![lista de renderização de Baker](bakers.resources/sd-baker-list.png "lista de renderização de Baker")

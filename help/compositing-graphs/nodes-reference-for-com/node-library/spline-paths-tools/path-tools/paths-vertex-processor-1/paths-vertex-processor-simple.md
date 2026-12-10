@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-vertex-processor-simple.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Use o nó Processador de vértice de caminhos Simples para processar vértices de caminho com opções de transformação simplificadas.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Vertex Processor Simple
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Caminhos Processador de vértice simples
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '327'
 ht-degree: 1%
-
 ---
-
 
 # Caminhos Processador de vértice simples
 
@@ -36,7 +34,7 @@ ht-degree: 1%
 Aplica uma transformação na posição dos vértices dos <b>Caminhos</b> de entrada.
 
 1. Edite a função de parâmetro <b>Função por vértice</b>;
-1. Use um nó <b>Get Float2</b> da variável *vertex.pos*;
+1. Use um nó <b>Get Precisão decimal2</b> da variável *vertex.pos*;
 1. Realize algumas operações nesse valor (por exemplo, multiplique-o para dimensionar os caminhos);
 1. Defina o resultado do seu cálculo como saída.
 
@@ -70,7 +68,7 @@ Você também pode acessar as variáveis *vertex.corner* (bool) e *path.id* (flo
 
 |  |  |
 |:---|:---|
-| <b>Caminhos</b> <i>Cor</i> | Os caminhos transformados. Você pode usar [Visualizar Caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para ter uma ideia do que o resultado representa, usar outro nó de processamento de Caminhos ou inseri-lo em um [Caminhos para Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para processá-lo posteriormente como Splines. |
+| <b>Caminhos</b> <i>Cor</i> | Os Caminhos transformados. Você pode usar a [visualização de caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para ter uma ideia do que o resultado representa, usar outro nó de processamento de Caminhos ou inseri-lo em um [Caminho para Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para processá-lo posteriormente como Splines. |
 
 <a name="parameters"></a>
 
@@ -79,7 +77,7 @@ Você também pode acessar as variáveis *vertex.corner* (bool) e *path.id* (flo
 |  |  |
 |:---|:---|
 | <b>Contagem de entrada de imagem</b> <i>Inteiro</i> | O número de conectores de entrada <b>de #</b> visíveis para conectar imagens que devem ser amostrados na função de parâmetro <b>Função por vértice</b>.<br>Depois de concluir a configuração de todas as amostras desejadas, você pode ocultar fixares não utilizados, reduzindo o valor deste parâmetro de volta para 0.<br>Se precisar de mais entradas, use o [Processador de Vértice de Caminhos](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md). |
-| <b>Função por vértice</b> <i>Flutuante2</i> | Função aplicada para cada vértice. É necessário retornar a nova posição de vértice.<br>Consulte a seção <b>Descrição</b> nesta página para obter orientações. |
+| <b>Função por vértice</b> <i>Precisão decimal 2</i> | Função aplicada para cada vértice. É necessário retornar a nova posição de vértice.<br>Consulte a seção <b>Descrição</b> nesta página para obter orientações. |
 
 ## Exemplos
 

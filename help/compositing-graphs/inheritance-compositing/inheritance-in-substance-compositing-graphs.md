@@ -10,25 +10,21 @@ helpx_tags: ""
 title: Herança em gráficos do Substance
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1681'
-ht-degree: 0%
+source-wordcount: '1668'
+ht-degree: 1%
 ---
 
 # Herança em gráficos do Substance
 
 Esta página descreve como a herança é aplicada em [gráficos de Substance](../../compositing-graphs/substance-compositing-graphs.md) no [Substance 3D Designer](https://www.adobe.com/br/products/substance3d-designer.html) e o impacto que ela tem na saída do gráfico.
 
-![Métodos de herança](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "Métodos de herança"){width="1400px"}
+![Métodos de herança](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "Métodos de herança"){zoomable="yes"}
 
 ## Visão geral
 
 Todos os nós em um gráfico de Substance podem *herdar* o valor de alguns parâmetros de uma origem. Herança significa que a alteração do valor na origem *executará essa alteração* em todos os nós que herdam dele. Este é um dos conceitos fundamentais que sustentam o poder da Substance 3D Designer na geração de ativos paramétricos.
-
->[!NOTE]
->
-> Um arquivo de projeto anotado que demonstra a herança está disponível na seção [Gráficos de Substance de exemplo](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) desta documentação.
 
 ### Métodos de herança
 
@@ -36,7 +32,7 @@ Todos os nós em um gráfico de Substance podem *herdar* o valor de alguns parâ
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Ícone para o método de herança &#39;Absolute&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Ícone para o método de herança &#39;Absolute&#39;"){width="128px"}
+![Ícone para o método de herança &#39;Absolute&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Ícone para o método de herança &#39;Absolute&#39;"){width="128"}
 
 <b>Absoluto</b>
 
@@ -45,7 +41,7 @@ Sem herança, o valor é definido *arbitrária e localmente* para o parâmetro
 </td>
 <td style="border: 0;" valign="top">
 
-![Ícone para o método de herança &#39;Relativo à entrada&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Ícone para o método de herança &#39;Relativo à entrada&#39;"){width="128px"}
+![Ícone para o método de herança &#39;Relativo à entrada&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Ícone para o método de herança &#39;Relativo à entrada&#39;"){width="128"}
 
 <b>Relativo à entrada</b>
 
@@ -54,7 +50,7 @@ O valor é herdado dos dados conectados à *Entrada primária* do nó
 </td>
 <td style="border: 0;" valign="top">
 
-![Ícone para o método de herança &#39;Em relação ao pai&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Ícone para o método de herança &#39;Em relação ao pai&#39;"){width="128px"}
+![Ícone para o método de herança &#39;Em relação ao pai&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Ícone para o método de herança &#39;Em relação ao pai&#39;"){width="128"}
 
 <b>Relativo ao pai</b>
 
@@ -64,7 +60,7 @@ O valor é herdado do *pai* do nó ou gráfico
 </tr>
 </table>
 
-![Demonstração de métodos de herança](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Demonstração de métodos de herança")
+![Demonstração de métodos de herança](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Demonstração de métodos de herança"){zoomable="yes"}
 
 Os métodos de herança são aplicados aos [parâmetros base](../../compositing-graphs/graph-parameters/graph-parameters.md) de um nó, que é o conjunto de parâmetros comuns que todos os nós têm que controlam *aspectos fundamentais* de seu comportamento. Esses parâmetros incluem:
 
@@ -128,7 +124,7 @@ O pai de um gráfico é o *contexto* em que ele existe:
 >[!WARNING]
 >
 > A paternidade é *aplicada como está* quando um pacote é publicado em arquivos de ativos da Substance 3D (SBSAR). Isso significa que definir qualquer parâmetro para o método de herança *Absoluto* *bloqueará* esse parâmetro para seu valor atual no ativo publicado.\
-> Embora isso seja desejável para nós [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) ou [fins de otimização](../../best-practices/performance-optimization/performance-optimization-guidelines.md), por exemplo, *recomendamos enfaticamente* o uso de métodos de herança *Relativo a...* ao trabalhar em gráficos de Substance, a menos que haja uma *finalidade clara e deliberada* ao fazer o contrário.
+> Embora isso seja desejável para nós [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) ou [fins de otimização](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md), por exemplo, *recomendamos enfaticamente* o uso de métodos de herança *Relativo a...* ao trabalhar em gráficos de Substance, a menos que haja uma *finalidade clara e deliberada* ao fazer o contrário.
 
 ### EDIÇÃO DO CONTEXTO INTERNO
 
@@ -144,7 +140,7 @@ Quando um gráfico tem várias entradas, cada entrada pode herdar de seus dados 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Ícone para o método de herança &#39;Relativo à entrada&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Ícone para o método de herança &#39;Relativo à entrada&#39;"){width="128px"}
+![Ícone para o método de herança &#39;Relativo à entrada&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Ícone para o método de herança &#39;Relativo à entrada&#39;"){width="128"}
 
 <b>Relativo à entrada</b>
 
@@ -153,7 +149,7 @@ A entrada herda de seus dados de entrada discretos, independentemente dos parâm
 </td>
 <td style="border: 0;" valign="top">
 
-![Ícone para o método de herança &#39;Em relação ao pai&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Ícone para o método de herança &#39;Em relação ao pai&#39;"){width="128px"}
+![Ícone para o método de herança &#39;Em relação ao pai&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Ícone para o método de herança &#39;Em relação ao pai&#39;"){width="128"}
 
 <b>Relativo ao pai</b>
 
@@ -172,24 +168,26 @@ A entrada é herdada do gráfico e os dados recebidos são adaptados de acordo.
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Cor de entrada primária/tons de cinza](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![Cor de entrada primária](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![Cor de entrada primária/tons de cinza](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Escala de cinza de entrada primária](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![Cor de entrada primária](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Escala de cinza de entrada primária](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -197,9 +195,9 @@ A entrada é herdada do gráfico e os dados recebidos são adaptados de acordo.
 Uma das entradas pode ser definida como a **Entrada primária** do gráfico, clicando em **RMB** nesse nó de [Entrada](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) e selecionando a opção **Definir como Entrada Primária** no menu contextual.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Tipos de conectores de entrada](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "Tipos de conectores de entrada")
+![Tipos de conectores de entrada](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "Tipos de conectores de entrada"){zoomable="yes"}
 
 </td>
 </tr>
@@ -216,51 +214,43 @@ As outras entradas definidas como *Relativo ao pai* herdarão os mesmos valores 
 Aqui estão alguns exemplos que abrangem diferentes casos de herança e a interação dos métodos de herança definidos nos seguintes atores, de cima para baixo:
 
 1. Aplicativo
-1. Gráfico de host
-1. Nó da instância no gráfico do host
-1. Subgráfico - ou seja, o gráfico referenciado pelo nó da instância
-1. Nós no subgráfico
+2. Gráfico de host
+3. Nó da instância no gráfico do host
+4. Subgráfico - ou seja, o gráfico referenciado pelo nó da instância
+5. Nós no subgráfico
 
 O *método de herança* definido para um ator é exibido em laranja logo acima dele. O *fluxo de herança* para sua origem é exibido com linhas laranjas.
 
 As letras representam *conjuntos separados* de parâmetros Base e devem ajudar a seguir quais dados são herdados por qual ator.
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ Exemplo A
 
-**Exemplo A**
+![Diagrama de herança A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Diagrama de herança A"){zoomable="yes" align="center" width="60%"}
 
-![Diagrama de herança A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Diagrama de herança A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ Exemplo B
 
-**Exemplo B**
+![Diagrama de herança B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Diagrama de herança B"){zoomable="yes" align="center" width="60%"}
 
-![Diagrama de herança B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Diagrama de herança B"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ Exemplo C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![Diagrama de herança C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Diagrama de herança C"){zoomable="yes" align="center" width="60%"}
 
-**Exemplo C**
++++
 
-![Diagrama de herança C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Diagrama de herança C"){zoomable="yes"}
++++ Exemplo D
 
-</td>
-<td style="border: 0;" valign="top">
+![Diagrama de herança D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Diagrama de herança D"){zoomable="yes" align="center" width="60%"}
 
-**Exemplo D**
++++
 
-![Diagrama de herança D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Diagrama de herança D"){zoomable="yes"}
+## Projeto de amostra
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-inheritance}}
 </table>
 
 ## Solução de problemas de herança
@@ -287,12 +277,12 @@ Agora você pode subir a cadeia de nós no gráfico e tentar localizar o *primei
 
 Se nada estiver errado e o nó for um nó de instância, você precisará ir mais fundo e abrir o gráfico referenciado por esse nó de instância. Repita o processo a partir dos nós de saída do gráfico e subindo.
 
-### UM EXEMPLO COMUM
+### Um exemplo comum
 
 Em particular, o conceito de *Entrada primária* é facilmente *ignorado* e pode resultar em problemas de herança.
 
 O nó [Combinar](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) é muito susceptível a isso, pois é usado com muita frequência. Sua entrada <b>Background</b> é sua entrada Primária.
 
-![Herança do tamanho de saída](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "Herança do tamanho de saída"){width="512px"}
+![Herança do tamanho de saída](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "Herança do tamanho de saída"){width="512px" zoomable="yes"}
 
 Você precisa prestar atenção à ordem na qual mescla as duas entradas: a entrada cuja resolução e precisão deseja manter no gráfico deve ser conectada à entrada de Plano de fundo, se o modo de mesclagem necessário tornar possível. Caso contrário, talvez seja necessário ajustar os parâmetros Base do nó do Combinar e o método de herança para compensar.

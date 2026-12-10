@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Solucione problemas que impedem o Substance 3D Designer de iniciar e encontre soluções para iniciar o aplicativo.
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: O aplicativo não inicia
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # O aplicativo não inicia
 
 Esta página lista as causas comuns de falhas no Substance 3D Designer ao iniciar corretamente e oferece etapas de solução de problemas para cada uma delas, agrupadas por sistema operacional:
 
-[Designer 15.0 e posterior](#version-15-0)
+[Designer 15.0 e posterior](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 
@@ -61,7 +59,7 @@ Você pode tentar substituir a biblioteca por uma *versão atualizada*, como aqu
 >
 > Configurações sem suporte
 > 
-> Não há suporte para o Windows 10. Você pode saber mais na página [Requisitos de sistema](../../getting-started/system-requirements/system-requirements.md).
+> Não há suporte para o Windows 10. Você pode saber mais na página [Requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md).
 > 
 > Versões do Designer fora do período de manutenção não são compatíveis. Essas versões podem não ser mais executadas de forma confiável se forem feitas alterações significativas no sistema, como atualizações do sistema operacional.
 
@@ -82,7 +80,7 @@ Se não for possível atualizar para o Windows 10, *não atualize* a instalaçã
 >
 > Configurações sem suporte
 > 
-> Observe que o Windows 7, o Windows 8 e o Windows 8.1 *não são oficialmente suportados*. Você pode saber mais na página [Requisitos de sistema](../../getting-started/system-requirements/system-requirements.md).
+> Observe que o Windows 7, o Windows 8 e o Windows 8.1 *não são oficialmente suportados*. Você pode saber mais na página [Requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Linux
 
@@ -210,4 +208,4 @@ Lembre-se de que `progl` pode estar instável. Portanto, esta tentativa deve ser
 
 >[!WARNING]
 >
-> Observe que as distribuições baseadas em arco do Linux *não são suportadas*. Você pode saber mais na página [Requisitos de sistema](../../getting-started/system-requirements/system-requirements.md).
+> Observe que as distribuições baseadas em arco do Linux *não são suportadas*. Você pode saber mais na página [Requisitos de sistema](../../before-you-start/system-requirements/system-requirements.md).

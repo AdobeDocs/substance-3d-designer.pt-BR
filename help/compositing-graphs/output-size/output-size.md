@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Tamanho da saída
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
@@ -62,7 +62,7 @@ Isso também se aplica quando o valor do Tamanho de Saída é controlado por uma
 >[!IMPORTANT]
 >
 > O aumento ou a diminuição da resolução em X e Y multiplica ou divide a contagem de pixels por *4*, o que tem um impacto significativo no *desempenho* e na *área ocupada pela memória* de um gráfico.\
-> Portanto, recomendamos usar a *resolução mais baixa* realmente necessária para obter o resultado desejado. Manter as resoluções sob controle é uma das muitas nossas [diretrizes de otimização de desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md).
+> Portanto, recomendamos usar a *resolução mais baixa* realmente necessária para obter o resultado desejado. Manter as resoluções sob controle é uma das muitas nossas [diretrizes de otimização de desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md).
 
 >[!NOTE]
 >
@@ -92,7 +92,7 @@ Na maioria dos casos, o [método de herança](../../compositing-graphs/inheritan
 
 * Gráfico: *Relativo ao pai*
 * Nó: *Relativo à entrada* - os valores herdados pela [entrada Primária](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) do nó são usados neste caso
-* Nó [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absoluto* - consulte a página [Recurso de bitmap](../../resources/bitmap-resource/bitmap-resource.md) e as [diretrizes de otimização de desempenho](../../best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por que isso ocorre
+* Nó [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absoluto* - consulte a página [Recurso de bitmap](../../resources/bitmap-resource/bitmap-resource.md) e as [diretrizes de otimização de desempenho](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por que isso ocorre
 
 Exiba as propriedades de um nó ou gráfico clicando nesse item e, no painel [Propriedades](../../interface/properties/properties.md), localize a propriedade <b>Tamanho da Saída</b> na seção <b>Parâmetros base</b>. Clique no menu suspenso método de herança e selecione o método de herança desejado.
 

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/br/substance-3d-designer/substance-compositing-graphs/exporting-psd-files.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba como exportar gráficos de composição de Substance como arquivos de PSD para uso no Adobe Photoshop e em outros fluxos de trabalho de edição de imagens.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exporting PSD files
@@ -8,19 +8,17 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Exportação de arquivos PSD
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 7e53313d3c368803a95ebb1f9eee712ae2a05817
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: fd0ab84ad4728e2c84c240df531fd6269e4c991e
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 1%
-
 ---
-
 
 # Exportação de arquivos PSD
 
-O Substance 3D Designer permite exportar texturas para o Documento ou arquivo PSD do Adobe Photoshop.Esta página explica a interface especial usada para converter os nós de um gráfico em camadas.**Este processo não é automático: você tem muito controle, mas é limitado e geralmente não é possível obter uma correspondência precisa entre nós e camadas.** Além disso, não há garantia de que seu PSD contém as mesmas saídas que seu gráfico, a menos que você o configure explicitamente para fazê-lo. Geralmente, quanto mais preciso e correto você quiser ser, mais esforço será necessário para o usuário. Em geral, a única coisa que pode ser replicada de forma não destrutiva é a [mesclagem de nós](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md). As Camadas de ajuste não são compatíveis, os Estilos de camada ou qualquer outra coisa além dos modos de mesclagem de camada também não são.
+O Substance 3D Designer permite exportar textura para o documento ou arquivo PSD do Adobe Photoshop.Esta página explica a interface especial usada para converter os nós de um gráfico em camadas.**Este processo não é automático: você tem muito controle, mas é limitado e geralmente não é possível obter uma correspondência precisa entre nós e camadas.** Além disso, não há garantia de que seu PSD contém as mesmas saídas que seu gráfico, a menos que você o configure explicitamente para fazê-lo. Geralmente, quanto mais preciso e correto você quiser ser, mais esforço será necessário para o usuário. Em geral, a única coisa que pode ser replicada de forma não destrutiva é os [nós de Combinar](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md). As Camadas de ajuste não são compatíveis, os Estilos de camada ou qualquer outra coisa além dos modos de mesclagem de camada também não são.
 
 [O Substance 3D Designer também pode exportar para arquivos bitmap.](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
 
@@ -32,7 +30,7 @@ A caixa de diálogo Exportar PSD só pode ser aberta por um método. Na [exibiç
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![interface de usuário do PSD Exporter](exporting-psd-files.resources/psd-dialog.png "interface de usuário do PSD Exporter")
+![interface de usuário do Exportar PSD](exporting-psd-files.resources/psd-dialog.png "Exportar PSD interface de usuário"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">
@@ -41,7 +39,7 @@ A caixa de diálogo Exportar PSD só pode ser aberta por um método. Na [exibiç
 1. <b>Adicionar Grupo:</b> Adiciona um grupo de camadas
 1. <b>Menu suspenso Adicionar Camada:</b> escolha um dos dois métodos para adicionar uma camada. As camadas também podem ser adicionadas *arrastando nós com o botão direito do mouse* para a pilha.
 1. <b>Menu suspenso Remover Camada:</b> remova as camadas selecionadas ou todas.
-1. <b>Pilha de camadas:</b> a maioria dos trabalhos de instalação se executados aqui. A interface espelha opções limitadas no Photoshop. Configure o nome da camada, o modo de mesclagem e a opacidade aqui. Se uma camada tiver duas miniaturas, a segunda representa o canal do Alpha.
+1. <b>Pilha de camadas:</b> a maioria dos trabalhos de instalação se executados aqui. A interface espelha opções limitadas no Photoshop. Configure o nome da camada, o modo de mesclagem e a opacidade aqui. Se uma camada tiver duas miniaturas, a segunda representa o canal Alfa.
 
 </td>
 </tr>
