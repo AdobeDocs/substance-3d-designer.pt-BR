@@ -88,5 +88,5 @@ Para qualquer pessoa acostumada a criar funções de [sombreador](../../../../le
 {{sample-pixel-processor}}
 {{sample-pixel-processor-convolution}}
 {{sample-pixel-processor-loop}}
-{{sample-functions-in-sbs-graphics}}
+{{sample-functions-in-sbs-graphs}}
 </table>
