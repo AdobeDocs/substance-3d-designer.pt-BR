@@ -3,9 +3,9 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: fe331e1b99159b82d9a0acfb1690e63576a54960
+source-git-commit: ecd72308aa1df983eddc763e74098fdde45ff70f
 workflow-type: tm+mt
-source-wordcount: '1926'
+source-wordcount: '1922'
 ht-degree: 21%
 ---
 
@@ -103,7 +103,6 @@ ht-degree: 21%
   + [Avisos de dependências](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
 + Gráficos do Substance{#substance-graphs}
   + [Gráficos do Substance](/help/compositing-graphs/substance-compositing-graphs.md)
-  + [Conceitos-chave de gráficos do Substance](/help/compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
   + Criação de um gráfico do Substance{#creating-a-substance-graph}
     + [Criação de um gráfico do Substance](/help/compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
     + [Amostras de materiais](/help/compositing-graphs/creating-compositing-gra/material-samples/material-samples.md)
