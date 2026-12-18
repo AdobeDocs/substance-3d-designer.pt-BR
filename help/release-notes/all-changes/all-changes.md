@@ -10,15 +10,24 @@ helpx_tags: ""
 title: Todas as alterações
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # Todas as alterações
 
 ## Versão 16
+
+### 16.1.2
+
+*(Lançamento em 18 de dezembro de 2026)*
+
+**Corrigido:**
+
+* [Graph] Os atributos Tipo de gráfico e Modelo de material não são salvos corretamente quando editados em Propriedades
+* [Gráfico] Taxa de quadro reduzida ao deslocar ou aplicar zoom em gráficos de função com aproximadamente 50 ou mais nós visíveis
 
 ### 16.1.1
 
